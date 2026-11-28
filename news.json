@@ -1,6 +1,48 @@
 {
-  "updated": "2026-11-28T18:32:52.455065+00:00",
+  "updated": "2026-11-28T23:56:02.777031+00:00",
   "articles": [
+    {
+      "title": "Кметът на Стамболово си купи снегорин с лични пари и сам чисти снега (ВИДЕО)",
+      "url": "https://dariknews.bg/regioni/veliko-tyrnovo/kmetyt-na-stambolovo-si-kupi-snegorin-s-lichni-pari-i-sam-chisti-snega-video-2473305",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Милионерът Красимир е последният финалист в осмия сезон на „Игри на волята“",
+      "url": "https://dariknews.bg/novini/liubopitno/milioneryt-krasimir-e-posledniiat-finalist-v-osmiia-sezon-na-igri-na-voliata-2473304",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51420/51420763/991-ratio-igri-na-voliata.jpg"
+    },
+    {
+      "title": "Мощен трус разтърси Русия",
+      "url": "https://dariknews.bg/novini/sviat/moshten-trus-raztyrsi-rusiia-2473301",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51095/51095888/991-ratio-zemetresenie.jpg"
+    },
+    {
+      "title": "Бурята скъса котвата на танкера „Кайрос“, 274-метровият кораб е безконтролен",
+      "url": "https://dariknews.bg/regioni/burgas/buriata-skysa-kotvata-na-tankera-kajros-274-metroviiat-korab-e-bezkontrolen-2473300",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51236/51236560/991-ratio-kajros.jpg"
+    },
+    {
+      "title": "Силно земетресение разлюля Лос Анджелис",
+      "url": "https://dariknews.bg/novini/sviat/silno-zemetresenie-razliulia-los-andzhelis-2473298",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51120/51120330/991-ratio-zemetresenie.jpg"
+    },
+    {
+      "title": "Свлачище спря Родопската теснолинейка: Прекъснато е движението между Цветино и Аврамово",
+      "url": "https://dariknews.bg/regioni/Pazardzhik/svlachishte-spria-rodopskata-tesnolinejka-prekysnato-e-dvizhenieto-mezhdu-cvetino-i-avramovo-2473299",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/38188/38188779/991-ratio-myzh-skochi-pod-tesnolinejkata-vyv-velingrad-i-zagina.jpg"
+    },
     {
       "title": "Снегът скова части от България: Десетки населени места без ток и блокирани пътища",
       "url": "https://dariknews.bg/regioni/vraca/snegyt-skova-chasti-ot-bylgariia-desetki-naseleni-mesta-bez-tok-i-blokirani-pytishta-2473297",
@@ -100,116 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51420/51420330/991-ratio-katastrofa.jpg"
     },
     {
-      "title": "Рила побеля: Белмекен се превърна в зимна приказка (СНИМКИ/ВИДЕО)",
-      "url": "https://dariknews.bg/novini/bylgariia/rila-pobelia-belmeken-se-prevyrna-v-zimna-prikazka-snimkivideo-2473276",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51420/51420315/991-ratio-belmeken.jpg"
-    },
-    {
-      "title": "По-скъп ли е животът в България, отколкото в САЩ? Стиван от „Игри на волята“ разказва",
-      "url": "https://dariknews.bg/novini/liubopitno/po-skyp-li-e-zhivotyt-v-bylgariia-otkolkoto-v-sasht-stivan-ot-igri-na-voliata-razkazva-2473275",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "След сигналите за насилие: Омбудсманът настоява пострадалите деца да бъдат изведени от интерната край Плевен",
-      "url": "https://dariknews.bg/regioni/pleven/sled-signalite-za-nasilie-ombudsmanyt-nastoiava-postradalite-deca-da-bydat-izvedeni-ot-internata-kraj-pleven-2473274",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50763/50763466/991-ratio-nasilie-mezhdu-deca.jpg"
-    },
-    {
-      "title": "Екшън в Поморие: Мъж се опита да открадне колата на граничен полицай с дете на задната седалка",
-      "url": "https://dariknews.bg/regioni/burgas/ekshyn-v-pomorie-myzh-se-opita-da-otkradne-kolata-na-granichen-policaj-s-dete-na-zadnata-sedalka-2473273",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/44689/44689632/991-ratio-kola-kradec.jpg"
-    },
-    {
-      "title": "„Изключително труден момент“: Никол Шерцингер и Том Еванс се разделиха",
-      "url": "https://dariknews.bg/novini/liubopitno/izkliuchitelno-truden-moment-nikol-shercinger-i-tom-evans-se-razdeliha-2473272",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50781/50781515/991-ratio-nikol-shercinger-tom-evans.jpg"
-    },
-    {
-      "title": "Стотици хиляди американци останаха без ток след силните бури, които връхлетяха САЩ",
-      "url": "https://dariknews.bg/novini/sviat/stotici-hiliadi-amerikanci-ostanaha-bez-tok-sled-silnite-buri-koito-vryhletiaha-sasht-2473271",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51247/51247230/991-ratio-turciia-buria.jpg"
-    },
-    {
-      "title": "Разкритие: нашумял покрай боя срещу фенове на Левски се оказа близък до Марсилия (ВИДЕО) 28 Ное | 20:18",
-      "url": "https://dsport.bg/razkritie-nashumal-pokrai-boa-srestu-fenove-na-levski-se-okaza-blizak-do-marsilia-video~245884.html",
+      "title": "Палмейрас спечели Копа Либертадорес и изравни Фламенго (ВИДЕО) 29 Ное | 00:19",
+      "url": "https://dsport.bg/palmeiras-specheli-kopa-libertadores-i-izravni-flamengo~245902.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/1064208.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2307293142.og.jpg"
     },
     {
-      "title": "Илиан Илиев: Хленченето на Балтанов не влиза в играта (ВИДЕО) 28 Ное | 19:57",
-      "url": "https://dsport.bg/ilian-iliev-hlencheneto-na-baltanov-ne-vliza-v-igrata-video~245883.html",
+      "title": "Грандиозен домакински провал за Реал Мадрид! Алавес превзе „Бернабеу“ 28 Ное | 23:57",
+      "url": "https://dsport.bg/grandiozen-domakinski-proval-za-real-madrid-alaves-prevze-bernabeu~245901.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/1064769~1.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2307289267.og.jpg"
     },
     {
-      "title": "Военен самолет „Спартан“ излетя от летище „Васил Левски“ с екип от лекар и медицинска сестра 28 Ное | 19:46",
-      "url": "https://dsport.bg/voenen-samolet-spartan-izleta-ot-letiste-vasil-levski-s-ekip-ot-lekar-i-medicinska-sestra~245881.html",
+      "title": "Интер разби Дженоа 28 Ное | 23:42",
+      "url": "https://dsport.bg/inter-razbi-dzenoa~245900.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/6b0b06524c864_28_11_s.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2307282143.og.jpg"
     },
     {
-      "title": "Балтанов: Пародия на футбол, какво да показваме на тая нива... 28 Ное | 19:43",
-      "url": "https://dsport.bg/baltanov-parodia-na-futbol-kakvo-da-pokazvame-na-taa-niva~245882.html",
+      "title": "ПСЖ нямаше проблеми с Лориен 28 Ное | 23:38",
+      "url": "https://dsport.bg/psz-namashe-problemi-s-lorien~245899.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/926185-1~1.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2300292152~1.og.jpg"
     },
     {
-      "title": "Кал, вятър, дъжд и сняг на нивата „Тича“: Черно море разби Ботев Пловдив 28 Ное | 19:35",
-      "url": "https://dsport.bg/na-zivo-cherno-more-botev-plovdiv-sastavi~245862.html",
+      "title": "Робинсън спечели гигантския слалом в Килингтън 28 Ное | 23:29",
+      "url": "https://dsport.bg/robinsan-specheli-gigantskia-slalom-v-kilingtan~245898.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/1064776.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2306752598.og.jpg"
     },
     {
-      "title": "Атлетик Билбао оцеля в 7-голово зрелище срещу закъсалия Малага 28 Ное | 19:13",
-      "url": "https://dsport.bg/atletik-bilbao-ocela-v-7-golovo-zreliste-srestu-zakasalia-malaga~245880.html",
+      "title": "Инфантино се забърка в нов скандал 28 Ное | 23:05",
+      "url": "https://dsport.bg/infantino-se-zabarka-v-nov-skandal~245897.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/athletic-bilbao-s-laliga-final-score.og.png"
+      "image": "https://dsport.bg/media/390/gettyimages-2293665156-1.og.jpg"
     },
     {
-      "title": "Никола Цолов с ценни точки в спринта на „Лусаил“ 28 Ное | 19:05",
-      "url": "https://dsport.bg/ochakvaite-na-zivo-nikola-colov-tarsi-dobar-rezultat-v-sprinta-v-katar~245866.html",
+      "title": "Шок в Перник! Металург срази Левски 28 Ное | 22:50",
+      "url": "https://dsport.bg/shok-v-pernik-metalurg-srazi-levski~245896.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/gettyimages-2307134566.og.jpg"
+      "image": "https://dsport.bg/media/390/930148332_4903358903219089_3403935834650435930_n.og.jfif"
     },
     {
-      "title": "Огромен резил за Почетино на „Олд Трафорд“: Брентфорд унизи Манчестър Юнайтед 28 Ное | 18:53",
-      "url": "https://dsport.bg/ogromen-rezil-za-pochetino-na-old-traford-brentford-unizi-manchestar-unaited~245879.html",
+      "title": "Елизара Янева с девета поредна победа и нов финал в Търнава 28 Ное | 22:33",
+      "url": "https://dsport.bg/elizara-aneva-s-deveta-poredna-pobeda-i-nov-final-v-tarnava~245886.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/gettyimages-2307258332.og.jpg"
+      "image": "https://dsport.bg/media/390/elizara_yaneva_titla_slovakiya~1.og.jpg"
     },
     {
-      "title": "Падерборн спря тока на Шалке, Кариус се сецна от вадене на топката от мрежата 28 Ное | 18:44",
-      "url": "https://dsport.bg/paderborn-spra-toka-na-shalke-karius-se-secna-ot-vadene-na-topkata-ot-mrezata~245878.html",
+      "title": "ВК ЦСКА спечели дербито със Славия в женското волейболно първенство 28 Ное | 22:18",
+      "url": "https://dsport.bg/vk-cska-specheli-derbito-sas-slavia-v-zenskoto-voleibolno-parvenstvo~245890.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/gettyimages-2307253828.og.jpg"
+      "image": "https://dsport.bg/media/390/756909-1~1.og.jpg"
     },
     {
-      "title": "„Козлите“ нанесоха историческа загуба на Лукас Петков и Елверсберг 28 Ное | 18:26",
-      "url": "https://dsport.bg/kozlite-nanesoha-istoricheska-zaguba-na-lukas-petkov-i-elversberg~245877.html",
+      "title": "25 сантиметра сняг 17 часа преди втория опит за Ботев Враца - Лудогорец 28 Ное | 22:06",
+      "url": "https://dsport.bg/25-santimetra-snag-17-chasa-predi-vtoria-opit-za-botev-vraca-ludogorec~245895.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/gettyimages-2307244501.og.jpg"
+      "image": "https://dsport.bg/media/390/1064691.og.jpg"
     }
   ]
 }
