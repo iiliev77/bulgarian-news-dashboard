@@ -1,6 +1,69 @@
 {
-  "updated": "2026-11-29T14:00:33.374305+00:00",
+  "updated": "2026-11-29T21:38:00.598756+00:00",
   "articles": [
+    {
+      "title": "Голям пожар унищожи кметството в белгийския град Намюр (ВИДЕО)",
+      "url": "https://dariknews.bg/novini/sviat/goliam-pozhar-unishtozhi-kmetstvoto-v-belgijskiia-grad-namiur-video-2473342",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51421/51421091/991-ratio-pozharna-belgiia.jpg"
+    },
+    {
+      "title": "Снегът отстъпва, но проблемите остават: още разчистват пътищата, десетки села са без ток",
+      "url": "https://dariknews.bg/novini/bylgariia/snegyt-otstypva-no-problemite-ostavat-oshte-razchistvat-pytishtata-desetki-sela-sa-bez-tok-2473341",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51421/51421086/991-ratio-sniag-zimna-obstanovka.jpg"
+    },
+    {
+      "title": "Инцидент доведе до масови закъснения и отменени влакове от Париж за Лондон",
+      "url": "https://dariknews.bg/novini/sviat/incident-dovede-do-masovi-zakysneniia-i-otmeneni-vlakove-ot-parizh-za-london-2473339",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51421/51421070/991-ratio-evrostar.jpg"
+    },
+    {
+      "title": "25 см сняг в София и до 70 см в Банкя: 172 снегорина на терен, 281 сигнала за паднали дървета",
+      "url": "https://dariknews.bg/regioni/sofiia/25-sm-sniag-v-sofiia-i-do-70-sm-v-bankia-172-snegorina-na-teren-281-signala-za-padnali-dyrveta-2473338",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51421/51421067/991-ratio-sofiia-snegorin.jpg"
+    },
+    {
+      "title": "Влошило се е състоянието на най-тежко пострадалия фен на „Левски“ в Марсилия",
+      "url": "https://dariknews.bg/novini/bylgariia/vloshilo-se-e-systoianieto-na-naj-tezhko-postradaliia-fen-na-levski-v-marsiliia-2473337",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Мигрантска вълна заля Крит, над 2000 души пристигнаха за денонощие",
+      "url": "https://dariknews.bg/novini/sviat/migrantska-vylna-zalia-krit-nad-2000-dushi-pristignaha-za-denonoshtie-2473335",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51421/51421041/991-ratio-krit-migranti.jpg"
+    },
+    {
+      "title": "Терзиев обяви 30 ноември за неучебен ден в две столични училища",
+      "url": "https://dariknews.bg/regioni/sofiia/terziev-obiavi-30-noemvri-za-neucheben-den-v-dve-stolichni-uchilishta-2473334",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51421/51421035/991-ratio-uchilishte.jpg"
+    },
+    {
+      "title": "Край на слуховете: Теа Минкова и Наум Шопов обявиха, че очакват второ дете",
+      "url": "https://dariknews.bg/novini/liubopitno/kraj-na-sluhovete-tea-minkova-i-naum-shopov-obiaviha-che-ochakvat-vtoro-dete-2473333",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51421/51421017/991-ratio-tea-minkova-i-naum-shopov.jpg"
+    },
+    {
+      "title": "Токов удар е предизвикал нова авария по топлопреносната мрежа в София",
+      "url": "https://dariknews.bg/regioni/sofiia/tokov-udar-e-predizvikal-nova-avariia-po-toploprenosnata-mrezha-v-sofiia-2473331",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51420/51420950/991-ratio-tec-sofiia.jpg"
+    },
     {
       "title": "Зеленски забрани на медиите да публикуват информация за щетите по критичната инфраструктура",
       "url": "https://dariknews.bg/novini/sviat/zelenski-zabrani-na-mediite-da-publikuvat-informaciia-za-shtetite-po-kritichnata-infrastruktura-2473330",
@@ -14,13 +77,6 @@
       "source": "DarikNews",
       "section": "news",
       "image": "https://m.netinfo.bg/media/images/51420/51420936/991-ratio-avtobus-katastrofa.jpg"
-    },
-    {
-      "title": "Синоптиците предупреждават: Очаква ни леден ден в понеделник, температурите ще са под нулата",
-      "url": "https://dariknews.bg/novini/bylgariia/sinopticite-preduprezhdavat-ochakva-ni-leden-den-v-ponedelnik-temperaturite-shte-sa-pod-nulata-2473328",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51420/51420909/991-ratio-stud.jpg"
     },
     {
       "title": "Виктория Бойкова с първи думи след отпадането си от „Игри на волята“",
@@ -86,130 +142,74 @@
       "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
-      "title": "Влак с 200 пътници остана блокиран с часове на гара Елисейна, изпращат дизелов локомотив",
-      "url": "https://dariknews.bg/novini/bylgariia/vlak-s-200-pytnici-ostana-blokiran-s-chasove-na-gara-elisejna-izprashtat-dizelov-lokomotiv-2473317",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51420/51420837/991-ratio-relsi-vlak-sniag.jpg"
-    },
-    {
-      "title": "Снегът забави полетите на летище „Васил Левски“ в София, пътници чакат с часове",
-      "url": "https://dariknews.bg/regioni/sofiia/snegyt-zabavi-poletite-na-letishte-vasil-levski-v-sofiia-pytnici-chakat-s-chasove-2473316",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Разкрита е тайната на най-големия кратер на Луната",
-      "url": "https://dariknews.bg/novini/tehnologii/razkrita-e-tajnata-na-naj-golemiia-krater-na-lunata-2473287",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/46056/46056779/991-ratio-luna-lunata.jpg"
-    },
-    {
-      "title": "Автобус се преобърна на пътя Кубрат – Завет",
-      "url": "https://dariknews.bg/regioni/razgrad/avtobus-se-preobyrna-na-pytia-kubrat-zavet-2473315",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51420/51420823/991-ratio-avtobus-sniag.jpg"
-    },
-    {
-      "title": "Мъж загина при челен сблъсък между две коли край Дулово",
-      "url": "https://dariknews.bg/regioni/silistra/myzh-zagina-pri-chelen-sblysyk-mezhdu-dve-koli-kraj-dulovo-2473314",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51345/51345599/991-ratio-katastrofa.jpg"
-    },
-    {
-      "title": "Танкерът „Кайрос“ заседна на метри от жилищни сгради край Созопол (ВИДЕО/СНИМКИ)",
-      "url": "https://dariknews.bg/regioni/burgas/tankeryt-kajros-zasedna-na-metri-ot-zhilishtni-sgradi-kraj-sozopol-videosnimki-2473313",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/dariknews/images/loader.png"
-    },
-    {
-      "title": "„Спартан“ върна в България двама от пострадалите фенове на „Левски“ (СНИМКИ)",
-      "url": "https://dariknews.bg/novini/bylgariia/spartan-vyrna-v-bylgariia-dvama-ot-postradalite-fenove-na-levski-snimki-2473312",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Отложиха посрещането на минния ловец „Бриз“ заради лошото време",
-      "url": "https://dariknews.bg/regioni/burgas/otlozhiha-posreshtaneto-na-minniia-lovec-briz-zaradi-loshoto-vreme-2473311",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51420/51420808/991-ratio-sniag-more.jpg"
-    },
-    {
-      "title": "На живо: Арда води на ЦСКА 1948 29 Ное | 15:57",
-      "url": "https://dsport.bg/na-zivo-machat-arda-cska-1948-ste-se-zabavi-s-polovin-chas-sastavi~245932.html",
+      "title": "Легендата Рей Мистерио обяви кога слага край на кариерата си 29 Ное | 23:28",
+      "url": "https://dsport.bg/legendata-rei-misterio-se-otkazva~245983.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/936538808_1865274437827151_4843463865749588777_n.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2216154523.og.jpg"
     },
     {
-      "title": "На живо: Септември - Левски, много ротации от Веласкес, мачът започва със закъснение 29 Ное | 15:52",
-      "url": "https://dsport.bg/v-zimnata-prikazka-mach-mezdu-septemvri-i-levski-po-skoro-ste-ima~245937.html",
+      "title": "Нападател на Интер обсебен от GTA VI 29 Ное | 23:23",
+      "url": "https://dsport.bg/napadatel-na-inter-e-nai-golemiat-fen-na-gta-vi~245982.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/vasillevskistadium2.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2307371288.og.jpg"
     },
     {
-      "title": "В битката край Мърси имаше хляб и зрелища, но не и победител 29 Ное | 15:49",
-      "url": "https://dsport.bg/na-zivo-evertan-livarpul-sastavi~245933.html",
+      "title": "Шоу в Атина: Десподов влезе, ПАОК върна два гола, но грохна в края срещу АЕК 29 Ное | 23:10",
+      "url": "https://dsport.bg/shou-v-atina-despodov-vleze-paok-varna-dva-gola-no-grohna-v-kraa-srestu-aek~245981.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/gettyimages-2307356699~1.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2245380586~1.og.jpg"
     },
     {
-      "title": "Лош късмет в Катар попречи на Цолов да си върне първото място в класирането 29 Ное | 15:31",
-      "url": "https://dsport.bg/losh-kasmet-v-katar-poprechi-na-colov-da-si-varne-parvoto-masto-v-klasiraneto~245940.html",
+      "title": "Манчестър Сити избухна - иска официално обяснение от съдиите след мача с Арсенал 29 Ное | 22:33",
+      "url": "https://dsport.bg/manchestar-siti-s-deklaracia-sled-macha-s-arsenal~245980.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/gettyimages-2307364307.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2307402733.og.jpg"
     },
     {
-      "title": "Още една контузия в Байерн – поливалентен играч аут за дълго време 29 Ное | 15:23",
-      "url": "https://dsport.bg/oste-edna-kontuzia-v-baiern-polivalenten-igrach-aut-za-dalgo-vreme~245941.html",
+      "title": "Байер Леверкузен с голям обрат в леговището на Борусия Дортмунд 29 Ное | 22:25",
+      "url": "https://dsport.bg/baier-leverkuzen-s-golam-obrat-v-legovisteto-na-borusia-dortmund~245979.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/gettyimages-2306207802.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2307414073.og.jpg"
     },
     {
-      "title": "Снегът отложи още един мач от Втора лига 29 Ное | 14:51",
-      "url": "https://dsport.bg/snegat-otlozi-oste-edin-mach-ot-vtora-liga~245939.html",
+      "title": "Цолов: Не обичам да обвинявам късмета, но напоследък сякаш нещата просто не се развиват в наша полза 29 Ное | 21:57",
+      "url": "https://dsport.bg/colov-ne-obicham-da-obvinavam-kasmeta-no-naposledak-sakash-nestata-prosto-ne-se-razvivat-v-nasha-polza~245978.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/gettyimages-1363458813-8.l.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2306973285~1.og.jpg"
     },
     {
-      "title": "Подаден е сигнал до Софийската градска прокуратура заради инцидентите в Марсилия 29 Ное | 14:46",
-      "url": "https://dsport.bg/podaden-e-signal-do-sofiiskata-gradska-prokuratura-zaradi-incidentite-v-marsilia~245938.html",
+      "title": "Братя Николови блестят при победа на Лубе срещу Пиаченца 29 Ное | 21:46",
+      "url": "https://dsport.bg/brata-nikolovi-blestat-pri-pobeda-na-lube-srestu-piachenca~245977.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/1064219-1.og.jpg"
+      "image": "https://dsport.bg/media/390/8i4a3683.og.jfif"
     },
     {
-      "title": "Кошмар в снега: баскетболистките на Славия оцеляха в 9-часов ад по пътя от Монтана 29 Ное | 14:27",
-      "url": "https://dsport.bg/koshmar-v-snega-basketbolistkite-na-slavia-ocelaha-v-9-chasov-ad-po-pata-ot-montana~245936.html",
+      "title": "Виляреал ликува във Виго, грузинец над всички 29 Ное | 21:37",
+      "url": "https://dsport.bg/vilareal-likuva-vav-vigo~245976.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/2113957332.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2307404601.og.jpg"
     },
     {
-      "title": "Фенове на Добруджа попаднаха в снежния капан на връщане от другия край на България 29 Ное | 14:17",
-      "url": "https://dsport.bg/fenove-na-dobrudza-popadnaha-v-sneznia-kapan-na-vrastane-ot-drugia-krai-na-balgaria~245935.html",
+      "title": "Четвърта поредна победа за Дея спорт 29 Ное | 21:23",
+      "url": "https://dsport.bg/chetvarta-poredna-pobeda-za-dea-sport~245975.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/29.11-2~2.og.jpg"
+      "image": "https://dsport.bg/media/390/1057879.og.jpg"
     },
     {
-      "title": "Министърът на спорта: Надяваме се срещата между Септември и Левски да се проведе (ВИДЕО) 29 Ное | 13:45",
-      "url": "https://dsport.bg/ministarat-na-sporta-nadavame-se-srestata-mezdu-septemvri-i-levski-da-se-provede-video~245934.html",
+      "title": "Рома разстреля Монца за едно полувреме 29 Ное | 20:59",
+      "url": "https://dsport.bg/roma-razstrela-monca-za-edno-poluvreme~245973.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/390/29.11-1~3.og.jpg"
+      "image": "https://dsport.bg/media/390/gettyimages-2307397539.og.jpg"
     }
   ]
 }
