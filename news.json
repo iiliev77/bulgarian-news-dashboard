@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:38:00.598756+00:00",
+  "updated": "2026-11-30T02:55:52.216416+00:00",
   "articles": [
     {
       "title": "Голям пожар унищожи кметството в белгийския град Намюр (ВИДЕО)",
@@ -27,7 +27,7 @@
       "url": "https://dariknews.bg/regioni/sofiia/25-sm-sniag-v-sofiia-i-do-70-sm-v-bankia-172-snegorina-na-teren-281-signala-za-padnali-dyrveta-2473338",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51421/51421067/991-ratio-sofiia-snegorin.jpg"
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
       "title": "Влошило се е състоянието на най-тежко пострадалия фен на „Левски“ в Марсилия",
@@ -142,6 +142,34 @@
       "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
+      "title": "Доминацията на Италия продължава! „Скуадра адзура“ измъкна Купа Дейвис за сметка на Испания 30 Ное | 00:12",
+      "url": "https://dsport.bg/dominaciata-prodalzava-italia-otnovo-vze-kupa-deivis-pod-nosa-na-ispania~245987.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/390/gettyimages-2307423487.og.jpg"
+    },
+    {
+      "title": "Севиля надви Реал Сосиедад в голов трилър 29 Ное | 23:59",
+      "url": "https://dsport.bg/sevila-pokaza-duh-v-san-sebastian-real-sosiedad-s-vtora-poredna-zaguba~245986.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/390/gettyimages-2307423679.og.jpg"
+    },
+    {
+      "title": "Монако обърна Лион в дома на „хлапетата“, ключова ВАР намеса в края 29 Ное | 23:49",
+      "url": "https://dsport.bg/monako-obarna-lion-v-doma-na-hlapetata~245985.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/390/hyuuep2wuaasp0h.og.jpg"
+    },
+    {
+      "title": "Ново шоу край езерото, Комо разпердушини Ювентус 29 Ное | 23:30",
+      "url": "https://dsport.bg/novo-shou-ot-niko-pas-komo-razperdushini-deset-ot-uventus~245984.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/390/gettyimages-2307421014.og.jpg"
+    },
+    {
       "title": "Легендата Рей Мистерио обяви кога слага край на кариерата си 29 Ное | 23:28",
       "url": "https://dsport.bg/legendata-rei-misterio-se-otkazva~245983.html",
       "source": "Dsport",
@@ -182,34 +210,6 @@
       "source": "Dsport",
       "section": "sport",
       "image": "https://dsport.bg/media/390/gettyimages-2306973285~1.og.jpg"
-    },
-    {
-      "title": "Братя Николови блестят при победа на Лубе срещу Пиаченца 29 Ное | 21:46",
-      "url": "https://dsport.bg/brata-nikolovi-blestat-pri-pobeda-na-lube-srestu-piachenca~245977.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/390/8i4a3683.og.jfif"
-    },
-    {
-      "title": "Виляреал ликува във Виго, грузинец над всички 29 Ное | 21:37",
-      "url": "https://dsport.bg/vilareal-likuva-vav-vigo~245976.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/390/gettyimages-2307404601.og.jpg"
-    },
-    {
-      "title": "Четвърта поредна победа за Дея спорт 29 Ное | 21:23",
-      "url": "https://dsport.bg/chetvarta-poredna-pobeda-za-dea-sport~245975.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/390/1057879.og.jpg"
-    },
-    {
-      "title": "Рома разстреля Монца за едно полувреме 29 Ное | 20:59",
-      "url": "https://dsport.bg/roma-razstrela-monca-za-edno-poluvreme~245973.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/390/gettyimages-2307397539.og.jpg"
     }
   ]
 }
