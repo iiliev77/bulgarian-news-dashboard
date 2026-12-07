@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-06T21:25:01.713985+00:00",
+  "updated": "2026-12-07T02:44:01.812872+00:00",
   "articles": [
+    {
+      "title": "Зеленски е на посещение във Великобритания",
+      "url": "https://dariknews.bg/novini/sviat/zelenski-e-na-poseshtenie-vyv-velikobritaniia-2473947",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51425/51425470/991-ratio-andi-byrman.jpg"
+    },
     {
       "title": "Варна запали коледната елха с празничен концерт и заря (СНИМКИ)",
       "url": "https://dariknews.bg/regioni/varna/varna-zapali-kolednata-elha-s-praznichen-koncert-i-zaria-snimki-2473946",
@@ -135,11 +142,32 @@
       "image": "https://m.netinfo.bg/media/images/51421/51421125/991-ratio-varna-sniag.jpg"
     },
     {
-      "title": "Юлия от Игрите призна, че е обвързана - Марио ли е избраникът ѝ?",
-      "url": "https://dariknews.bg/novini/liubopitno/iuliia-ot-igrite-prizna-che-e-obvyrzana-mario-li-e-izbranikyt--2473920",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/dariknews/images/loader.png"
+      "title": "Мачът на сезона в Ла Лига! Бетис съкруши Атлетико в епос за поколенията с 11 гола (ВИДЕО) 07 Дек | 00:08",
+      "url": "https://dsport.bg/machat-na-sezona-v-la-liga-betis-sakrushi-atletiko-v-epos-za-pokoleniata-s-11-gola~246546.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/gettyimages-2308589553.og.jpg"
+    },
+    {
+      "title": "Олимпик Марсилия спечели дербито с Ница след фамозен гол в добавеното време 06 Дек | 23:52",
+      "url": "https://dsport.bg/olimpik-marsilia-specheli-derbito-s-nica-sled-famozen-gol-v-dobavenoto-vreme~246545.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/screenshot-2026-12-06-235306.og.png"
+    },
+    {
+      "title": "Милан се измъчи с Парма, но задна ножица изкачи „росонерите“ на второто място 06 Дек | 23:43",
+      "url": "https://dsport.bg/milan-se-izmachi-s-parma-no-zadna-nozica-izkachi-rosonerite-na-vtoroto-masto~246544.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/gettyimages-2308585522.og.jpg"
+    },
+    {
+      "title": "Одермат спечели гигантския слалом в Бийвър Крийк 06 Дек | 23:24",
+      "url": "https://dsport.bg/odermat-specheli-gigantskia-slalom-v-biivar-kriik~246543.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/gettyimages-2308583993.og.jpg"
     },
     {
       "title": "„Антинацистка Марсилия“: Феновете на Олимпик излязоха на шествие срещу расизма 06 Дек | 23:02",
@@ -182,34 +210,6 @@
       "source": "Dsport",
       "section": "sport",
       "image": "https://dsport.bg/media/391/image_1796581467_24156.og.jpeg"
-    },
-    {
-      "title": "Рен спечели надвкарването с Брест 06 Дек | 21:06",
-      "url": "https://dsport.bg/ren-specheli-nadvkarvaneto-s-brest~246535.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/391/screenshot-2026-12-06-205407.og.png"
-    },
-    {
-      "title": "Ювентус отново мачка вкъщи 06 Дек | 20:50",
-      "url": "https://dsport.bg/uventus-otnovo-machka-vkasti~246536.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/391/gettyimages-2308563323.og.jpg"
-    },
-    {
-      "title": "Лукас Петков с асистенция при разгром на Елверсберг срещу Щутгарт 06 Дек | 20:37",
-      "url": "https://dsport.bg/lukas-petkov-s-asistencia-pri-razgrom-na-elversberg-srestu-stutgart~246531.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/391/gettyimages-2308563964.og.jpg"
-    },
-    {
-      "title": "Наказание съкруши Макларън за радост на Ред Бул след Гран При на Абу Даби 06 Дек | 20:32",
-      "url": "https://dsport.bg/nakazanie-sakushi-maklaran-za-radost-na-red-bul-sled-gran-pri-na-abu-dabi~246533.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/391/gettyimages-2308534132.og.jpg"
     }
   ]
 }
