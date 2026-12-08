@@ -1,145 +1,215 @@
 {
-  "updated": "2026-12-08T01:53:57.036934+00:00",
+  "updated": "2026-12-08T12:31:43.130437+00:00",
   "articles": [
     {
-      "title": "Постоянен арест за шофьора, хванат с 628 кг марихуана на „Кулата“",
-      "url": "https://dariknews.bg/regioni/blagoevgrad/postoianen-arest-za-shofiora-hvanat-s-628-kg-marihuana-na-kulata-2474057",
+      "title": "Хванаха недекларирани евро и щатски долари на „Капитан Андреево“",
+      "url": "https://dariknews.bg/regioni/haskovo/hvanaha-nedeklarirani-evro-i-shtatski-dolari-na-kapitan-andreevo-2474119",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51426/51426151/991-ratio-kapitan-andreevo-valuta-dolari.jpg"
+    },
+    {
+      "title": "Един глас не достигна на „Алтернатива за Германия“ за премиерския пост",
+      "url": "https://dariknews.bg/novini/sviat/edin-glas-ne-dostigna-na-alternativa-za-germaniia-za-premierskiia-post-2474118",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51426/51426150/991-ratio-germaniia-ibzori.jpg"
+    },
+    {
+      "title": "Софиянци да решат съдбата на „Топлофикация“: БСП иска референдум и оставката на Терзиев",
+      "url": "https://dariknews.bg/regioni/sofiia/sofiianci-da-reshat-sydbata-na-toplofikaciia-bsp-iska-referendum-i-ostavkata-na-terziev-2474116",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51308/51308431/991-ratio-krum-zarkov-bsp.jpg"
+    },
+    {
+      "title": "Екшън в Софийско: От силна музика и агресия до удар с метален стол по главата на полицай",
+      "url": "https://dariknews.bg/regioni/sofiia/ekshyn-v-sofijsko-ot-silna-muzika-i-agresiia-do-udar-s-metalen-stol-po-glavata-na-policaj-2474117",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/48104/48104792/991-ratio-policejska-lampa.jpg"
+    },
+    {
+      "title": "Приятел вместо шофьора: Разкриха схема за подмяна на кръвна проба за наркотици в Девня",
+      "url": "https://dariknews.bg/regioni/varna/priiatel-vmesto-shofiora-razkriha-shema-za-podmiana-na-kryvna-proba-za-narkotici-v-devnia-2474115",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51320/51320966/991-ratio-shofior.jpg"
+    },
+    {
+      "title": "Манолова: Останалите без парно и топла вода столичани ще получат неустойки във фактурите за ноември (НА ЖИВО)",
+      "url": "https://dariknews.bg/regioni/sofiia/manolova-ostanalite-bez-parno-i-topla-voda-stolichani-shte-poluchat-neustojki-vyv-fakturite-za-noemvri-na-zhivo-2474114",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/47752/47752572/991-ratio-maia-manolova.jpg"
+    },
+    {
+      "title": "Почина дългогодишният директор на математическата гимназия и почетен гражданин на Видин Георги Иванчев",
+      "url": "https://dariknews.bg/regioni/vidin/pochina-dylgogodishniiat-direktor-na-matematicheskata-gimnaziia-i-pocheten-grazhdanin-na-vidin-georgi-ivanchev-2474113",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51000/51000744/991-ratio-svesht.jpg"
+    },
+    {
+      "title": "Остава в ареста непълнолетно момче, обвинено в убийство през април във Варна",
+      "url": "https://dariknews.bg/regioni/varna/ostava-v-aresta-nepylnoletno-momche-obvineno-v-ubijstvo-prez-april-vyv-varna-2474112",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51229/51229476/991-ratio-beleznici-arest.jpg"
+    },
+    {
+      "title": "От 1 януари: България се разделя на четири региона за планиране",
+      "url": "https://dariknews.bg/novini/bylgariia/ot-1-ianuari-bylgariia-se-razdelia-na-chetiri-regiona-za-planirane-2474111",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50948/50948507/991-ratio-bylgariia-karta.jpg"
+    },
+    {
+      "title": "България и Мароко обсъждат откриването на директна авиолиния София - Маракеш",
+      "url": "https://dariknews.bg/novini/bylgariia/bylgariia-i-maroko-obsyzhdat-otkrivaneto-na-direktna-avioliniia-sofiia-marakesh-2474110",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/37804/37804982/991-ratio-marakesh-maroko.jpg"
+    },
+    {
+      "title": "Столична община алармира: „Прогресивна България“ отказа финансирането за нови училища, ясли и градини",
+      "url": "https://dariknews.bg/regioni/sofiia/stolichna-obshtina-alarmira-progresivna-bylgariia-otkaza-finansiraneto-za-novi-uchilishta-iasli-i-gradini-2474109",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51171/51171912/991-ratio-dete-uchilishte.jpg"
+    },
+    {
+      "title": "Ива Петрова: Ситуацията с електроснабдяването у нас засега е спокойна",
+      "url": "https://dariknews.bg/novini/bylgariia/iva-petrova-situaciiata-s-elektrosnabdiavaneto-u-nas-zasega-e-spokojna-2474107",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51426/51426109/991-ratio-iva-petrova.jpg"
+    },
+    {
+      "title": "BILLA представя „Taste of Asia“ и кани клиентите си на кулинарно пътешествие",
+      "url": "https://dariknews.bg/novini/plateni-publikacii/billa-predstavia-taste-of-asia-i-kani-klientite-si-na-kulinarno-pyteshestvie-2474023",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51425/51425706/991-ratio-aziia-v-bila.jpg"
+    },
+    {
+      "title": "Изолираното момиче от „Люлин” ще бъде настанено в социална услуга, а братчето му при роднини",
+      "url": "https://dariknews.bg/regioni/sofiia/izoliranoto-momiche-ot-liulin-shte-byde-nastaneno-v-socialna-usluga-a-bratcheto-mu-pri-rodnini-2474105",
       "source": "DarikNews",
       "section": "news",
       "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
-      "title": "Главният секретар на НАТО: Около 700 000 руски войници са загинали във войната срещу Украйна",
-      "url": "https://dariknews.bg/novini/sviat/glavniiat-sekretar-na-nato-okolo-700-000-ruski-vojnici-sa-zaginali-vyv-vojnata-sreshtu-ukrajna-2474056",
+      "title": "Каква ще е съдбата на столичната линия 204 след срещи с кмета на Красно село и общински съветници",
+      "url": "https://dariknews.bg/regioni/sofiia/kakva-shte-e-sydbata-na-stolichnata-liniia-204-sled-sreshti-s-kmeta-na-krasno-selo-i-obshtinski-syvetnici-2474106",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51324/51324053/991-ratio-ruski-vojnici.jpg"
+      "image": "https://m.netinfo.bg/media/images/51422/51422971/991-ratio-avtobus-204.jpg"
     },
     {
-      "title": "Йотова: Еврото е само инструмент, от нашата амбиция и отговорност зависи то да подпомогне развитието на страната",
-      "url": "https://dariknews.bg/novini/bylgariia/iotova-evroto-e-samo-instrument-ot-nashata-ambiciia-i-otgovornost-zavisi-to-da-podpomogne-razvitieto-na-stranata-2474055",
+      "title": "Задържаха мъж, отправял закана за убийство към длъжностно лице в Шуменско",
+      "url": "https://dariknews.bg/regioni/shumen/zadyrzhaha-myzh-otpravial-zakana-za-ubijstvo-kym-dlyzhnostno-lice-v-shumensko-2474103",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425950/991-ratio-iliiana-iotova.jpg"
+      "image": "https://m.netinfo.bg/media/images/51351/51351705/991-ratio-arest-policiia-myzh-zadyrzhan-myzh.jpg"
     },
     {
-      "title": "Свещите на Ханукията бяха запалени в Софийската синагога",
-      "url": "https://dariknews.bg/regioni/sofiia/sveshtite-na-hanukiiata-biaha-zapaleni-v-sofijskata-sinagoga-2474052",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425948/991-ratio-svesht.jpg"
-    },
-    {
-      "title": "Известна фигура от албанските криминални среди оцеля при покушение в Тирана",
-      "url": "https://dariknews.bg/novini/sviat/izvestna-figura-ot-albanskite-kriminalni-sredi-ocelia-pri-pokushenie-v-tirana-2474053",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50822/50822579/991-ratio-pistolet-oryzhie.jpg"
-    },
-    {
-      "title": "Рисковете от отоплението на ток: Как да предпазим дома си от пожар? (ВИДЕО)",
-      "url": "https://dariknews.bg/novini/bylgariia/riskovete-ot-otoplenieto-na-tok-kak-da-predpazim-doma-si-ot-pozhar-video-2474054",
+      "title": "Държавата изпраща екипи за възстановяване на парното в София, създават координационен център",
+      "url": "https://dariknews.bg/novini/bylgariia/dyrzhavata-izprashta-ekipi-za-vyzstanoviavane-na-parnoto-v-sofiia-syzdavat-koordinacionen-centyr-2474102",
       "source": "DarikNews",
       "section": "news",
       "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
-      "title": "Първа официална среща между Зеленски и принц Уилям в Лондон",
-      "url": "https://dariknews.bg/novini/sviat/pyrva-oficialna-sreshta-mezhdu-zelenski-i-princ-uiliam-v-london-2474051",
+      "title": "„Защо пенсионерите да чакат до юли?“: Искат увеличение на пенсиите още от януари",
+      "url": "https://dariknews.bg/novini/bylgariia/zashto-pensionerite-da-chakat-do-iuli-iskat-uvelichenie-na-pensiite-oshte-ot-ianuari-2474101",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425471/991-ratio-volodimir-zelenski.jpg"
+      "image": "https://m.netinfo.bg/media/images/51276/51276395/991-ratio-pensioner.jpg"
     },
     {
-      "title": "Комисията по околна среда прие на второ четене промените в Закона за водите",
-      "url": "https://dariknews.bg/novini/bylgariia/komisiiata-po-okolna-sreda-prie-na-vtoro-chetene-promenite-v-zakona-za-vodite-2474049",
+      "title": "ВиК отстранява аварии в четири общини в Хасковско, очаква се водата да бъде пусната до края на деня",
+      "url": "https://dariknews.bg/regioni/haskovo/vik-otstraniava-avarii-v-chetiri-obshtini-v-haskovsko-ochakva-se-vodata-da-byde-pusnata-do-kraia-na-denia-2474099",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425942/991-ratio-komisiia.jpg"
+      "image": "https://m.netinfo.bg/media/images/51367/51367936/991-ratio-prodylzhava-rabotata-po-prehvyrliane-na-voda-ot-reka-dunav-kym.jpg"
     },
     {
-      "title": "Децата на Хари и Меган проговориха в празнично радиопредаване с американски акцент",
-      "url": "https://dariknews.bg/novini/liubopitno/decata-na-hari-i-megan-progovoriha-v-praznichno-radiopredavane-s-amerikanski-akcent-2474048",
+      "title": "Подготвят реформа в ТЕЛК: Държавата търси по-обективна оценка и по-строг контрол",
+      "url": "https://dariknews.bg/novini/bylgariia/podgotviat-reforma-v-telk-dyrzhavata-tyrsi-po-obektivna-ocenka-i-po-strog-kontrol-2474098",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425836/991-ratio-hari-i-megan.jpg"
+      "image": "https://m.netinfo.bg/media/images/51426/51426047/991-ratio-krygla-masa-posvetena-na-politikite-za-horata-s-uvrezhdaniia.jpg"
     },
     {
-      "title": "Изведоха от реанимация 7-годишното дете, пострадало при пожара в „Младост“",
-      "url": "https://dariknews.bg/regioni/sofiia/izvedoha-ot-reanimaciia-7-godishnoto-dete-postradalo-pri-pozhara-v-mladost-2474047",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425829/991-ratio-pozhar-mladost-1.jpg"
+      "title": "Може ли Мареска да напусне Манчестър Сити, ако клубът бъде изхвърлен от Висшата лига? 08 Дек | 14:22",
+      "url": "https://dsport.bg/moze-li-mareska-da-napusne-manchestar-siti-ako-klubat-bade-izhvarlen-ot-visshata-liga~246628.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/gettyimages-2299997968~1.og.jpg"
     },
     {
-      "title": "Терзиев отговори на Йотова: Правите ли разлика между приватизация и концесия",
-      "url": "https://dariknews.bg/regioni/sofiia/terziev-otgovori-na-iotova-pravite-li-razlika-mezhdu-privatizaciia-i-koncesiia-2474046",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425826/991-ratio-iotova-terziev.jpg"
+      "title": "Весела Лечева се срещна с Кърсти Ковънтри в Хонг Конг 08 Дек | 14:03",
+      "url": "https://dsport.bg/vesela-lecheva-se-srestna-s-karsti-kovantri-v-hong-kong~246626.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/lecheva_kovantri~1.og.jpg"
     },
     {
-      "title": "Три институции обсъдиха бъдещето на Княжеската градина в София",
-      "url": "https://dariknews.bg/regioni/sofiia/tri-institucii-obsydiha-bydeshteto-na-kniazheskata-gradina-v-sofiia-2474044",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425806/991-ratio-miloshev.jpg"
+      "title": "Христо Стоичков: Спортът ни остава без кислород! 08 Дек | 13:45",
+      "url": "https://dsport.bg/hristo-stoichkov-sportat-ni-ostava-bez-kislorod~246625.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/746654-1-2-1-1.og.jpg"
     },
     {
-      "title": "Без нови общински проекти в бюджета за 2027 година, първо финансират започнатите",
-      "url": "https://dariknews.bg/novini/bylgariia/bez-novi-obshtinski-proekti-v-biudzheta-za-2027-godina-pyrvo-finansirat-zapochnatite-2474043",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425802/991-ratio-gylyb-donev.jpg"
+      "title": "Боримиров: Левски е институция и ще помагаме на всеки един фен 08 Дек | 13:31",
+      "url": "https://dsport.bg/borimirov-levski-e-institucia-i-ste-pomagame-na-vseki-edin-fen~246624.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/984191-1~1.og.jpg"
     },
     {
-      "title": "Свлачище затвори пътя Бачково-Смолян, движението се пренасочва",
-      "url": "https://dariknews.bg/regioni/Smolyan/svlachishte-zatvori-pytia-bachkovo-smolian-dvizhenieto-se-prenasochva-2474042",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51414/51414351/991-ratio-asparuhovo-svlachishte.jpg"
+      "title": "Тодор Батков: Всички пострадали фенове ще заведат иск за вреди 08 Дек | 13:19",
+      "url": "https://dsport.bg/todor-batkov-vsichki-postradali-fenove-ste-zavedat-isk-za-vredi~246623.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/541769870_758691157142396_7570678106319507624_n~1.og.jpg"
     },
     {
-      "title": "Бюджетната комисия одобри на второ четене бюджета на НЗОК за 2027 година",
-      "url": "https://dariknews.bg/novini/bylgariia/biudzhetnata-komisiia-odobri-na-vtoro-chetene-biudzheta-na-nzok-za-2027-godina-2474040",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50113/50113162/991-ratio-nzok.jpg"
+      "title": "Изписват от ВМА пострадалите фенове на Левски 08 Дек | 13:15",
+      "url": "https://dsport.bg/izpisvat-ot-vma-postradalite-fenove-na-levski~246614.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/1062915-2-1.og.jpg"
     },
     {
-      "title": "След 42 дни без нови случаи: Нигерия обяви край на епидемията от ебола",
-      "url": "https://dariknews.bg/novini/sviat/sled-42-dni-bez-novi-sluchai-nigeriia-obiavi-kraj-na-epidemiiata-ot-ebola-2474039",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51331/51331030/991-ratio-zdravnite-vlasti-zasilvat-operaciite-si-za-ovladiavane-na-smyrtonosnata-epidemiia.jpg"
+      "title": "Доналд Тръмп получи шампионски пръстен от Ню Йорк Никс 08 Дек | 13:13",
+      "url": "https://dsport.bg/donald-tramp-poluchi-shampionski-prasten-ot-nu-iork-niks~246622.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/gettyimages-2280583700.og.jpg"
     },
     {
-      "title": "Обявиха номинациите за „Златен глобус“: „Одисея“ води в надпреварата, сред претендентите е и Юра Борисов",
-      "url": "https://dariknews.bg/novini/liubopitno/obiaviha-nominaciite-za-zlaten-globus-odiseia-vodi-v-nadprevarata-sred-pretendentite-e-i-iura-borisov-2474037",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425782/991-ratio-zlaten-globus.jpg"
+      "title": "Флорентино Перес претърпя успешна операция 08 Дек | 12:56",
+      "url": "https://dsport.bg/florentino-peres-pretarpa-uspeshna-operacia~246621.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/gettyimages-2276275895-1~1.og.jpg"
     },
     {
-      "title": "Йотова посети Института за компютърни науки, изкуствен интелект и технологии",
-      "url": "https://dariknews.bg/novini/bylgariia/iotova-poseti-instituta-za-kompiutyrni-nauki-izkustven-intelekt-i-tehnologii-2474038",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51425/51425783/991-ratio-prezidentyt-iliiana-iotova-poseti-instituta-za-kompiutyrni-nauki.jpg"
+      "title": "Кевин де Бройне иска да напусне Наполи 08 Дек | 12:38",
+      "url": "https://dsport.bg/kevin-de-broine-iska-da-napusne-napoli~246620.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/gettyimages-2276125045-1.og.jpg"
     },
     {
-      "title": "За първи път: Отделят 3 млн. евро за безплатни инсулинови помпи за деца с диабет",
-      "url": "https://dariknews.bg/novini/bylgariia/za-pyrvi-pyt-otdeliat-3-mln.-evro-za-bezplatni-insulinovi-pompi-za-deca-s-diabet-2474036",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50146/50146295/991-ratio-diabet.jpg"
-    },
-    {
-      "title": "„Топлофикация София“ ще изплати около 1,5 млн. евро компенсации на засегнатите клиенти",
-      "url": "https://dariknews.bg/regioni/sofiia/toplofikaciia-sofiia-shte-izplati-okolo-15-mln.-evro-kompensacii-na-zasegnatite-klienti-2474035",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/smileys/lightbulb.png"
+      "title": "Меси откровено за смъртта на баща си: Беше ми изключително трудно отново да открия това щастие и радост на терена 08 Дек | 12:24",
+      "url": "https://dsport.bg/mesi-otkroveno-za-smartta-na-basta-si-beshe-mi-izkluchitelno-trudno-otnovo-da-otkria-tova-stastie-i-radost-na-terena~246619.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/391/gettyimages-2308253223.og.jpg"
     }
   ]
 }
