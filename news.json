@@ -1,9 +1,51 @@
 {
-  "updated": "2026-12-17T19:01:45.063177+00:00",
+  "updated": "2026-12-17T22:43:45.966299+00:00",
   "articles": [
     {
-      "title": "Смъртоносна опасност край Мъглиж: Отровиха кучета за трюфели, експерти предупреждават за риск за хората",
-      "url": "https://dariknews.bg/regioni/stara-zagora/smyrtonosna-opasnost-kraj-myglizh-otroviha-kucheta-za-triufeli-eksperti-preduprezhdavat-za-risk-za-horata-2475001",
+      "title": "„Детето постъпи в крайно тежко състояние“: Първа позиция на болницата в Плевен",
+      "url": "https://dariknews.bg/regioni/pleven/deteto-postypi-v-krajno-tezhko-systoianie-pyrva-poziciia-na-bolnicata-v-pleven-2475008",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51147/51147120/991-ratio-bolnica.jpg"
+    },
+    {
+      "title": "България поема председателството на SEPCA през 2027 г.",
+      "url": "https://dariknews.bg/novini/bylgariia/bylgariia-poema-predsedatelstvoto-na-sepca-prez-2027-g-2475007",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51430/51430713/991-ratio-bylgariia-poema-predsedatelstvoto-na-sepca-za-2027.jpg"
+    },
+    {
+      "title": "Зеленски настоява за повече ракети срещу руски удари",
+      "url": "https://dariknews.bg/novini/sviat/zelenski-nastoiava-za-poveche-raketi-sreshtu-ruski-udari-2475006",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50724/50724656/991-ratio-mark-riute.jpg"
+    },
+    {
+      "title": "Помощ за хора в уязвимо положение: Ваучери за над 530 000 българи",
+      "url": "https://dariknews.bg/novini/bylgariia/pomosht-za-hora-v-uiazvimo-polozhenie-vaucheri-za-nad-530-000-bylgari-2475005",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51430/51430706/991-ratio-hranitelni-produkti.jpg"
+    },
+    {
+      "title": "Путин е категоричен: Русия е готова да се защити срещу всяко нападение",
+      "url": "https://dariknews.bg/novini/sviat/putin-e-kategorichen-rusiia-e-gotova-da-se-zashtiti-sreshtu-vsiako-napadenie-2475004",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51430/51430704/991-ratio-vladimir-putin.jpg"
+    },
+    {
+      "title": "България има нов тото милионер - ето колко е джакпотът",
+      "url": "https://dariknews.bg/novini/bylgariia/bylgariia-ima-nov-toto-milioner-eto-kolko-e-dzhakpotyt-2475003",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51163/51163716/991-ratio-pechalba-toto-lotariia.jpg"
+    },
+    {
+      "title": "Смъртоносна опасност край Мъглиж: Отровиха кучета за трюфели, има за риск за хората",
+      "url": "https://dariknews.bg/regioni/stara-zagora/smyrtonosna-opasnost-kraj-myglizh-otroviha-kucheta-za-triufeli-ima-za-risk-za-horata-2475001",
       "source": "DarikNews",
       "section": "news",
       "image": "https://m.netinfo.bg/media/images/51284/51284506/991-ratio-kuche.jpg"
@@ -86,13 +128,6 @@
       "image": "https://m.netinfo.bg/media/images/51421/51421129/991-ratio-donald-trymp.jpg"
     },
     {
-      "title": "Жълт код за гъсти мъгли в 13 области",
-      "url": "https://dariknews.bg/novini/bylgariia/zhylt-kod-za-gysti-mygli-v-13-oblasti-2474987",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50684/50684967/991-ratio-mygla-sofiia.jpg"
-    },
-    {
       "title": "Освобождават директорите на УМБАЛ „Свети Георги“ и УМБАЛ-Пловдив",
       "url": "https://dariknews.bg/novini/bylgariia/osvobozhdavat-direktorite-na-umbal-sveti-georgi-i-umbal-plovdiv-2474986",
       "source": "DarikNews",
@@ -107,109 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51430/51430662/991-ratio-docova-otkri-postoianna-ekspoziciia-s-portretite-na-predsedatelite-na-ns.jpg"
     },
     {
-      "title": "Износените обувки на съпругата на канадския премиер предизвикаха критики, но и подкрепа (СНИМКИ)",
-      "url": "https://dariknews.bg/novini/liubopitno/iznosenite-obuvki-na-syprugata-na-kanadskiia-premier-predizvikaha-kritiki-no-i-podkrepa-snimki-2474983",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51430/51430642/991-ratio-daiana-foks-karni-i-melaniia-trymp.jpg"
+      "title": "Лапоухов: Понякога помагаш на отбора, после отборът помага на теб 18 Дек | 00:29",
+      "url": "https://dsport.bg/lapouhov-ponakoga-pomagash-na-otbora-posle-otborat-pomaga-na-teb~247405.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/1071929.og.jpg"
     },
     {
-      "title": "Прокуратурата проверява смъртта на 1-годишното дете след лечение във Враца и Плевен",
-      "url": "https://dariknews.bg/regioni/vraca/prokuraturata-proveriava-smyrtta-na-1-godishnoto-dete-sled-lechenie-vyv-vraca-i-pleven-2474984",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+      "title": "Цварц: Това е коледният ни подарък за феновете 18 Дек | 00:26",
+      "url": "https://dsport.bg/cvarc-tova-e-koledniat-ni-podarak-za-fenovete~247404.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/1071930~1.og.jpg"
     },
     {
-      "title": "Заради имотен конфликт: Шестима задържани за опит за убийство в Бояна",
-      "url": "https://dariknews.bg/regioni/sofiia/zaradi-imoten-konflikt-shestima-zadyrzhani-za-opit-za-ubijstvo-v-boiana-2474980",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51404/51404097/991-ratio-policiia.jpg"
+      "title": "Диниш Алмейда: Свършихме си работата, заслужавахме да продължим напред 18 Дек | 00:25",
+      "url": "https://dsport.bg/dinish-almeida-svarshihme-si-rabotata-zasluzavahme-da-prodalzim-napred~247403.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/1071715~1.og.jpg"
     },
     {
-      "title": "СО предупреждава: Влошава се качеството на въздуха в София през следващите дни",
-      "url": "https://dariknews.bg/regioni/sofiia/so-preduprezhdava-vloshava-se-kachestvoto-na-vyzduha-v-sofiia-prez-sledvashtite-dni-2474981",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/45260/45260051/991-ratio-mrysen-vyzduh-mygla-sofiia.jpg"
+      "title": "Обрат в Белград и победа в Белгия – потенциалните съперници на ЦСКА не сбъркаха 18 Дек | 00:18",
+      "url": "https://dsport.bg/obrat-v-belgrad-i-pobeda-v-belgia-potencialnite-sapernici-na-cska-ne-sbarkaha~247402.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/323~2.og.jpg"
     },
     {
-      "title": "Украинец остава в ареста за терористичен акт в София (СНИМКИ)",
-      "url": "https://dariknews.bg/regioni/sofiia/ukrainec-ostava-v-aresta-za-teroristichen-akt-v-sofiia-snimki-2474982",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51430/51430636/991-ratio-v-sydebna-palata-se-gleda-miarkata-za-neotklonenie-na-ukrainski.jpg"
+      "title": "Еуфория в червено в ефира на Дарик радио (АУДИО) 18 Дек | 00:13",
+      "url": "https://dsport.bg/euforia-v-cherveno-v-efira-na-darik-radio-audio~247401.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/1071803.og.jpg"
     },
     {
-      "title": "На живо: ЦСКА - Тюн, Сенси е титуляр (Състави) 17 Дек | 20:51",
+      "title": "Питас: Страхотно постижение! Всички фенове на ЦСКА заслужават да празнуват този ден с нас 18 Дек | 00:08",
+      "url": "https://dsport.bg/pitas-strahotno-postizenie-vsichki-fenove-na-cska-zasluzavat-da-praznuvat-tozi-den-s-nas~247400.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/1071882.og.jpg"
+    },
+    {
+      "title": "Паметна вечер на „Армията“! ЦСКА ще играе в Европа напролет за първи път през този век 17 Дек | 23:53",
       "url": "https://dsport.bg/na-zivo-cska-tun-sensi-e-titular-sastavi~247386.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/finali-ekt-40-.og.png"
+      "image": "https://dsport.bg/media/392/1071745.og.jpg"
     },
     {
-      "title": "Не всичко е пари: Реал Мадрид и Барселона искат Холанд, но има пречки 17 Дек | 20:48",
-      "url": "https://dsport.bg/ne-vsichko-e-pari-real-madrid-i-barselona-iskat-holand-no-ima-prechki~247387.html",
+      "title": "Винисиус и малките фенове на Авила с урок по уважение, Реал Мадрид с крачка напред за Купата 17 Дек | 23:51",
+      "url": "https://dsport.bg/vinisius-i-malkite-fenove-na-avila-s-urok-po-uvazenie-real-madrid-s-krachka-napred-za-kupata~247398.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310053979.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310410846.og.jpg"
     },
     {
-      "title": "Над 2,3 млн. долара за българския футбол от ФИФА, Лудогорец и ЦСКА с най-голям дял 17 Дек | 20:42",
-      "url": "https://dsport.bg/nad-2-3-mln-dolara-za-balgarskia-futbol-ot-fifa-ludogorec-s-nai-golam-dal~247385.html",
+      "title": "Евертън сложи край на приказката на Флийтууд и е на полуфинал за Карабао Къп 17 Дек | 23:50",
+      "url": "https://dsport.bg/evertan-slozi-krai-na-prikazkata-na-fliituud-i-e-na-polufinal-za-karabao-kap~247399.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2229106815.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310417454.og.jpg"
     },
     {
-      "title": "Пол Скоулс подкрепи Уейн Рууни 17 Дек | 20:32",
-      "url": "https://dsport.bg/pol-skouls-podkrepi-uein-ruuni~247384.html",
+      "title": "ЦСКА e на плейоф - среща Цървена звезда или Гент 17 Дек | 23:25",
+      "url": "https://dsport.bg/ochakvaite-na-zivo-vseki-gol-koito-mesti-cska-v-klasiraneto-na-ligata-na-konferenciite~247332.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-1281983202~1.og.jpg"
-    },
-    {
-      "title": "Скандал от Мондиал 2026 се разраства: Белгия прибягва до юристи след намесата на Доналд Тръмп 17 Дек | 19:58",
-      "url": "https://dsport.bg/skandal-ot-mondial-2026-se-razrastva-belgia-pribagva-do-uristi-sled-namesata-na-donald-tramp~247383.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2281463456~2.og.jpg"
-    },
-    {
-      "title": "Оспорването на Мароко не бе успешно, Сенегал остава шампион на Африка 17 Дек | 19:56",
-      "url": "https://dsport.bg/osporvaneto-na-maroko-ne-be-uspeshno-senegal-ostava-shampion-na-afrika~247382.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2256474135~3.og.jpg"
-    },
-    {
-      "title": "Арсенал се разбра с норвежка звезда, но удари на камък в Германия 17 Дек | 19:47",
-      "url": "https://dsport.bg/arsenal-se-razbra-s-norvezka-zvezda-no-udari-na-kamak-v-germania~247381.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2306861564.og.jpg"
-    },
-    {
-      "title": "Шефът на Световната атлетика бойкотира заседание на МОК заради руските спортисти 17 Дек | 19:39",
-      "url": "https://dsport.bg/shefat-na-svetovnata-atletika-boikotira-zasedanie-na-mok-zaradi-ruskite-sportisti~247380.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2294501893.og.jpg"
-    },
-    {
-      "title": "Арда обяви още една раздяла 17 Дек | 19:27",
-      "url": "https://dsport.bg/arda-obavi-oste-edna-razdala~247379.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/728415~1.og.jpg"
-    },
-    {
-      "title": "Матеус Куня преди мача с Арсенал: Разполагаме с качествата и потенциала да отидем там и да спечелим 17 Дек | 19:09",
-      "url": "https://dsport.bg/mateus-kuna-predi-macha-s-arsenal-razpolagame-s-kachestvata-i-potenciala-da-otidem-tam-i-da-spechelim~247377.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2308411829.og.jpg"
+      "image": "https://dsport.bg/media/392/1071753.og.jpg"
     }
   ]
 }
