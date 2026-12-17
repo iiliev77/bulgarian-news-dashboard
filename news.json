@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-16T19:41:26.114678+00:00",
+  "updated": "2026-12-17T01:04:15.893326+00:00",
   "articles": [
+    {
+      "title": "Зеленски: Празничните примирия с Русия могат да бъдат първа стъпка към траен мир",
+      "url": "https://dariknews.bg/novini/sviat/zelenski-praznichnite-primiriia-s-rusiia-mogat-da-bydat-pyrva-stypka-kym-traen-mir-2474908",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51392/51392548/991-ratio-volodimir-zelenski.jpg"
+    },
+    {
+      "title": "Нова ескалация в Ормузкия проток: Иран съобщи за четири горящи танкера",
+      "url": "https://dariknews.bg/novini/sviat/nova-eskalaciia-v-ormuzkiia-protok-iran-syobshti-za-chetiri-goriashti-tankera-2474905",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51430/51430387/991-ratio-tanker-ormuzki-protok.jpg"
+    },
+    {
+      "title": "ЕК подготвя реформа на Европрокуратура за по-ефективна борба с измамите с европейски средства",
+      "url": "https://dariknews.bg/novini/bylgariia/ek-podgotvia-reforma-na-evroprokuratura-za-po-efektivna-borba-s-izmamite-s-evropejski-sredstva-2474904",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51430/51430384/991-ratio-plenarnata-zala-v-evropejskiia-parlament.jpg"
+    },
+    {
+      "title": "Най-малко 3 убити и над 30 ранени при руски ракетни удари и атаки с дронове в Харков",
+      "url": "https://dariknews.bg/novini/sviat/naj-malko-3-ubiti-i-nad-30-raneni-pri-ruski-raketni-udari-i-ataki-s-dronove-v-harkov-2474903",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51430/51430383/991-ratio-harkov.jpg"
+    },
     {
       "title": "„Тепърва ще разбираме целия мащаб“: Радев се закани да сложи край на безобразията с лекарствата",
       "url": "https://dariknews.bg/novini/bylgariia/tepyrva-shte-razbirame-celiia-mashtab-radev-se-zakani-da-slozhi-kraj-na-bezobraziiata-s-lekarstvata-2474902",
@@ -114,102 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51379/51379567/991-ratio-ivan-demerdzhiev.jpg"
     },
     {
-      "title": "Зеленски: Целта на Путин е да ни сломи тази зима",
-      "url": "https://dariknews.bg/novini/sviat/zelenski-celta-na-putin-e-da-ni-slomi-tazi-zima-2474884",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51430/51430327/991-ratio-ukrainskiiat-prezident-volodimir-zelenski.jpg"
-    },
-    {
-      "title": "Дете от Благоевград е откарано по спешност в „Пирогов“ след удар с топка в училище",
-      "url": "https://dariknews.bg/novini/bylgariia/dete-ot-blagoevgrad-e-otkarano-po-speshnost-v-pirogov-sled-udar-s-topka-v-uchilishte-2474883",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/37589/37589254/991-ratio-futbol-topka-igrishte.jpg"
-    },
-    {
-      "title": "Сигнал за бомба в самолет от Москва за Анталия",
-      "url": "https://dariknews.bg/novini/sviat/signal-za-bomba-v-samolet-ot-moskva-za-antaliia-2474882",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51278/51278834/991-ratio-samolet.jpg"
-    },
-    {
-      "title": "Засилва се грипната вълна в Русенско",
-      "url": "https://dariknews.bg/regioni/ruse/zasilva-se-gripnata-vylna-v-rusensko-2474881",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51008/51008792/991-ratio-grip.jpg"
-    },
-    {
-      "title": "Италиански национал влезе в болница след опит за задна ножица 16 Дек | 21:34",
-      "url": "https://dsport.bg/italianski-nacional-vleze-v-bolnica-sled-opit-za-zadna-nozica~247301.html",
+      "title": "Моуриньо отговори остро на агента на Ендрик 17 Дек | 00:42",
+      "url": "https://dsport.bg/mourino-otgovori-ostro-na-agenta-na-endrik~247323.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310065902.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2300847951-1~1.og.jpg"
     },
     {
-      "title": "На 83 години: участник в „Мача на века“ получи 12-годишна присъда 16 Дек | 21:16",
-      "url": "https://dsport.bg/na-83-godini-uchastnik-v-macha-na-veka-poluchi-12-godishna-prisada~247299.html",
+      "title": "Уго Дуро възкреси Валенсия, Осасуна се сгромоляса за Купата на краля 17 Дек | 00:28",
+      "url": "https://dsport.bg/ugo-duro-vazkresi-valensia-osasuna-se-sgromolasa-za-kupata-na-krala~247322.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-141568109.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2269920148.og.jpg"
     },
     {
-      "title": "Реал Мадрид на спешна мисия в Хонконг: „кралете“ потушават скандала с Мбапе в Китай 16 Дек | 21:15",
-      "url": "https://dsport.bg/real-madrid-na-speshna-misia-v-honkong-kralete-potushavat-skandala-s-mbape-v-kitai~247300.html",
+      "title": "Драма с дузпи и бой на терена: Фиорентина изхвърли Наполи от Купата на Италия, Де Хеа подписа уволнението на Алегри 17 Дек | 00:14",
+      "url": "https://dsport.bg/drama-s-duzpi-i-boi-na-terena-fiorentina-izhvarli-napoli-ot-kupata-na-italia-de-hea-podpisa-uvolnenieto-na-alegri~247321.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/mbappe12~1.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310224523.og.jpg"
     },
     {
-      "title": "Челси изпреварва Ливърпул за подписа на френски национал 16 Дек | 21:04",
-      "url": "https://dsport.bg/chelsi-izprevarva-livarpul-za-podpisa-na-frenski-nacional~247298.html",
+      "title": "Ливърпул е полуфиналист за Карабао Къп 16 Дек | 23:58",
+      "url": "https://dsport.bg/livarpul-e-polufinalist-za-karabao-kap~247320.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2307016572.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310232088.og.jpg"
     },
     {
-      "title": "Стадион „Българска армия“ спечели наградата „Сграда на годината 2026“ 16 Дек | 20:56",
-      "url": "https://dsport.bg/stadion-balgarska-armia-specheli-nagradata-sgrada-na-godinata-2026~247297.html",
+      "title": "4 гола на нападател класираха Атлетико за следващата фаза на Купата на Краля 16 Дек | 23:52",
+      "url": "https://dsport.bg/4-gola-na-napadatel-klasiraha-atletiko-za-sledvastata-faza-na-kupata-na-krala~247318.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/1049473-2~1.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2287868986.og.jpg"
     },
     {
-      "title": "Марица отстъпи пред френски съперник и ще търси обрат в реванша 16 Дек | 20:56",
-      "url": "https://dsport.bg/marica-otstapi-pred-frenski-sapernik-i-ste-tarsi-obrat-v-revansha~247296.html",
+      "title": "Агентът на Ендрик жегна Реал Мадрид и Жозе Моуриньо 16 Дек | 23:40",
+      "url": "https://dsport.bg/agentat-na-endrik-zegna-real-madrid-i-zoze-mourino~247317.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/937676986_1166527616351617_41338190878679882_n.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2303200896~1.og.jpg"
     },
     {
-      "title": "Манчестър Юнайтед привлече първото си попълнение в ерата на Маурисио Почетино 16 Дек | 20:51",
-      "url": "https://dsport.bg/manchestar-unaited-privleche-parvoto-si-popalnenie-v-erata-na-maurisio-pochetino~247294.html",
+      "title": "Кристъл Палас се класира за полуфиналите на Купата на лигата 16 Дек | 23:28",
+      "url": "https://dsport.bg/kristal-palas-se-klasira-za-polufinalite-na-kupata-na-ligata~247316.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2306035231-1.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310224676.og.jpg"
     },
     {
-      "title": "Александра Начева е Спортист №1 на Пловдив за 2026 година 16 Дек | 20:50",
-      "url": "https://dsport.bg/aleksandra-nacheva-e-sportist-1-na-plovdiv-za-2026-godina~247295.html",
+      "title": "Бъдещето на Диего Симеоне в Атлетико Мадрид е поставено на карта 16 Дек | 23:20",
+      "url": "https://dsport.bg/badesteto-na-diego-simeone-v-atletiko-madrid-e-postaveno-na-karta~247315.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/viber_image_2026-12-16_20-49-34-444.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2267955519-1-1~2.og.jpg"
     },
     {
-      "title": "Уейн Рууни с безмилостни критики към звездите на Манчестър Юнайтед 16 Дек | 20:33",
-      "url": "https://dsport.bg/uein-ruuni-s-bezmilostni-kritiki-kam-zvezdite-na-manchestar-unaited~247293.html",
+      "title": "Оли Уоткинс пред сензационен трансфер 16 Дек | 23:08",
+      "url": "https://dsport.bg/oli-uotkins-pred-senzacionen-transfer~247314.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2271343024~1.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2308201190.og.jpg"
     },
     {
-      "title": "Треньорът на Тюн преди мача срещу ЦСКА: И двата отбора са в много добра форма 16 Дек | 20:09",
-      "url": "https://dsport.bg/trenorat-na-tun-predi-macha-srestu-cska-i-dvata-otbora-sa-v-mnogo-dobra-forma~247292.html",
+      "title": "Флорентино Перес иска Ла Лига само от 8 отбора 16 Дек | 22:57",
+      "url": "https://dsport.bg/florentino-peres-iska-la-liga-samo-ot-8-otbora~247312.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2300563819.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2280393419-1~1.og.jpg"
     }
   ]
 }
