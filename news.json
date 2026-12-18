@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-18T18:41:33.675857+00:00",
+  "updated": "2026-12-18T22:26:55.499167+00:00",
   "articles": [
+    {
+      "title": "Валерий Залужни подава оставка като посланик във Великобритания",
+      "url": "https://dariknews.bg/novini/sviat/valerij-zaluzhni-podava-ostavka-kato-poslanik-vyv-velikobritaniia-2475097",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50811/50811890/991-ratio-valerij-zaluzhni.jpg"
+    },
+    {
+      "title": "МВнР предупреждава: Протести, шествия и блокади на пътища във Франция в събота",
+      "url": "https://dariknews.bg/novini/sviat/mvnr-preduprezhdava-protesti-shestviia-i-blokadi-na-pytishta-vyv-franciia-v-sybota-2475095",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51182/51182071/991-ratio-franciia-protest.jpg"
+    },
+    {
+      "title": "“Не на престъпленията в медицината”: Протест след скандалните разкрития с онколекарствата",
+      "url": "https://dariknews.bg/novini/bylgariia/ne-na-prestypleniiata-v-medicinata-protest-sled-skandalnite-razkritiia-s-onkolekarstvata-2475094",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431257/991-ratio-plovdiv.jpg"
+    },
     {
       "title": "Млади хора загинаха при катастрофа между три коли край село Стоб",
       "url": "https://dariknews.bg/regioni/kiustendil/mladi-hora-zaginaha-pri-katastrofa-mezhdu-tri-koli-kraj-selo-stob-2475092",
@@ -121,25 +142,18 @@
       "image": "https://m.netinfo.bg/media/images/51378/51378054/991-ratio-ivan-shishkov.jpg"
     },
     {
-      "title": "Дронове тормозят розовото фламинго край Бургас: РИОСВ призова да спрат полетите над Атанасовското езеро",
-      "url": "https://dariknews.bg/regioni/burgas/dronove-tormoziat-rozovoto-flamingo-kraj-burgas-riosv-prizova-da-sprat-poletite-nad-atanasovskoto-ezero-2475070",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51126/51126678/991-ratio-flamingo.jpg"
+      "title": "Скандалът със залозите в Турция стигна до върховете на футболната федерация 18 Дек | 21:35",
+      "url": "https://dsport.bg/skandalat-sas-zalozite-v-turcia-stigna-do-varhovete-na-futbolnata-federacia~247472.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/e61bb870-bc62-4179-a6fb-1f82f5dbcd1b.og.webp"
     },
     {
-      "title": "Копринков готов да съди Мирчев, той отново пита за срещите с Мавров",
-      "url": "https://dariknews.bg/novini/bylgariia/koprinkov-gotov-da-sydi-mirchev-toj-otnovo-pita-za-sreshtite-s-mavrov-2475069",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431199/991-ratio-koprinkov-mirchev.jpg"
-    },
-    {
-      "title": "Доживотен затвор за мъж, убил младата си приятелка в Трявна",
-      "url": "https://dariknews.bg/regioni/gabrovo/dozhivoten-zatvor-za-myzh-ubil-mladata-si-priiatelka-v-triavna-2475068",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/46064/46064553/991-ratio-temida-syd.jpg"
+      "title": "Специална фланелка на Шопов донесе още 500 евро за каузата на малката Натали-Ирен 18 Дек | 21:02",
+      "url": "https://dsport.bg/specialna-flanelka-na-shopov-donese-oste-500-evro-za-kauzata-na-malkata-natali-iren~247471.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/937557546_1660344839467508_2428610750594194861_n.og.jpg"
     },
     {
       "title": "Коледно парти коства поста на шеф в германски клуб 18 Дек | 20:24",
@@ -196,20 +210,6 @@
       "source": "Dsport",
       "section": "sport",
       "image": "https://dsport.bg/media/392/gettyimages-2310322253.og.jpg"
-    },
-    {
-      "title": "Шедьовърът на Питас срещу Тюн в битка за гол на кръга в Лигата на конференциите (ВИДЕО) 18 Дек | 17:30",
-      "url": "https://dsport.bg/shedovarat-na-pitas-srestu-tun-v-bitka-za-gol-na-kraga-v-ligata-na-konferenciite-video~247465.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/1072294.og.jpg"
-    },
-    {
-      "title": "Тамиму Уору е №1 след ЦСКА - Тюн 18 Дек | 17:14",
-      "url": "https://dsport.bg/tamimu-uoru-e-1-sled-cska-tun~247463.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/1071837~1.og.jpg"
     }
   ]
 }
