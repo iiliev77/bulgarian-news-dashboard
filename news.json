@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-19T17:21:55.173895+00:00",
+  "updated": "2026-12-19T20:22:01.403904+00:00",
   "articles": [
+    {
+      "title": "Испанските железници станаха жертва на кибератака, засегнати са лични данни",
+      "url": "https://dariknews.bg/novini/sviat/ispanskite-zheleznici-stanaha-zhertva-na-kiberataka-zasegnati-sa-lichni-danni-2475129",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50490/50490286/991-ratio-relsi-vlak.jpg"
+    },
+    {
+      "title": "Протестите в Албания ескалираха: Запалиха празничната украса в центъра на Тирана (ВИДЕО)",
+      "url": "https://dariknews.bg/novini/sviat/protestite-v-albaniia-eskaliraha-zapaliha-praznichnata-ukrasa-v-centyra-na-tirana-video-2475128",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431532/991-ratio-albaniia.jpg"
+    },
+    {
+      "title": "Освободиха сина на норвежката кралица от домашния арест за Бъдни вечер",
+      "url": "https://dariknews.bg/novini/sviat/osvobodiha-sina-na-norvezhkata-kralica-ot-domashniia-arest-za-bydni-vecher-2475127",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431527/991-ratio-marius-borg-hojbi.jpg"
+    },
+    {
+      "title": "Катастрофа между трамвай и кола в София (ВИДЕО)",
+      "url": "https://dariknews.bg/regioni/sofiia/katastrofa-mezhdu-tramvaj-i-kola-v-sofiia-video-2475126",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431526/991-ratio-katastrofa-mezhdu-tramvaj-i-kola-v-sofiia.jpg"
+    },
+    {
+      "title": "Пиротехника предизвика пожар на детско празненство в московски ресторант, има пострадали",
+      "url": "https://dariknews.bg/novini/sviat/pirotehnika-predizvika-pozhar-na-detsko-praznenstvo-v-moskovski-restorant-ima-postradali-2475125",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431519/991-ratio-pozharnikari-uchastvat-v-gaseneto-na-pozhar-v-moskva.jpg"
+    },
+    {
+      "title": "Шишков: Банско наистина е най-добрият курорт в България, трябват законодателни промени",
+      "url": "https://dariknews.bg/novini/bylgariia/shishkov-bansko-naistina-e-naj-dobriiat-kurort-v-bylgariia-triabvat-zakonodatelni-promeni-2475124",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431513/991-ratio-ivan-shishkov.jpg"
+    },
+    {
+      "title": "Румъния свали дрон над Черно море и обвини Москва в нападението срещу три търговски кораба",
+      "url": "https://dariknews.bg/novini/sviat/rumyniia-svali-dron-nad-cherno-more-i-obvini-moskva-v-napadenieto-sreshtu-tri-tyrgovski-koraba-2475123",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/32253/32253685/991-ratio-iztrebitel-f-16.jpg"
+    },
     {
       "title": "Десетки сигнали за мъгла на телефон 112: Най-много са в Кърджали и Бургас",
       "url": "https://dariknews.bg/novini/bylgariia/desetki-signali-za-mygla-na-telefon-112-naj-mnogo-sa-v-kyrdzhali-i-burgas-2475122",
@@ -13,21 +62,21 @@
       "url": "https://dariknews.bg/novini/bylgariia/kzk-otkri-zakonodatelni-propuski-koito-syzdavat-risk-ot-nedostig-na-lekarstva-video-2475121",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/45744/45744940/991-ratio-lekarstva.jpg"
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
-      "title": "Пореден мълчалив протест във Враца след смъртта на едногодишно дете",
-      "url": "https://dariknews.bg/regioni/vraca/poreden-mylchaliv-protest-vyv-vraca-sled-smyrtta-na-ednogodishno-dete-2475120",
+      "title": "Пореден мълчалив протест във Враца след смъртта на едногодишната Беатрис",
+      "url": "https://dariknews.bg/regioni/vraca/poreden-mylchaliv-protest-vyv-vraca-sled-smyrtta-na-ednogodishnata-beatris-2475120",
       "source": "DarikNews",
       "section": "news",
       "image": "https://m.netinfo.bg/media/images/51431/51431495/991-ratio-poreden-mylchaliv-protest-se-provede-pred-sgradata-na-sydebnata-palata.jpg"
     },
     {
-      "title": "Лебед се разходи по Аспаруховия мост във Варна и предизвика задръстване, шофьори го ескортираха (ВИДЕО)",
-      "url": "https://dariknews.bg/regioni/varna/lebed-se-razhodi-po-asparuhoviia-most-vyv-varna-i-predizvika-zadrystvane-shofiori-go-eskortiraha-video-2475119",
+      "title": "Лебед се разходи по Аспаруховия мост във Варна и предизвика задръстване (ВИДЕО)",
+      "url": "https://dariknews.bg/regioni/varna/lebed-se-razhodi-po-asparuhoviia-most-vyv-varna-i-predizvika-zadrystvane-video-2475119",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431472/991-ratio-lebed.jpg"
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
       "title": "Балони с контрабандни цигари от Беларус удариха самолет в Литва",
@@ -93,123 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51431/51431405/991-ratio-motori-diado-koleda.jpg"
     },
     {
-      "title": "Пожарникари излязоха на протест, МВР увери, че няма да има съкращения (СНИМКИ)",
-      "url": "https://dariknews.bg/novini/bylgariia/pozharnikari-izliazoha-na-protest-mvr-uveri-che-niama-da-ima-sykrashteniia-snimki-2475109",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431398/991-ratio-protest-pozharnikari.jpg"
-    },
-    {
-      "title": "Олимпик Марсилия обжалва наказанието си от УЕФА директно пред Спортния арбитражен съд",
-      "url": "https://dariknews.bg/novini/sviat/olimpik-marsiliia-obzhalva-nakazanieto-si-ot-uefa-direktno-pred-sportniia-arbitrazhen-syd-2475108",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51419/51419803/991-ratio-frenski-fenove-napadnaha-privyrzhenici-na-levski-v-marsiliia.jpg"
-    },
-    {
-      "title": "Отмениха предпремиерата на „Дюн: Част трета“ в Китай заради костюм, вдъхновен от Далай Лама",
-      "url": "https://dariknews.bg/novini/sviat/otmeniha-predpremierata-na-diun-chast-treta-v-kitaj-zaradi-kostium-vdyhnoven-ot-dalaj-lama-2475107",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431379/991-ratio-diun.jpg"
-    },
-    {
-      "title": "Църковното честване за Игнажден тази година е с ден по-рано",
-      "url": "https://dariknews.bg/novini/bylgariia/cyrkovnoto-chestvane-za-ignazhden-tazi-godina-e-s-den-po-rano-2253033",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "ГДБОП разби наркобанда в Стара Загора, деветима са задържани",
-      "url": "https://dariknews.bg/regioni/stara-zagora/gdbop-razbi-narkobanda-v-stara-zagora-devetima-sa-zadyrzhani-2475106",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431373/991-ratio-gdbop.jpg"
-    },
-    {
-      "title": "Проф. Борис Сакакушев поема временно ръководството на УМБАЛ „Свети Георги“ в Пловдив",
-      "url": "https://dariknews.bg/regioni/plovdiv/prof.-boris-sakakushev-poema-vremenno-rykovodstvoto-na-umbal-sveti-georgi-v-plovdiv-2475105",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431365/991-ratio-boris-sakakushev.jpg"
-    },
-    {
-      "title": "„Оперативна некомпетентност“: Нови закъснения на полети на летището в София",
-      "url": "https://dariknews.bg/regioni/plovdiv/operativna-nekompetentnost-novi-zakysneniia-na-poleti-na-letishteto-v-sofiia-2475104",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Ерлинг Холанд върна Манчестър Сити към победите във Висшата лига 19 Дек | 19:09",
-      "url": "https://dsport.bg/erling-holand-varna-manchestar-siti-kam-pobedite-vav-visshata-liga~247506.html",
+      "title": "На живо: Ювентус поведе на Рома 19 Дек | 22:15",
+      "url": "https://dsport.bg/na-zivo-roma-uventus-sastavi~247513.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310704523.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310729796.og.jpg"
     },
     {
-      "title": "„Червените“ от 1 до 10: Добре дошла, историческа европейска пролет 19 Дек | 19:01",
-      "url": "https://dsport.bg/chervenite-ot-1-do-10-dobre-doshla-istoricheska-evropeiska-prolet~247505.html",
+      "title": "Микел Артета: Нивото във Висшата лига е най-високото от две десетилетия насам 19 Дек | 22:15",
+      "url": "https://dsport.bg/mikel-arteta-nivoto-vav-visshata-liga-e-nai-visokoto-ot-dve-desetiletia-nasam~247516.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/viber_image_2026-12-19_18-28-15-688.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2274696992-1-1~1.og.jpg"
     },
     {
-      "title": "Елверсберг и Лукас Петков не успяха да вземат трите точки срещу Хамбургер у дома 19 Дек | 18:36",
-      "url": "https://dsport.bg/elversberg-i-lukas-petkov-ne-uspaha-da-vzemat-trite-tochki-srestu-hamburger-u-doma~247504.html",
+      "title": "Световната гимнастика одобри нов елемент, предложен от България 19 Дек | 21:50",
+      "url": "https://dsport.bg/svetovnata-gimnastika-odobri-nov-element-predlozen-ot-balgaria~247511.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310688098.og.jpg"
+      "image": "https://dsport.bg/media/392/504166500_1248852683913273_7386718604685246938_n-1~1.og.jpg"
     },
     {
-      "title": "Байер Леверкузен излезе временно начело след лекция над Айнтрахт 19 Дек | 18:28",
-      "url": "https://dsport.bg/baier-leverkuzen-izleze-vremenno-nachelo-sled-lekcia-nad-aintraht~247503.html",
+      "title": "РБ Лайпциг срази Борусия Дортмунд и свали „жълто-черните“ от върха след два червени картона 19 Дек | 21:30",
+      "url": "https://dsport.bg/rb-laipcig-srazi-borusia-dortmund-i-svali-zalto-chernite-ot-varha-sled-dva-cherveni-kartona~247515.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310700478.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310724824.og.jpg"
     },
     {
-      "title": "На живо: Ливърпул - Тотнъм (Състави) 19 Дек | 18:21",
+      "title": "Коди Гакпо е мърсисайдският герой срещу Тотнъм 19 Дек | 21:23",
       "url": "https://dsport.bg/na-zivo-livarpul-totnam-sastavi~247502.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/finali-ekt-42-.og.png"
+      "image": "https://dsport.bg/media/392/gettyimages-2310715584.og.jpg"
     },
     {
-      "title": "Над 20 000 души отпразнуваха световната титла на Кими Антонели 19 Дек | 18:08",
-      "url": "https://dsport.bg/nad-20-000-dushi-otpraznuvaha-svetovnata-titla-na-kimi-antoneli~247501.html",
+      "title": "Изповедта на Викторио и Богомила - Бяха пребити в Марсилия, днес са герои! 19 Дек | 21:13",
+      "url": "https://dsport.bg/izpovedta-na-viktorio-i-bogomila-baha-prebiti-v-marsilia-dnes-sa-geroi~247514.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310674324.og.jpg"
+      "image": "https://dsport.bg/media/392/thumb3454343k.og.jpg"
     },
     {
-      "title": "Борнемут постави цена от 114 милиона евро на звездата си 19 Дек | 17:50",
-      "url": "https://dsport.bg/bornemut-postavi-cena-ot-114-miliona-evro-na-zvezdata-si~247500.html",
+      "title": "Милан и Комо се задоволиха само с по точка 19 Дек | 21:00",
+      "url": "https://dsport.bg/milan-i-komo-se-zadovoliha-samo-s-po-tochka~247512.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2267598380~1.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310721390.og.jpg"
     },
     {
-      "title": "Атлетико Мадрид ще бъде без Хулиан Алварес срещу Селта 19 Дек | 17:34",
-      "url": "https://dsport.bg/atletiko-madrid-ste-bade-bez-hulian-alvares-srestu-selta~247499.html",
+      "title": "Агентът на Ливакович опроверга информациите за трансфер на вратаря 19 Дек | 20:34",
+      "url": "https://dsport.bg/agentat-na-livakovich-oproverga-informaciite-za-transfer-na-vratara~247510.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2291714271-2.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-1446961673-1~1.og.jpg"
     },
     {
-      "title": "Севиля мина убедително през Расинг 19 Дек | 17:18",
-      "url": "https://dsport.bg/sevila-mina-ubeditelno-prez-rasing~247498.html",
+      "title": "Манчестър Юнайтед и Евертън проявяват интерес към бранител на Интер 19 Дек | 20:16",
+      "url": "https://dsport.bg/manchestar-unaited-i-evertan-proavavat-interes-kam-branitel-na-inter~247509.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310690919.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2308432390~1.og.jpg"
     },
     {
-      "title": "Повдигнаха обвинения на Антони за домашно насилие 19 Дек | 17:09",
-      "url": "https://dsport.bg/povdignaha-obvinenia-na-antoni-za-domashno-nasilie~247497.html",
+      "title": "Десети пореден триумф и общо дванадесети в историята! Марица разгроми ЦСКА във финала за Купата на България 19 Дек | 19:39",
+      "url": "https://dsport.bg/deseti-poreden-triumf-i-obsto-dvanadeseti-v-istoriata-marica-razgromi-cska-vav-finala-za-kupata-na-balgaria~247508.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2309166199.og.jpg"
+      "image": "https://dsport.bg/media/392/marrica-1300x750.og.jpeg"
     }
   ]
 }
