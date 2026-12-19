@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T20:22:01.403904+00:00",
+  "updated": "2026-12-19T23:12:46.375275+00:00",
   "articles": [
+    {
+      "title": "Почина ген. Красимир Петров",
+      "url": "https://dariknews.bg/novini/bylgariia/pochina-gen.-krasimir-petrov-2475134",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431553/991-ratio-krasimir-petrov.jpg"
+    },
+    {
+      "title": "Почина писателят Кръстьо Рибаров – един от най-възрастните литературни дебютанти в света",
+      "url": "https://dariknews.bg/novini/obshtestvo/pochina-pisateliat-krystio-ribarov-edin-ot-naj-vyzrastnite-literaturni-debiutanti-v-sveta-2475130",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431535/991-ratio-krystio-ribarov.jpg"
+    },
     {
       "title": "Испанските железници станаха жертва на кибератака, засегнати са лични данни",
       "url": "https://dariknews.bg/novini/sviat/ispanskite-zheleznici-stanaha-zhertva-na-kiberataka-zasegnati-sa-lichni-danni-2475129",
@@ -93,13 +107,6 @@
       "image": "https://m.netinfo.bg/media/images/51431/51431464/991-ratio-protest.jpg"
     },
     {
-      "title": "Ледът ще се топи: Термометрите скачат до 18 градуса в неделя, но има жълт код за мъгли",
-      "url": "https://dariknews.bg/novini/bylgariia/ledyt-shte-se-topi-termometrite-skachat-do-18-gradusa-v-nedelia-no-ima-zhylt-kod-za-mygli-2475116",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50326/50326196/991-ratio-slynce-zima-syrce.jpg"
-    },
-    {
       "title": "Необичайна сватба в Бургас: Полярните вълци Елвис и Марая си казаха „Да“ (ВИДЕО/СНИМКИ)",
       "url": "https://dariknews.bg/novini/liubopitno/neobichajna-svatba-v-burgas-poliarnite-vylci-elvis-i-maraia-si-kazaha-da-videosnimki-2475115",
       "source": "DarikNews",
@@ -135,18 +142,46 @@
       "image": "https://m.netinfo.bg/media/images/51431/51431407/991-ratio-vreme-za-nadezhd.jpg"
     },
     {
-      "title": "Мотористи Дядо Коледа преминаха през София с благотворително шествие",
-      "url": "https://dariknews.bg/regioni/sofiia/motoristi-diado-koleda-preminaha-prez-sofiia-s-blagotvoritelno-shestvie-2475110",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431405/991-ratio-motori-diado-koleda.jpg"
+      "title": "Червен картон, контузен вратар и три гола: Барса не трепна срещу Сосиедад 20 Дек | 00:02",
+      "url": "https://dsport.bg/cherven-karton-kontuzen-vratar-i-tri-gola-barsa-ne-trepna-srestu-sosiedad~247521.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/gettyimages-2310731191.og.jpg"
     },
     {
-      "title": "На живо: Ювентус поведе на Рома 19 Дек | 22:15",
+      "title": "ПСЖ се разправи с аматьори за Купата на Франция 19 Дек | 23:50",
+      "url": "https://dsport.bg/psz-se-razpravi-s-amatori-za-kupata-na-francia~247520.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/gettyimages-2294372710~1.og.jpg"
+    },
+    {
+      "title": "Ювентус си тръгна от „Олимпико“ с три гола и три точки 19 Дек | 23:38",
       "url": "https://dsport.bg/na-zivo-roma-uventus-sastavi~247513.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310729796.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310734173.og.jpg"
+    },
+    {
+      "title": "Мареска отново защити Донарума след поредната грешка на вратаря 19 Дек | 23:20",
+      "url": "https://dsport.bg/mareska-otnovo-zastiti-donaruma-sled-porednata-greshka-na-vratara~247518.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/gettyimages-2310705318.og.jpg"
+    },
+    {
+      "title": "Ужасна контузия за бранител на Милан, ще отсъства поне седем месеца 19 Дек | 22:58",
+      "url": "https://dsport.bg/uzasna-kontuzia-za-branitel-na-milan-ste-otsastva-pone-sedem-meseca~247519.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/gettyimages-2310710309.og.jpg"
+    },
+    {
+      "title": "В Турция: Мардин уволни Ивайло Петев след шест мача без победа 19 Дек | 22:39",
+      "url": "https://dsport.bg/v-turcia-mardin-uvolni-ivailo-petev-sled-shest-macha-bez-pobeda~247517.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/392/505131-2~1.og.jpg"
     },
     {
       "title": "Микел Артета: Нивото във Висшата лига е най-високото от две десетилетия насам 19 Дек | 22:15",
@@ -175,41 +210,6 @@
       "source": "Dsport",
       "section": "sport",
       "image": "https://dsport.bg/media/392/gettyimages-2310715584.og.jpg"
-    },
-    {
-      "title": "Изповедта на Викторио и Богомила - Бяха пребити в Марсилия, днес са герои! 19 Дек | 21:13",
-      "url": "https://dsport.bg/izpovedta-na-viktorio-i-bogomila-baha-prebiti-v-marsilia-dnes-sa-geroi~247514.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/thumb3454343k.og.jpg"
-    },
-    {
-      "title": "Милан и Комо се задоволиха само с по точка 19 Дек | 21:00",
-      "url": "https://dsport.bg/milan-i-komo-se-zadovoliha-samo-s-po-tochka~247512.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310721390.og.jpg"
-    },
-    {
-      "title": "Агентът на Ливакович опроверга информациите за трансфер на вратаря 19 Дек | 20:34",
-      "url": "https://dsport.bg/agentat-na-livakovich-oproverga-informaciite-za-transfer-na-vratara~247510.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-1446961673-1~1.og.jpg"
-    },
-    {
-      "title": "Манчестър Юнайтед и Евертън проявяват интерес към бранител на Интер 19 Дек | 20:16",
-      "url": "https://dsport.bg/manchestar-unaited-i-evertan-proavavat-interes-kam-branitel-na-inter~247509.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2308432390~1.og.jpg"
-    },
-    {
-      "title": "Десети пореден триумф и общо дванадесети в историята! Марица разгроми ЦСКА във финала за Купата на България 19 Дек | 19:39",
-      "url": "https://dsport.bg/deseti-poreden-triumf-i-obsto-dvanadeseti-v-istoriata-marica-razgromi-cska-vav-finala-za-kupata-na-balgaria~247508.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/392/marrica-1300x750.og.jpeg"
     }
   ]
 }
