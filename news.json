@@ -1,19 +1,75 @@
 {
-  "updated": "2026-12-20T13:36:40.930960+00:00",
+  "updated": "2026-12-20T17:55:15.012062+00:00",
   "articles": [
+    {
+      "title": "Кралска коледна магия: Уилям и Кейт споделиха нови снимки с трите си деца",
+      "url": "https://dariknews.bg/novini/sviat/kralska-koledna-magiia-uiliam-i-kejt-spodeliha-novi-snimki-s-trite-si-deca-2475162",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51430/51430456/991-ratio-kejt-midyltyn.jpg"
+    },
+    {
+      "title": "Почина бившият депутат и областен управител Олимпи Кътев",
+      "url": "https://dariknews.bg/novini/bylgariia/pochina-bivshiiat-deputat-i-oblasten-upravitel-olimpi-kytev-2475161",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431771/991-ratio-olimpi-kytev.jpg"
+    },
+    {
+      "title": "„Какво са ни приложили вместо лекарствата?“: Тревогата сред онкоболните расте, следите от схемата водят и към София",
+      "url": "https://dariknews.bg/novini/bylgariia/kakvo-sa-ni-prilozhili-vmesto-lekarstvata-trevogata-sred-onkobolnite-raste-sledite-ot-shemata-vodiat-i-kym-sofiia-2475160",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Частица от светите мощи на св. Йоан Рилски посрещнаха в едноименния храм в Пловдив",
+      "url": "https://dariknews.bg/novini/bylgariia/chastica-ot-svetite-moshti-na-sv.-ioan-rilski-posreshtnaha-v-ednoimenniia-hram-v-plovdiv-2475158",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431730/991-ratio-plovdiv-moshti.jpg"
+    },
+    {
+      "title": "Иран забрани видеоиграта GTA VI",
+      "url": "https://dariknews.bg/novini/sviat/iran-zabrani-videoigrata-gta-vi-2475157",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431720/991-ratio-gta.jpg"
+    },
+    {
+      "title": "Два автомобила се взривиха западно от Техеран, има жертви",
+      "url": "https://dariknews.bg/novini/sviat/dva-avtomobila-se-vzriviha-zapadno-ot-teheran-ima-zhertvi-2475156",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51281/51281561/991-ratio-teheran.jpg"
+    },
+    {
+      "title": "Коледната трапеза удря по джоба: Колко скъпо ще ни излязат празниците?",
+      "url": "https://dariknews.bg/novini/bylgariia/kolednata-trapeza-udria-po-dzhoba-kolko-skypo-shte-ni-izliazat-praznicite-2475155",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/41014/41014417/991-ratio-koleda-trapeza.jpg"
+    },
+    {
+      "title": "Жена е ранена при катастрофа в района на Владая",
+      "url": "https://dariknews.bg/novini/bylgariia/zhena-e-ranena-pri-katastrofa-v-rajona-na-vladaia-2475154",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51404/51404097/991-ratio-policiia.jpg"
+    },
+    {
+      "title": "Турция е нащрек след силното земетресение край Ван: Петима ранени, спасиха затрупана жена",
+      "url": "https://dariknews.bg/novini/sviat/turciia-e-nashtrek-sled-silnoto-zemetresenie-kraj-van-petima-raneni-spasiha-zatrupana-zhena-2475151",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51110/51110277/991-ratio-zemetresenie.jpg"
+    },
     {
       "title": "18-годишен се заби в електрически стълб и остави смолянско село без ток",
       "url": "https://dariknews.bg/novini/bylgariia/18-godishen-se-zabi-v-elektricheski-stylb-i-ostavi-smoliansko-selo-bez-tok-2475152",
       "source": "DarikNews",
       "section": "news",
       "image": "https://m.netinfo.bg/media/images/51431/51431713/991-ratio-kola-stylb-katastrofa.jpg"
-    },
-    {
-      "title": "Турция е нащрек след силното земетресение край Ван, петима души са ранени",
-      "url": "https://dariknews.bg/novini/sviat/turciia-e-nashtrek-sled-silnoto-zemetresenie-kraj-van-petima-dushi-sa-raneni-2475151",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51110/51110277/991-ratio-zemetresenie.jpg"
     },
     {
       "title": "25 шофьори са хванати да карат след употреба на алкохол, шестима – с наркотици",
@@ -86,130 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/50781/50781330/991-ratio-liudmila-petkova.jpg"
     },
     {
-      "title": "Терзиев: До Нова година искаме абонатните станции без парно да бъдат сведени до минимум",
-      "url": "https://dariknews.bg/regioni/sofiia/terziev-do-nova-godina-iskame-abonatnite-stancii-bez-parno-da-bydat-svedeni-do-minimum-2475140",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Елена Петрова пред Мон дьо: Много особен народ сме, кармата ни е такава",
-      "url": "https://dariknews.bg/novini/liubopitno/elena-petrova-pred-mon-dio-mnogo-osoben-narod-sme-karmata-ni-e-takava-2475131",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431457/991-ratio-elena-petrova.jpg"
-    },
-    {
-      "title": "Фармацевтите настояват за внезапни лабораторни проверки на онколекарствата след случая в Пловдив",
-      "url": "https://dariknews.bg/novini/bylgariia/farmacevtite-nastoiavat-za-vnezapni-laboratorni-proverki-na-onkolekarstvata-sled-sluchaia-v-plovdiv-2475139",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431647/991-ratio-olga-kondratieva.jpg"
-    },
-    {
-      "title": "Tрима души, сред които и 2-годишно дете, загинаха при пожар във Врачанско",
-      "url": "https://dariknews.bg/novini/bylgariia/trima-dushi-sred-koito-i-2-godishno-dete-zaginaha-pri-pozhar-vyv-vrachansko-2475138",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51403/51403546/991-ratio-pozharna.jpg"
-    },
-    {
-      "title": "В Магдебург почитат паметта на жертвите на нападението на коледния базар през 2024 г.",
-      "url": "https://dariknews.bg/novini/sviat/v-magdeburg-pochitat-pametta-na-zhertvite-na-napadenieto-na-koledniia-bazar-prez-2024-g-2475137",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431583/991-ratio-magdeburg.jpg"
-    },
-    {
-      "title": "Лекарство, скрито под краката ни: Учени откриха нов антибиотик в почвата",
-      "url": "https://dariknews.bg/novini/obshtestvo/lekarstvo-skrito-pod-krakata-ni-ucheni-otkriha-nov-antibiotik-v-pochvata-2475089",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51296/51296999/991-ratio-ucheni-lekari-izsledvane.jpg"
-    },
-    {
-      "title": "Трус с магнитуд 5,7 разтърси Източна Турция",
-      "url": "https://dariknews.bg/novini/sviat/trus-s-magnitud-57-raztyrsi-iztochna-turciia-2475136",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51095/51095888/991-ratio-zemetresenie.jpg"
-    },
-    {
-      "title": "Сериозен ценови ръст при зеленчуците на едро: значително по-скъпи чушки, краставици и зеле",
-      "url": "https://dariknews.bg/novini/bylgariia/seriozen-cenovi-ryst-pri-zelenchucite-na-edro-znachitelno-po-skypi-chushki-krastavici-i-zele-2475135",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431580/991-ratio-cherveni-chushki-pazar.jpg"
-    },
-    {
-      "title": "Барселона и Ханзи Флик изпращат 2026 година с рекорд 20 Дек | 15:14",
-      "url": "https://dsport.bg/barselona-i-hanzi-flik-izprastat-2026-godina-s-rekord~247564.html",
+      "title": "Фрайбург подгони Байер Леверкузен 20 Дек | 19:46",
+      "url": "https://dsport.bg/fraiburg-podgoni-baier-leverkuzen~247583.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310019514.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310865001.og.jpg"
     },
     {
-      "title": "София ще посрещне треньорско светило в баскетбола 20 Дек | 15:09",
-      "url": "https://dsport.bg/sofia-ste-posrestne-trenorsko-svetilo-v-basketbola~247563.html",
+      "title": "На живо: Манчестър Юнайтед пак е на гол от Арсенал 20 Дек | 19:44",
+      "url": "https://dsport.bg/na-zivo-arsenal-manchestar-unaited-rashford-vodi-atakata-na-chervenite-davoli-sastavi~247573.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-1168418962.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310866777.og.jpg"
     },
     {
-      "title": "Везенков бе най-резултатен за успеха на Олимпиакос срещу АЕК 20 Дек | 14:58",
-      "url": "https://dsport.bg/vezenkov-be-nai-rezultaten-za-uspeha-na-olimpiakos-srestu-aek~247562.html",
+      "title": "Атлетико Мадрид се справи със Селта 20 Дек | 19:25",
+      "url": "https://dsport.bg/atletiko-madrid-se-spravi-sas-selta~247581.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2305057003~2.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310870186.og.jpg"
     },
     {
-      "title": "Мартин Йодегор подписва нов дългосрочен договор с Арсенал 20 Дек | 14:37",
-      "url": "https://dsport.bg/martin-iodegor-podpisva-nov-dalgosrochen-dogovor-s-arsenal~247561.html",
+      "title": "Георги Иванов: Бъдещето на българския футбол е в развитието на младите играчи (ВИДЕО) 20 Дек | 19:17",
+      "url": "https://dsport.bg/georgi-ivanov-badesteto-na-balgarskia-futbol-e-v-razvitieto-na-mladite-igrachi-video~247582.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2233023075-1~1.og.jpg"
+      "image": "https://dsport.bg/media/392/765078-1~1.og.jpg"
     },
     {
-      "title": "Челси иска защитник, но Реал Мадрид държи ключа към трансфера 20 Дек | 14:26",
-      "url": "https://dsport.bg/chelsi-iska-zastitnik-no-real-madrid-darzi-klucha-kam-transfera~247560.html",
+      "title": "Христо Стоичков похвали Гиздол и отсече: ЦСКА се готви да стане шампион 20 Дек | 19:01",
+      "url": "https://dsport.bg/hristo-stoichkov-pohvali-gizdol-i-otseche-cska-se-gotvi-da-stane-shampion~247580.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2308406665.og.jpg"
+      "image": "https://dsport.bg/media/392/1072907.og.jpg"
     },
     {
-      "title": "Байерн Мюнхен натиска здраво за топ таланта на Ливърпул 20 Дек | 14:15",
-      "url": "https://dsport.bg/baiern-munhen-natiska-zdravo-za-top-talanta-na-livarpul~247559.html",
+      "title": "„Българска армия“ събра червени спортни легенди 20 Дек | 18:48",
+      "url": "https://dsport.bg/balgarska-armia-sabra-cherveni-sportni-legendi~247579.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2232072200-1~1.og.jpg"
+      "image": "https://dsport.bg/media/392/1072843.og.jpg"
     },
     {
-      "title": "Защитник избегна съда, след като се извини публично за разпространени интимни снимки 20 Дек | 14:06",
-      "url": "https://dsport.bg/zastitnik-izbegna-sada-sled-kato-se-izvini-publichno-za-razprostraneni-intimni-snimki~247558.html",
+      "title": "Монца на Антов с нов успех в Серия А 20 Дек | 18:26",
+      "url": "https://dsport.bg/monca-na-antov-s-nov-uspeh-v-seria-a~247578.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/501219.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310856799.og.jpg"
     },
     {
-      "title": "Оптимизъм в Барселона: Жоан Гарсия готов за дербито с Еспаньол със защитна маска 20 Дек | 13:57",
-      "url": "https://dsport.bg/optimizam-v-barselona-zoan-garsia-gotov-za-derbito-s-espanol-sas-zastitna-maska~247557.html",
+      "title": "Роналдиньо и Фламенго – магията на номер 10 в Рио де Жанейро 20 Дек | 18:21",
+      "url": "https://dsport.bg/ronaldino-i-flamengo-magiata-na-nomer-10-v-rio-de-zaneiro~247577.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2310740511.og.jpg"
+      "image": "https://dsport.bg/media/392/flamengo_statia_3x2.og.jpg"
     },
     {
-      "title": "Лукаку пред сензационен трансфер в Ла Лига 20 Дек | 13:46",
-      "url": "https://dsport.bg/lukaku-pred-senzacionen-transfer-v-la-liga~247556.html",
+      "title": "Брайтън отново е трети във Висшата лига, Съндърланд и Кристъл Палас пратиха Манчестър Юнайтед на последното място 20 Дек | 18:03",
+      "url": "https://dsport.bg/braitan-otnovo-e-treti-vav-visshata-liga-sandarland-i-kristal-palas-pratiha-manchestar-unaited-na-poslednoto-masto~247576.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2291054205~1.og.jpg"
+      "image": "https://dsport.bg/media/392/gettyimages-2310856244.og.jpg"
     },
     {
-      "title": "В Италия: Ендрик с устна договорка за рекорден трансфер в Милан 20 Дек | 13:36",
-      "url": "https://dsport.bg/v-italia-endrik-s-ustna-dogovorka-za-rekorden-transfer-v-milan~247555.html",
+      "title": "Олимпик Марсилия с разгром за Купата на Франция, Сошо отстрани Париж 20 Дек | 17:44",
+      "url": "https://dsport.bg/olimpik-marsilia-s-razgrom-za-kupata-na-francia-sosho-otstrani-pariz~247574.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/392/gettyimages-2303200901~1.og.jpg"
+      "image": "https://dsport.bg/media/392/screenshot-2026-12-20-174458.og.png"
     }
   ]
 }
