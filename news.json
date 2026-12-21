@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-21T00:04:56.722405+00:00",
+  "updated": "2026-12-21T05:19:44.725000+00:00",
   "articles": [
+    {
+      "title": "Отличават най-достойните полицаи на церемонията „Полицай на годината“",
+      "url": "https://dariknews.bg/novini/bylgariia/otlichavat-naj-dostojnite-policai-na-ceremoniiata-policaj-na-godinata-2475171",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431835/991-ratio-policaj-na-godinata.jpg"
+    },
+    {
+      "title": "21 декември ще бъде най-късият ден в годината в Северното полукълбо",
+      "url": "https://dariknews.bg/novini/liubopitno/21-dekemvri-shte-byde-naj-kysiiat-den-v-godinata-v-severnoto-polukylbo-2475034",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51430/51430885/991-ratio-zima-slynce.jpg"
+    },
+    {
+      "title": "„Споделена Коледа“ ще раздава топла храна на хора в нужда в центъра на София",
+      "url": "https://dariknews.bg/regioni/sofiia/spodelena-koleda-shte-razdava-topla-hrana-na-hora-v-nuzhda-v-centyra-na-sofiia-2474783",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51429/51429923/991-ratio-topyl-obiad.jpg"
+    },
+    {
+      "title": "Защитените екосистеми в Европа са все по-застрашени от горски пожари",
+      "url": "https://dariknews.bg/novini/sviat/zashtitenite-ekosistemi-v-evropa-sa-vse-po-zastrasheni-ot-gorski-pozhari-2475170",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/45050/45050341/991-ratio-pozhar-gorski-pozhar-noshten-pozhar.jpg"
+    },
+    {
+      "title": "Извънземен свят може да заблуди учените: Планета без живот изглежда обитаема",
+      "url": "https://dariknews.bg/novini/obshtestvo/izvynzemen-sviat-mozhe-da-zabludi-uchenite-planeta-bez-zhivot-izglezhda-obitaema-2475167",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50771/50771027/991-ratio-kosmos.jpg"
+    },
+    {
+      "title": "Ограничават движението на камионите над 12 тона по основни пътища около Коледа",
+      "url": "https://dariknews.bg/regioni/blagoevgrad/ogranichavat-dvizhenieto-na-kamionite-nad-12-tona-po-osnovni-pytishta-okolo-koleda-2475103",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431349/991-ratio-kamion-zima.jpg"
+    },
+    {
+      "title": "Руски министър сравни ЕС с Третия райх",
+      "url": "https://dariknews.bg/novini/sviat/ruski-ministyr-sravni-es-s-tretiia-rajh-2475169",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/49037/49037542/991-ratio-rusiia-es.jpg"
+    },
+    {
+      "title": "Безплатно паркиране в София за Коледа и Нова година: Кога няма да работят синя и зелена зона",
+      "url": "https://dariknews.bg/novini/bylgariia/bezplatno-parkirane-v-sofiia-za-koleda-i-nova-godina-koga-niama-da-rabotiat-sinia-i-zelena-zona-2475168",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51238/51238275/991-ratio-sinia-zona.jpg"
+    },
+    {
+      "title": "Ще има ли сняг за Коледа? Какво време ни очаква по празниците",
+      "url": "https://dariknews.bg/novini/bylgariia/shte-ima-li-sniag-za-koleda-kakvo-vreme-ni-ochakva-po-praznicite-2475159",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51431/51431754/991-ratio-sniag.jpg"
+    },
     {
       "title": "Сенатът на САЩ забрани сексуалните отношения между сенаторите и членовете на екипа им",
       "url": "https://dariknews.bg/novini/sviat/senatyt-na-sasht-zabrani-seksualnite-otnosheniia-mezhdu-senatorite-i-chlenovete-na-ekipa-im-2475166",
@@ -77,69 +140,6 @@
       "source": "DarikNews",
       "section": "news",
       "image": "https://m.netinfo.bg/media/images/41014/41014417/991-ratio-koleda-trapeza.jpg"
-    },
-    {
-      "title": "Жена е ранена при катастрофа в района на Владая",
-      "url": "https://dariknews.bg/novini/bylgariia/zhena-e-ranena-pri-katastrofa-v-rajona-na-vladaia-2475154",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51404/51404097/991-ratio-policiia.jpg"
-    },
-    {
-      "title": "Турция е нащрек след силното земетресение край Ван: Петима ранени, спасиха затрупана жена",
-      "url": "https://dariknews.bg/novini/sviat/turciia-e-nashtrek-sled-silnoto-zemetresenie-kraj-van-petima-raneni-spasiha-zatrupana-zhena-2475151",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51110/51110277/991-ratio-zemetresenie.jpg"
-    },
-    {
-      "title": "18-годишен се заби в електрически стълб и остави смолянско село без ток",
-      "url": "https://dariknews.bg/novini/bylgariia/18-godishen-se-zabi-v-elektricheski-stylb-i-ostavi-smoliansko-selo-bez-tok-2475152",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431713/991-ratio-kola-stylb-katastrofa.jpg"
-    },
-    {
-      "title": "25 шофьори са хванати да карат след употреба на алкохол, шестима – с наркотици",
-      "url": "https://dariknews.bg/novini/bylgariia/25-shofiori-sa-hvanati-da-karat-sled-upotreba-na-alkohol-shestima-s-narkotici-2475150",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51258/51258528/991-ratio-piian-shofior.jpg"
-    },
-    {
-      "title": "Сенатът на САЩ утвърди Дъглас Холдър за посланик в България",
-      "url": "https://dariknews.bg/novini/sviat/senatyt-na-sasht-utvyrdi-dyglas-holdyr-za-poslanik-v-bylgariia-2475149",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/41013/41013394/991-ratio-senat-sasht.jpg"
-    },
-    {
-      "title": "Британско издание определи киселото зеле като една от най-здравословните храни",
-      "url": "https://dariknews.bg/novini/liubopitno/britansko-izdanie-opredeli-kiseloto-zele-kato-edna-ot-naj-zdravoslovnite-hrani-2475148",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/40979/40979261/991-ratio-kiselo-zele.jpg"
-    },
-    {
-      "title": "Над 60 немски овчарки участваха в първата киноложка изложба в Мъглиж (СНИМКИ)",
-      "url": "https://dariknews.bg/regioni/stara-zagora/nad-60-nemski-ovcharki-uchastvaha-v-pyrvata-kinolozhka-izlozhba-v-myglizh-snimki-2475147",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431695/991-ratio-nemska-ovcharka.jpg"
-    },
-    {
-      "title": "Откриха пред ЦУМ непълнолетен, обявен за общодържавно издирване",
-      "url": "https://dariknews.bg/novini/bylgariia/otkriha-pred-cum-nepylnoleten-obiaven-za-obshtodyrzhavno-izdirvane-2475146",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51431/51431682/991-ratio-proverki-mvr.jpg"
-    },
-    {
-      "title": "ВАС се противопостави на твърдения на Демерджиев за разследването за онколекарствата",
-      "url": "https://dariknews.bg/novini/bylgariia/vas-se-protivopostavi-na-tvyrdeniia-na-demerdzhiev-za-razsledvaneto-za-onkolekarstvata-2475145",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51322/51322603/991-ratio-ivan-demerdzhiev.jpg"
     },
     {
       "title": "Ланс продължава напред за Купата на Франция 21 Дек | 00:11",
