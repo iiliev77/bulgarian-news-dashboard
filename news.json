@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-23T15:47:46.887695+00:00",
+  "updated": "2026-12-23T20:55:46.285612+00:00",
   "articles": [
+    {
+      "title": "Кандидатът на сръбската „Студентска листа“ Деян Шошкич получи мандат за съставяне на правителство",
+      "url": "https://dariknews.bg/novini/sviat/kandidatyt-na-srybskata-studentska-lista-deian-shoshkich-poluchi-mandat-za-systaviane-na-pravitelstvo-2475480",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51432/51432983/991-ratio-belgrad-deian-shoshkich-banker.jpg"
+    },
+    {
+      "title": "Зеленски и папа Лъв XIV обсъдиха руските удари, примирията по празниците и размяната на военнопленници",
+      "url": "https://dariknews.bg/novini/sviat/zelenski-i-papa-lyv-xiv-obsydiha-ruskite-udari-primiriiata-po-praznicite-i-razmianata-na-voennoplennici-2475479",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51107/51107129/991-ratio-zelenski-papa.jpg"
+    },
+    {
+      "title": "Мъж загина при тежка катастрофа между две коли между Ямбол и Сливен",
+      "url": "https://dariknews.bg/regioni/yambol/myzh-zagina-pri-tezhka-katastrofa-mezhdu-dve-koli-mezhdu-iambol-i-sliven-2475477",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51072/51072441/991-ratio-katastrofa-kola.jpg"
+    },
+    {
+      "title": "Откриха наркотици за над 5,5 милиона евро на пристанище Игуменица",
+      "url": "https://dariknews.bg/novini/sviat/otkriha-narkotici-za-nad-55-miliona-evro-na-pristanishte-igumenica-2475476",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51145/51145946/991-ratio-gabrovo-narkotici.jpg"
+    },
+    {
+      "title": "През 2027 година метрото в София ще се разширява в югоизточна посока (КАРТА)",
+      "url": "https://dariknews.bg/regioni/sofiia/prez-2027-godina-metroto-v-sofiia-shte-se-razshiriava-v-iugoiztochna-posoka-karta-2475475",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51432/51432958/991-ratio-metrovlak.jpg"
+    },
+    {
+      "title": "Хванаха българин да краде продукти за хиляди евро на летище Виена",
+      "url": "https://dariknews.bg/novini/sviat/hvanaha-bylgarin-da-krade-produkti-za-hiliadi-evro-na-letishte-viena-2475474",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51432/51432954/991-ratio-viena.jpg"
+    },
+    {
+      "title": "МК отговори на „Музикаутор“ за общините без лиценз",
+      "url": "https://dariknews.bg/novini/bylgariia/mk-otgovori-na-muzikautor-za-obshtinite-bez-licenz-2475473",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50785/50785191/991-ratio-ministyr-ministerstvo-na-kulturata.jpg"
+    },
+    {
+      "title": "18-годишен с 2,27 промила се блъсна в стълб и остави квартали в Разград без ток (СНИМКИ)",
+      "url": "https://dariknews.bg/regioni/sofiia/18-godishen-s-227-promila-se-blysna-v-stylb-i-ostavi-kvartali-v-razgrad-bez-tok-snimki-2475471",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51432/51432946/991-ratio-katastrofa-razgrad-stylb.jpg"
+    },
+    {
+      "title": "МВФ: Държавният дълг на Украйна ще надхвърли 130% от БВП до 2028 г.",
+      "url": "https://dariknews.bg/novini/sviat/mvf-dyrzhavniiat-dylg-na-ukrajna-shte-nadhvyrli-130-ot-bvp-do-2028-g-2475465",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51083/51083312/991-ratio-ukrajna.jpg"
+    },
     {
       "title": "Екипът е спазил медицинските стандарти: Вътрешната проверка за починалото дете във Враца приключи, разследването продължава",
       "url": "https://dariknews.bg/regioni/vraca/ekipyt-e-spazil-medicinskite-standarti-vytreshnata-proverka-za-pochinaloto-dete-vyv-vraca-prikliuchi-razsledvaneto-prodylzhava-2475461",
@@ -79,137 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51310/51310138/991-ratio-ndk.jpg"
     },
     {
-      "title": "Хапал, удрял с кабел и драл с нож: Мъж остава в ареста след жесток побой над жена в Бургас",
-      "url": "https://dariknews.bg/regioni/burgas/hapal-udrial-s-kabel-i-dral-s-nozh-myzh-ostava-v-aresta-sled-zhestok-poboj-nad-zhena-v-burgas-2475449",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51418/51418560/991-ratio-zhena-nasilie-trafik.jpg"
-    },
-    {
-      "title": "Нов мандат или ново лице: Живко Тодоров ще каже напролет дали ще се кандидатира отново за кмет на Стара Загора",
-      "url": "https://dariknews.bg/regioni/stara-zagora/nov-mandat-ili-novo-lice-zhivko-todorov-shte-kazhe-naprolet-dali-shte-se-kandidatira-otnovo-za-kmet-na-stara-zagora-2475447",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51419/51419946/991-ratio-zhivko-todorov-kmet-stara-zagora.jpg"
-    },
-    {
-      "title": "След години чакане: Нови стъпки към изграждането на Националната детска болница",
-      "url": "https://dariknews.bg/novini/bylgariia/sled-godini-chakane-novi-stypki-kym-izgrazhdaneto-na-nacionalnata-detska-bolnica-2475446",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51432/51432905/991-ratio-nacionalna-detska-bolnica.jpg"
-    },
-    {
-      "title": "„Кобра“ хванали Стоян Стоянов: След смъртоносния побой над родителите му, изхвърлил телефоните им и се укрил в гората",
-      "url": "https://dariknews.bg/novini/bylgariia/kobra-hvanali-stoian-stoianov-sled-smyrtonosniia-poboj-nad-roditelite-mu-izhvyrlil-telefonite-im-i-se-ukril-v-gorata-2475445",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Военните на Финландия откриха огън по безпилотен летателен апарат",
-      "url": "https://dariknews.bg/novini/sviat/voennite-na-finlandiia-otkriha-ogyn-po-bezpiloten-letatelen-aparat-2475443",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51178/51178393/991-ratio-dron.jpg"
-    },
-    {
-      "title": "Кметът на Стара Загора иска онкоболницата под шапката на голяма болница: Чака се отговор от здравното министерство",
-      "url": "https://dariknews.bg/regioni/stara-zagora/kmetyt-na-stara-zagora-iska-onkobolnicata-pod-shapkata-na-goliama-bolnica-chaka-se-otgovor-ot-zdravnoto-ministerstvo-2475444",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/dariknews/images/loader.png"
-    },
-    {
-      "title": "Фалшиви COVID тестове в Берлин, домашен арест в Монтана: Издирвана жена чака екстрадиция",
-      "url": "https://dariknews.bg/regioni/montana/falshivi-covid-testove-v-berlin-domashen-arest-v-montana-izdirvana-zhena-chaka-ekstradiciia-2475442",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/47751/47751620/991-ratio-koronavirus-test.jpg"
-    },
-    {
-      "title": "Вълна от COVID-19 застрашава Полша: Пикът на заболеваемостта се очаква след Коледа",
-      "url": "https://dariknews.bg/novini/sviat/vylna-ot-covid-19-zastrashava-polsha-pikyt-na-zabolevaemostta-se-ochakva-sled-koleda-2475441",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/48299/48299881/991-ratio-kovid.jpg"
-    },
-    {
-      "title": "„Ню Йорк таймс“ с разкрития: Русия е заподозряна за атаката срещу оръжейния завод в Сърбия",
-      "url": "https://dariknews.bg/novini/sviat/niu-iork-tajms-s-razkritiia-rusiia-e-zapodozriana-za-atakata-sreshtu-oryzhejniia-zavod-v-syrbiia-2475439",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51429/51429189/991-ratio-tragediiata-v-barich.jpg"
-    },
-    {
-      "title": "Федерика Бриньоне слага край на кариерата си в Кортина 23 Дек | 17:41",
-      "url": "https://dsport.bg/federika-brinone-slaga-krai-na-karierata-si-v-kortina~247780.html",
+      "title": "Хулио Веласкес: Мисля, че отборът се разви страшно много (ВИДЕО) 23 Дек | 22:31",
+      "url": "https://dsport.bg/hulio-velaskes-misla-che-otborat-se-razvi-strashno-mnogo-video~247797.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-1817407845-1.og.jpg"
+      "image": "https://dsport.bg/media/393/1068700-1.og.jpg"
     },
     {
-      "title": "Бранител подписа нов договор с Арсенал 23 Дек | 17:25",
-      "url": "https://dsport.bg/branitel-podpisa-nov-dogovor-s-arsenal~247779.html",
+      "title": "Веласкес: Тази година е наистина прекрасна, историческа (ВИДЕО) 23 Дек | 22:12",
+      "url": "https://dsport.bg/velaskes-tazi-godina-e-naistina-prekrasna-istoricheska-video~247796.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2310921010.og.jpg"
+      "image": "https://dsport.bg/media/393/1016974-1~1.og.jpg"
     },
     {
-      "title": "Локомотив София се раздели със сина на Любослав Пенев 23 Дек | 17:07",
-      "url": "https://dsport.bg/lokomotiv-sofia-se-razdeli-sas-sina-na-luboslav-penev~247778.html",
+      "title": "Иван Станев: Първото място в шампионата и успешният старт в Европа са прекрасни коледни подаръци 23 Дек | 21:47",
+      "url": "https://dsport.bg/ivan-stanev-parvoto-masto-v-shampionata-i-uspeshniat-start-v-evropa-sa-prekrasni-koledni-podaraci~247795.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/981130119_1664033045199956_889751137905741952_n.og.jfif"
+      "image": "https://dsport.bg/media/393/720022-1.og.jpg"
     },
     {
-      "title": "Български национал блести във Франция 23 Дек | 16:48",
-      "url": "https://dsport.bg/balgarski-nacional-blesti-vav-francia~247777.html",
+      "title": "Енрике за евентуално завръщане в Барселона: Много е трудно - точно както би било трудно и за Гуардиола 23 Дек | 21:24",
+      "url": "https://dsport.bg/enrike-za-eventualno-zavrastane-v-barselona-mnogo-e-trudno-tochno-kakto-bi-bilo-trudno-i-za-guardiola~247794.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/34~5.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2278780850-1~1.og.jpg"
     },
     {
-      "title": "Божидар Саръбоюков няма да бъде военизиран 23 Дек | 16:30",
-      "url": "https://dsport.bg/bozidar-saraboukov-nama-da-bade-voeniziran~247776.html",
+      "title": "Завръщането на нападател на Ливърпул се забавя 23 Дек | 20:55",
+      "url": "https://dsport.bg/zavrastaneto-na-napadatel-na-livarpul-se-zabava~247793.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/981130069_5018187768400459_3973125194858962453_n.og.jfif"
+      "image": "https://dsport.bg/media/393/gettyimages-2271350033-1.og.jpg"
     },
     {
-      "title": "Последен европейски танц за 2026 г.! Локомотив Пловдив атакува Баку за четвърта победа във ФИБА Къп! 23 Дек | 16:15",
-      "url": "https://dsport.bg/posleden-evropeiski-tanc-za-2026-g-lokomotiv-plovdiv-atakuva-baku-za-chetvarta-pobeda-vav-fiba-kap~247775.html",
+      "title": "Алберт Попов премина първия манш в Мадона ди Кампильо 23 Дек | 20:37",
+      "url": "https://dsport.bg/albert-popov-premina-parvia-mansh-v-madona-di-kampilo~247792.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/untitled-design-25-.og.png"
+      "image": "https://dsport.bg/media/393/gettyimages-2310610191.og.jpg"
     },
     {
-      "title": "Спартак Варна с пет контроли и лагер в Турция през зимата 23 Дек | 16:08",
-      "url": "https://dsport.bg/spartak-varna-s-pet-kontroli-i-lager-v-turcia-prez-zimata~247774.html",
+      "title": "Дубай с исторически успех срещу Панатинайкос 23 Дек | 20:23",
+      "url": "https://dsport.bg/dubai-s-istoricheski-uspeh-srestu-panatinaikos~247791.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/961146-1-1~1.og.jpg"
+      "image": "https://dsport.bg/media/393/screenshot-2026-12-23-202212.og.png"
     },
     {
-      "title": "Подигравка с феновете на съперника струва 80 000 паунда на английски клуб (ВИДЕО) 23 Дек | 15:55",
-      "url": "https://dsport.bg/podigravka-s-fenovete-na-sapernika-struva-80-000-paunda-na-angliiski-klub-video~247772.html",
+      "title": "Кристиано с гол номер 992! Ал Насър спечели трети трофей с Роналдо 23 Дек | 20:05",
+      "url": "https://dsport.bg/kristiano-s-gol-nomer-992-al-nasar-specheli-treti-trofei-s-ronaldo~247790.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2307173645.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2310605006.og.jpg"
     },
     {
-      "title": "Седем контузени в Милан – кои ще се възстановят за мача с Левски? 23 Дек | 15:41",
-      "url": "https://dsport.bg/sedem-kontuzeni-v-milan-koi-ste-se-vazstanovat-za-macha-s-levski~247771.html",
+      "title": "Пирло и Юмтити са варианти пред Лече 23 Дек | 19:52",
+      "url": "https://dsport.bg/pirlo-i-umtiti-sa-varianti-pred-leche~247789.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2230670033-1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-1767346170~1.og.jpg"
     },
     {
-      "title": "Фламенго използва изкуствен интелект за управление на финансите си – възможност и за българския футбол 23 Дек | 15:01",
-      "url": "https://dsport.bg/flamengo-izpolzva-izkustven-intelekt-za-upravlenie-na-finansite-si-vazmoznost-i-za-balgarskia-futbol~247770.html",
+      "title": "Близо 1500 бегачи вече се записаха за маратона в Пловдив 23 Дек | 19:34",
+      "url": "https://dsport.bg/blizo-1500-begachi-veche-se-zapisaha-za-maratona-v-plovdiv~247788.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/43~3.og.jpeg"
+      "image": "https://dsport.bg/media/393/vasil-pilishtarov_georgi-pavlov_nedyalko-borukov.og.jpg"
     }
   ]
 }
