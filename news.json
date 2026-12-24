@@ -1,9 +1,128 @@
 {
-  "updated": "2026-12-24T07:18:17.842865+00:00",
+  "updated": "2026-12-24T14:55:27.805012+00:00",
   "articles": [
     {
-      "title": "Заради снега ограничиха камионите с ремаркета през прохода Рожен",
-      "url": "https://dariknews.bg/regioni/Smolyan/zaradi-snega-ogranichiha-kamionite-s-remarketa-prez-prohoda-rozhen-2475482",
+      "title": "Мъж хвърли бебета близначки от третия етаж във Франция, едното дете загина",
+      "url": "https://dariknews.bg/novini/sviat/myzh-hvyrli-bebeta-bliznachki-ot-tretiia-etazh-vyv-franciia-ednoto-dete-zagina-2475504",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50282/50282393/991-ratio-policejska-lenta.jpg"
+    },
+    {
+      "title": "Трагедия в навечерието на Бъдни вечер: Мъж и бебе загинаха при катастрофа",
+      "url": "https://dariknews.bg/novini/bylgariia/tragediia-v-navecherieto-na-bydni-vecher-myzh-i-bebe-zaginaha-pri-katastrofa-2475503",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51345/51345599/991-ratio-katastrofa.jpg"
+    },
+    {
+      "title": "Освободиха кмета на Белград",
+      "url": "https://dariknews.bg/novini/sviat/osvobodiha-kmeta-na-belgrad-2475502",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51432/51432448/991-ratio-aleksandyr-shapich.jpg"
+    },
+    {
+      "title": "Пожар избухна в завод край Белград",
+      "url": "https://dariknews.bg/novini/sviat/pozhar-izbuhna-v-zavod-kraj-belgrad-2475497",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433120/991-ratio-pozharna.jpg"
+    },
+    {
+      "title": "Защо в Китай на Бъдни вечер подаряват ябълки",
+      "url": "https://dariknews.bg/novini/sviat/zashto-v-kitaj-na-bydni-vecher-podariavat-iabylki-2475494",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433115/991-ratio-kitaj-koleda.jpg"
+    },
+    {
+      "title": "„Невинен съм“: Оставиха за постоянно в ареста Симеон Станкович-Сумиста",
+      "url": "https://dariknews.bg/novini/nevinen-sym-ostaviha-za-postoianno-v-aresta-simeon-stankovich-sumista-2475493",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433105/991-ratio-simeon-stankovich-sumista.jpg"
+    },
+    {
+      "title": "Хиляди хора се събраха във Витлеем за Бъдни вечер",
+      "url": "https://dariknews.bg/novini/sviat/hiliadi-hora-se-sybraha-vyv-vitleem-za-bydni-vecher-2475492",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51236/51236240/991-ratio-vitleem.jpg"
+    },
+    {
+      "title": "Задържаха млад мъж в Раковски с близо 3 кг синтетични канабиноиди",
+      "url": "https://dariknews.bg/regioni/plovdiv/zadyrzhaha-mlad-myzh-v-rakovski-s-blizo-3-kg-sintetichni-kanabinoidi-2475491",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51076/51076589/991-ratio-beleznici-zadyrzhan.jpg"
+    },
+    {
+      "title": "Москва: Спазваме коледното примирие, Украйна го е нарушила 346 пъти",
+      "url": "https://dariknews.bg/novini/sviat/moskva-spazvame-kolednoto-primirie-ukrajna-go-e-narushila-346-pyti-2475490",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51148/51148903/991-ratio-rusiia-ukrajna.jpg"
+    },
+    {
+      "title": "Аварии оставиха без ток части от София и Радомир",
+      "url": "https://dariknews.bg/regioni/sofiia/avarii-ostaviha-bez-tok-chasti-ot-sofiia-i-radomir-2475489",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51114/51114596/991-ratio-elektrichestvo.jpg"
+    },
+    {
+      "title": "Мълния уби шестима души по време на футболен мач в ЮАР (ВИДЕО)",
+      "url": "https://dariknews.bg/novini/sviat/mylniia-ubi-shestima-dushi-po-vreme-na-futbolen-mach-v-iuar-video-2475488",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/43546/43546813/991-ratio-mylniia.jpg"
+    },
+    {
+      "title": "Свлачище в Перу отне живота на 61 души, десетки са в неизвестност (ВИДЕО)",
+      "url": "https://dariknews.bg/novini/sviat/svlachishte-v-peru-otne-zhivota-na-61-dushi-desetki-sa-v-neizvestnost-video-2475487",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/45614/45614422/991-ratio-svlachishte-zatvoren-pyt.jpg"
+    },
+    {
+      "title": "АПИ предупреждава: Пътищата са мокри и хлъзгави, шофирайте внимателно",
+      "url": "https://dariknews.bg/novini/bylgariia/api-preduprezhdava-pytishtata-sa-mokri-i-hlyzgavi-shofirajte-vnimatelno-2475486",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433049/991-ratio-pyt-koli-dyzhd.jpg"
+    },
+    {
+      "title": "Две свлачища затрудняват движението по пътя Смолян – Девин в района на Широка лъка",
+      "url": "https://dariknews.bg/regioni/Smolyan/dve-svlachishta-zatrudniavat-dvizhenieto-po-pytia-smolian-devin-v-rajona-na-shiroka-lyka-2475485",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433038/991-ratio-svlachishte.jpg"
+    },
+    {
+      "title": "Девет елена и една коледна магия: Историята на верните помощници на Дядо Коледа",
+      "url": "https://dariknews.bg/novini/liubopitno/devet-elena-i-edna-koledna-magiia-istoriiata-na-vernite-pomoshtnici-na-diado-koleda-2475437",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51432/51432873/991-ratio-diado-koleda-eleni.jpg"
+    },
+    {
+      "title": "Метрото в София минава на празнично разписание",
+      "url": "https://dariknews.bg/regioni/sofiia/metroto-v-sofiia-minava-na-praznichno-razpisanie-2475484",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51206/51206508/991-ratio-metro-sofiia.jpg"
+    },
+    {
+      "title": "Експлозия разтърси химически завод в Китай",
+      "url": "https://dariknews.bg/novini/sviat/eksploziia-raztyrsi-himicheski-zavod-v-kitaj-2475483",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50718/50718865/991-ratio-eksploziia.jpg"
+    },
+    {
+      "title": "Ограничиха движението на камиони през проходите Рожен и Превала заради снеговалеж",
+      "url": "https://dariknews.bg/regioni/Smolyan/ogranichiha-dvizhenieto-na-kamioni-prez-prohodite-rozhen-i-prevala-zaradi-snegovalezh-2475482",
       "source": "DarikNews",
       "section": "news",
       "image": "https://m.netinfo.bg/media/images/51433/51433011/991-ratio-smolian.jpg"
@@ -23,193 +142,74 @@
       "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
-      "title": "Испания бойкотира „Евровизия“ заради участието на Израел",
-      "url": "https://dariknews.bg/novini/sviat/ispaniia-bojkotira-evroviziia-zaradi-uchastieto-na-izrael-2475433",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51432/51432860/991-ratio-melodi.jpg"
-    },
-    {
-      "title": "Сняг, студ или слънце по Коледа: Какво вещае времето за новата година според народните поверия",
-      "url": "https://dariknews.bg/novini/bylgariia/sniag-stud-ili-slynce-po-koleda-kakvo-veshtae-vremeto-za-novata-godina-spored-narodnite-poveriia-2404242",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51034/51034659/991-ratio-zima-led-vremeto.jpg"
-    },
-    {
-      "title": "Къде е Дядо Коледа: Проследете пътуването му в реално време",
-      "url": "https://dariknews.bg/novini/sviat/kyde-e-diado-koleda-prosledete-pytuvaneto-mu-v-realno-vreme-2440645",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50328/50328063/991-ratio-diado-koleda-shejna-dete-podaryci.jpg"
-    },
-    {
-      "title": "Посрещаме празниците с облаци и дъжд: Ще има ли сняг за Коледа",
-      "url": "https://dariknews.bg/novini/bylgariia/posreshtame-praznicite-s-oblaci-i-dyzhd-shte-ima-li-sniag-za-koleda-2475478",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50995/50995969/991-ratio-koleda-v-gorata.jpg"
-    },
-    {
-      "title": "Минимална работна заплата в Турция става 36 521 турски лири от 1 януари",
-      "url": "https://dariknews.bg/novini/sviat/minimalna-rabotna-zaplata-v-turciia-stava-36-521-turski-liri-ot-1-ianuari-2475467",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/45699/45699598/991-ratio-liri-velikobritaniia-paund.jpg"
-    },
-    {
-      "title": "Важно за шофьорите: Мъгла ще ограничава видимостта по пътища в Дунавската равнина и в Благоевградско",
-      "url": "https://dariknews.bg/novini/bylgariia/vazhno-za-shofiorite-mygla-shte-ogranichava-vidimostta-po-pytishta-v-dunavskata-ravnina-i-vblagoevgradsko-2475468",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51413/51413481/991-ratio-prohod-predel-mygla.jpg"
-    },
-    {
-      "title": "Какви ястия да сложим на празничната трапеза за Бъдни вечер",
-      "url": "https://dariknews.bg/novini/bylgariia/kakvi-iastiia-da-slozhim-na-praznichnata-trapeza-za-bydni-vecher-2440658",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50675/50675282/991-ratio-koleda-bydni-vecher-trapeza.jpg"
-    },
-    {
-      "title": "Бъдни вечер: Традициите и поверията в една от най-светлите нощи в годината",
-      "url": "https://dariknews.bg/novini/obshtestvo/bydni-vecher-tradiciite-i-poveriiata-v-edna-ot-naj-svetlite-noshti-v-godinata-2291909",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/48495/48495339/991-ratio-bydni-vecher.jpg"
-    },
-    {
-      "title": "Бъдни вечер – магията на бъдника, обредните хлябове и старите поверия",
-      "url": "https://dariknews.bg/novini/bylgariia/bydni-vecher-magiiata-na-bydnika-obrednite-hliabove-i-starite-poveriia-2475153",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/dariknews/images/loader.png"
-    },
-    {
-      "title": "Разболеем ли се по празниците: Къде в Бургас ще ни прегледат и колко ще платим?",
-      "url": "https://dariknews.bg/regioni/burgas/razboleem-li-se-po-praznicite-kyde-v-burgas-shte-ni-pregledat-i-kolko-shte-platim-2475379",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50736/50736447/991-ratio-lekar-bolnica.jpg"
-    },
-    {
-      "title": "Кой има имен ден на 24 декември",
-      "url": "https://dariknews.bg/novini/bylgariia/koj-ima-imen-den-na-24-dekemvri-2295107",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/47734/47734981/991-ratio-cyrkva.jpg"
-    },
-    {
-      "title": "Кандидатът на сръбската „Студентска листа“ Деян Шошкич получи мандат за съставяне на правителство",
-      "url": "https://dariknews.bg/novini/sviat/kandidatyt-na-srybskata-studentska-lista-deian-shoshkich-poluchi-mandat-za-systaviane-na-pravitelstvo-2475480",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51432/51432983/991-ratio-belgrad-deian-shoshkich-banker.jpg"
-    },
-    {
-      "title": "Зеленски и папа Лъв XIV обсъдиха руските удари, примирията по празниците и размяната на военнопленници",
-      "url": "https://dariknews.bg/novini/sviat/zelenski-i-papa-lyv-xiv-obsydiha-ruskite-udari-primiriiata-po-praznicite-i-razmianata-na-voennoplennici-2475479",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51107/51107129/991-ratio-zelenski-papa.jpg"
-    },
-    {
-      "title": "Мъж загина при тежка катастрофа между две коли между Ямбол и Сливен",
-      "url": "https://dariknews.bg/regioni/yambol/myzh-zagina-pri-tezhka-katastrofa-mezhdu-dve-koli-mezhdu-iambol-i-sliven-2475477",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51072/51072441/991-ratio-katastrofa-kola.jpg"
-    },
-    {
-      "title": "Откриха наркотици за над 5,5 милиона евро на пристанище Игуменица",
-      "url": "https://dariknews.bg/novini/sviat/otkriha-narkotici-za-nad-55-miliona-evro-na-pristanishte-igumenica-2475476",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51145/51145946/991-ratio-gabrovo-narkotici.jpg"
-    },
-    {
-      "title": "През 2027 година метрото в София ще се разширява в югоизточна посока (КАРТА)",
-      "url": "https://dariknews.bg/regioni/sofiia/prez-2027-godina-metroto-v-sofiia-shte-se-razshiriava-v-iugoiztochna-posoka-karta-2475475",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51432/51432958/991-ratio-metrovlak.jpg"
-    },
-    {
-      "title": "Хванаха българин да краде продукти за хиляди евро на летище Виена",
-      "url": "https://dariknews.bg/novini/sviat/hvanaha-bylgarin-da-krade-produkti-za-hiliadi-evro-na-letishte-viena-2475474",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51432/51432954/991-ratio-viena.jpg"
-    },
-    {
-      "title": "Арда преговаря с двама централни нападатели, търси и защитник 24 Дек | 08:57",
-      "url": "https://dsport.bg/arda-pregovara-s-dvama-centralni-napadateli-tarsi-i-zastitnik~247807.html",
+      "title": "Байерн Мюнхен ще играе в Кения за пет милиона евро 24 Дек | 16:40",
+      "url": "https://dsport.bg/baiern-munhen-ste-igrae-v-kenia-za-pet-miliona-evro~247862.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/petkov124.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2302874269~1.og.jpg"
     },
     {
-      "title": "Ограбиха дома на футболист на ПСЖ, полицията задържа един от извършителите 24 Дек | 08:46",
-      "url": "https://dsport.bg/ograbiha-doma-na-futbolist-na-psz-policiata-zadarza-edin-ot-izvarshitelite~247806.html",
+      "title": "Скандал в Испания: нападател на Леванте е обвинен, че лъже за възрастта си 24 Дек | 16:27",
+      "url": "https://dsport.bg/skandal-v-ispania-napadatel-na-levante-e-obvinen-che-laze-za-vazrastta-si~247861.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2294409252.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2301433019.og.jpg"
     },
     {
-      "title": "Тотнъм подготвя коледен подарък за 35 милиона на Роберто Де Дзерби 24 Дек | 08:35",
-      "url": "https://dsport.bg/totnam-podgotva-koleden-podarak-za-35-miliona-na-roberto-de-dzerbi~247805.html",
+      "title": "Бивш треньор на ЦСКА официално застана начело на Шкендия 24 Дек | 16:17",
+      "url": "https://dsport.bg/bivsh-trenor-na-cska-oficialno-zastana-nachelo-na-shkendia~247860.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2274355025~2.og.jpg"
+      "image": "https://dsport.bg/media/393/cskasofiafc_172~1.og.jpg"
     },
     {
-      "title": "Реал Мадрид поздрави Кристиано Роналдо след триумфа на Ал Насър 24 Дек | 08:25",
-      "url": "https://dsport.bg/real-madrid-pozdravi-kristiano-ronaldo-sled-triumfa-na-al-nasar~247804.html",
+      "title": "Гениалност или късмет? Как Роналдиньо вкарва паметния гол срещу Англия (ВИДЕО) 24 Дек | 16:10",
+      "url": "https://dsport.bg/genialnost-ili-kasmet-kak-ronaldino-vkarva-pametnia-gol-srestu-anglia-video~247853.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2310618832.og.jpg"
+      "image": "https://dsport.bg/media/393/anglia_gol_statia_3x2.og.jpg"
     },
     {
-      "title": "Рафиня и съпругата му дариха стотици подаръци на семейства в родния му Порто Алегре 24 Дек | 08:16",
-      "url": "https://dsport.bg/rafina-i-saprugata-mu-dariha-stotici-podaraci-na-semeistva-v-rodnia-mu-porto-alegre~247803.html",
+      "title": "Скандал на Острова: футболист е обвинен в изнасилване и отстранен от клуба 24 Дек | 16:05",
+      "url": "https://dsport.bg/skandal-na-ostrova-futbolist-e-obvinen-v-iznasilvane-i-otstranen-ot-kluba~247859.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2236801553.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2264923889.og.jpg"
     },
     {
-      "title": "Мащабен бунт: феновете на Манчестър Юнайтед готвят световна демонстрация 24 Дек | 08:08",
-      "url": "https://dsport.bg/mastaben-bunt-fenovete-na-manchestar-unaited-gotvat-svetovna-demonstracia~247802.html",
+      "title": "Формула 1 затвори сезон 2026 с исторически рекорд 24 Дек | 15:52",
+      "url": "https://dsport.bg/formula-1-zatvori-sezon-2026-s-istoricheski-rekord~247856.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-1467711958.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2295048181~1.og.jpg"
     },
     {
-      "title": "Sky Sports обяви трансфера на Майкъл Олисе в Реал Мадрид за въпрос на време 24 Дек | 08:01",
-      "url": "https://dsport.bg/sky-sports-obavi-transfera-na-maikal-olise-v-real-madrid-za-vapros-na-vreme~247801.html",
+      "title": "Родри: Дойдох, за да помогна на Барселона да спечели Шампионска лига 24 Дек | 15:41",
+      "url": "https://dsport.bg/rodri-doidoh-za-da-pomogna-na-barselona-da-specheli-shampionska-liga~247855.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2307760183.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2309535118.og.jpg"
     },
     {
-      "title": "Хулио Веласкес каза в какви отношения е с новото ръководство и говори за селекцията в Левски 23 Дек | 23:46",
-      "url": "https://dsport.bg/velaskes-kaza-v-kakvi-otnoshenia-e-s-novoto-rakovodstvo-i-govori-za-selekciata-v-levski~247800.html",
+      "title": "Камила Джорджи смята, че завръщането на корта ще бъде голяма победа за нея 24 Дек | 15:31",
+      "url": "https://dsport.bg/kamila-dzordzi-smata-che-zavrastaneto-na-korta-ste-bade-golama-pobeda-za-nea~247852.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/1062522~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-1974739455~1.og.jpg"
     },
     {
-      "title": "Алберт Попов отново показа класата си в Мадона ди Кампильо 23 Дек | 23:23",
-      "url": "https://dsport.bg/albert-popov-otnovo-pokaza-klasata-si-v-madona-di-kampilo~247799.html",
+      "title": "Джоуи Бартън бе пратен в изолатора след открит канабис и телефон в килията му 24 Дек | 15:24",
+      "url": "https://dsport.bg/dzoui-bartan-be-praten-v-izolatora-sled-otkrit-kanabis-i-telefon-v-kiliata-mu~247851.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2310634747.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-1483112136~1.og.jpg"
     },
     {
-      "title": "Веласкес: В момента клубът е в период на преход, дойдоха хора, които искат да направят нещо хубаво 23 Дек | 23:00",
-      "url": "https://dsport.bg/velaskes-v-momenta-klubat-e-v-period-na-prehod-doidoha-hora-koito-iskat-da-napravat-nesto-hubavo~247798.html",
+      "title": "Бразилци събраха бивши играчи на ЦСКА и ЦСКА 1948 в един отбор 24 Дек | 15:13",
+      "url": "https://dsport.bg/brazilci-sabraha-bivshi-igrachi-na-cska-i-cska-1948-v-edin-otbor~247849.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/1067178-1.og.jpg"
+      "image": "https://dsport.bg/media/393/da3.og.jpg"
     }
   ]
 }
