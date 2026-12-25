@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-25T14:18:32.236073+00:00",
+  "updated": "2026-12-25T19:56:45.618655+00:00",
   "articles": [
+    {
+      "title": "Кувейт обвини въоръжени групировки от Ирак за атаката с дронове",
+      "url": "https://dariknews.bg/novini/sviat/kuvejt-obvini-vyoryzheni-grupirovki-ot-irak-za-atakata-s-dronove-2475539",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51294/51294923/991-ratio-kuvejt.jpg"
+    },
+    {
+      "title": "Почина журналистката и писателка Калина Канева",
+      "url": "https://dariknews.bg/novini/bylgariia/pochina-zhurnalistkata-i-pisatelka-kalina-kaneva-2475538",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433313/991-ratio-kalina-kaneva.jpg"
+    },
+    {
+      "title": "Затвориха пътя Смолян – Девин заради повторно активизирало се свлачище",
+      "url": "https://dariknews.bg/regioni/Smolyan/zatvoriha-pytia-smolian-devin-zaradi-povtorno-aktiviziralo-se-svlachishte-2475537",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51263/51263554/991-ratio-svlachishte.jpg"
+    },
+    {
+      "title": "Земетресение с магнитуд 4,5 разлюля района на Вранча в Румъния",
+      "url": "https://dariknews.bg/novini/sviat/zemetresenie-s-magnitud-45-razliulia-rajona-na-vrancha-v-rumyniia-2475536",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50980/50980763/991-ratio-zemetresenie.jpg"
+    },
+    {
+      "title": "Коледното обръщение на крал Чарлз: Никога не бива да позволяваме технологиите да засенчват човечността",
+      "url": "https://dariknews.bg/novini/sviat/kolednoto-obryshtenie-na-kral-charlz-nikoga-ne-biva-da-pozvoliavame-tehnologiite-da-zasenchvat-chovechnostta-2475535",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433301/991-ratio-britanskiiat-kral-charlz-treti.jpg"
+    },
+    {
+      "title": "Осем души, сред които дете, са откарани в болница след църковна служба в Румъния",
+      "url": "https://dariknews.bg/novini/sviat/osem-dushi-sred-koito-dete-sa-otkarani-v-bolnica-sled-cyrkovna-sluzhba-v-rumyniia-2475534",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/47734/47734970/991-ratio-cyrkva.jpg"
+    },
+    {
+      "title": "Руската православна църква канонизира военачалника Александър Суворов",
+      "url": "https://dariknews.bg/novini/sviat/ruskata-pravoslavna-cyrkva-kanonizira-voenachalnika-aleksandyr-suvorov-2475533",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433300/991-ratio-aleksandyr-suvorov.jpg"
+    },
+    {
+      "title": "Голям пожар в ресторант в Сараево, има загинали",
+      "url": "https://dariknews.bg/novini/sviat/goliam-pozhar-v-restorant-v-saraevo-ima-zaginali-2475532",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51307/51307871/991-ratio-pozhar-pechka-hrana.jpg"
+    },
+    {
+      "title": "Къде да потърсим лекар по празниците по линия на НЗОК",
+      "url": "https://dariknews.bg/novini/bylgariia/kyde-da-potyrsim-lekar-po-praznicite-po-liniia-na-nzok-2475530",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/45744/45744928/991-ratio-lekar.jpg"
+    },
+    {
+      "title": "Столична община съобщи за кибератака срещу сайта на направление „Градско планиране“",
+      "url": "https://dariknews.bg/regioni/sofiia/stolichna-obshtina-syobshti-za-kiberataka-sreshtu-sajta-na-napravlenie-gradsko-planirane-2475531",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50868/50868533/991-ratio-kiberataka.jpg"
+    },
     {
       "title": "Дядо Коледа се спусна от покрива на болницата в Добрич, за да зарадва малките пациенти",
       "url": "https://dariknews.bg/regioni/dobrich/diado-koleda-se-spusna-ot-pokriva-na-bolnicata-v-dobrich-za-da-zaradva-malkite-pacienti-2475529",
@@ -37,11 +107,11 @@
       "image": "https://m.netinfo.bg/media/images/51433/51433139/991-ratio-myzh-i-bebe-zaginaha-pri-katastrofa.jpg"
     },
     {
-      "title": "Крал Чарлз Трети е очакван на коледната служба в Сандрингам, кралица Камила ще отсъства заради грип",
-      "url": "https://dariknews.bg/novini/sviat/kral-charlz-treti-e-ochakvan-na-kolednata-sluzhba-v-sandringam-kralica-kamila-shte-otsystva-zaradi-grip-2475524",
+      "title": "Британското кралско семейство посрещна Коледа с църковна служба в Сандрингам (ВИДЕО)",
+      "url": "https://dariknews.bg/novini/sviat/britanskoto-kralsko-semejstvo-posreshtna-koleda-s-cyrkovna-sluzhba-v-sandringam-video-2475524",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51076/51076382/991-ratio-charlz-treti-i-kralica-kamila.jpg"
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
       "title": "Дъждове, ветрове и наводнения затрудниха пътуванията за Коледа по Източното крайбрежие на САЩ",
@@ -72,74 +142,39 @@
       "image": "https://m.netinfo.bg/media/images/51417/51417330/991-ratio-zaporozhie.jpg"
     },
     {
-      "title": "Тръмп: В следващите часове вероятно ще знаем всичко за експлозиите край Белград",
-      "url": "https://dariknews.bg/novini/sviat/trymp-v-sledvashtite-chasove-veroiatno-shte-znaem-vsichko-za-eksploziite-kraj-belgrad-2475519",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51384/51384485/991-ratio-donald-trymp.jpg"
+      "title": "Шведи представиха защитник от Ботев Враца като коледен подарък за феновете си 25 Дек | 18:00",
+      "url": "https://dsport.bg/shvedi-predstaviha-zastitnik-ot-botev-vraca-kato-koleden-podarak-za-fenovete-si~247901.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/938737~1.og.jpg"
     },
     {
-      "title": "За 24-ти път „Българската Коледа“ обединява в подкрепа на деца с редки заболявания",
-      "url": "https://dariknews.bg/novini/bylgariia/za-24-ti-pyt-bylgarskata-koleda-obediniava-v-podkrepa-na-deca-s-redki-zaboliavaniia-2475511",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51226/51226654/991-ratio-bylgarskata-koleda.jpg"
+      "title": "Азар за Меси и Роналдо: На тяхната маса? Ще им сервирам храна и напитки и ще се посмеем заедно 25 Дек | 17:38",
+      "url": "https://dsport.bg/azar-za-mesi-i-ronaldo-na-tahnata-masa-ste-im-serviram-hrana-i-napitki-i-ste-se-posmeem-zaedno~247900.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-1233690880.og.jpg"
     },
     {
-      "title": "Какви послания отправиха политиците ни за Рождество Христово",
-      "url": "https://dariknews.bg/novini/bylgariia/kakvi-poslaniia-otpraviha-politicite-ni-za-rozhdestvo-hristovo-2475518",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50969/50969231/991-ratio-koleda-nova-godina-elha-koledno-chudo.jpg"
+      "title": "Ожесточено съперничество осуетява трансфер на Лудогорец 25 Дек | 17:14",
+      "url": "https://dsport.bg/ozestocheno-sapernichestvo-osuetava-transfer-na-ludogorec~247899.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/1041662.og.jpg"
     },
     {
-      "title": "„Дрънкане на звонци“: Банско посреща Коледа със стар обичай",
-      "url": "https://dariknews.bg/regioni/blagoevgrad/drynkane-na-zvonci-bansko-posreshta-koleda-sys-star-obichaj-2475507",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433128/991-ratio-bansko.jpg"
+      "title": "Християн Петров на изхода в Ниската земя, ЦСКА чака свежи пари 25 Дек | 16:59",
+      "url": "https://dsport.bg/hristian-petrov-na-izhoda-v-niskata-zema-cska-chaka-svezi-pari~247898.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2307341781.og.jpg"
     },
     {
-      "title": "Николай Денков стана дядо на малката Изабела (СНИМКИ)",
-      "url": "https://dariknews.bg/novini/liubopitno/nikolaj-denkov-stana-diado-na-malkata-izabela-snimki-2475517",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50841/50841352/991-ratio-nikolaj-denkov.jpg"
-    },
-    {
-      "title": "Най-необичайните коледни традиции по света",
-      "url": "https://dariknews.bg/novini/liubopitno/naj-neobichajnite-koledni-tradicii-po-sveta-2404224",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50992/50992737/991-ratio-koleda.jpg"
-    },
-    {
-      "title": "В навечерието на Коледа всички медицински сестри от хирургията в Ихтиман подадоха оставки",
-      "url": "https://dariknews.bg/regioni/sofiia/v-navecherieto-na-koleda-vsichki-medicinski-sestri-ot-hirurgiiata-v-ihtiman-podadoha-ostavki-2475516",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433165/991-ratio-medicinski-sestri.jpg"
-    },
-    {
-      "title": "Какви ястия трябва да присъстват на коледната трапеза",
-      "url": "https://dariknews.bg/novini/liubopitno/kakvi-iastiia-triabva-da-prisystvat-na-kolednata-trapeza-2440719",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/41015/41015149/991-ratio-koleda-sladki-masa.jpg"
-    },
-    {
-      "title": "Как да се насладим на Коледа без диети и чувство за вина",
-      "url": "https://dariknews.bg/novini/liubopitno/kak-da-se-nasladim-na-koleda-bez-dieti-i-chuvstvo-za-vina-2440995",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/49456/49456652/991-ratio-dieta.jpg"
-    },
-    {
-      "title": "Дъждовна Коледа с жълт код за валежи от дъжд в 12 области: Ще завали ли сняг?",
-      "url": "https://dariknews.bg/novini/bylgariia/dyzhdovna-koleda-s-zhylt-kod-za-valezhi-ot-dyzhd-v-12-oblasti-shte-zavali-li-sniag-2475512",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433153/991-ratio-dyzhd-chadyr.jpg"
+      "title": "Делио Роси за периода си в Левски: Бих го повторил, всяко преживяване те обогатява 25 Дек | 16:34",
+      "url": "https://dsport.bg/delio-rosi-za-perioda-si-v-levski-bih-go-povtoril-vsako-prezivavane-te-obogatava~247897.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/55634_952501.og.webp"
     },
     {
       "title": "Български талант в центъра на трансферна въртележка между три клуба 25 Дек | 16:15",
@@ -175,41 +210,6 @@
       "source": "Dsport",
       "section": "sport",
       "image": "https://dsport.bg/media/393/983003588_1848807100578086_1313644688427302578_n.og.jpg"
-    },
-    {
-      "title": "Коледата, на която ЦСКА разби Барселона и беляза края на една традиция 25 Дек | 14:25",
-      "url": "https://dsport.bg/koledata-na-koato-cska-razbi-barselona-i-belaza-kraa-na-edna-tradicia~247891.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/christmas-1970_-cska-sofia-s-4-1-victory.og.png"
-    },
-    {
-      "title": "Коледната магия на НБА: традиция от 1947 година, пет звездни сблъсъка и един голям отсъстващ 25 Дек | 13:55",
-      "url": "https://dsport.bg/kolednata-magia-na-nba-tradicia-ot-1947-godina-pet-zvezdni-sblasaka-i-edin-golam-otsastvast~247890.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2252801237.og.jpg"
-    },
-    {
-      "title": "„Коледа е винаги червена“: играчи на ЦСКА с празнични обръщения към феновете (ВИДЕО) 25 Дек | 13:27",
-      "url": "https://dsport.bg/koleda-e-vinagi-chervena-igrachi-na-cska-s-praznichni-obrastenia-kam-fenovete-video~247889.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/cska-christmas-interview-collage.og.png"
-    },
-    {
-      "title": "В Бенин разкриха: Наемът на Уору изтича след дни, ЦСКА вече преговаря 25 Дек | 12:44",
-      "url": "https://dsport.bg/v-benin-razkriha-naemat-na-uoru-izticha-sled-dni-cska-veche-pregovara~247888.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/1072437.og.jpg"
-    },
-    {
-      "title": "Как Коледа изчезна от английския футбол 25 Дек | 12:20",
-      "url": "https://dsport.bg/kak-koleda-izchezna-ot-angliiskia-futbol~247887.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-828702272.og.jpg"
     }
   ]
 }
