@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-26T10:21:16.371928+00:00",
+  "updated": "2026-12-26T16:30:10.289497+00:00",
   "articles": [
+    {
+      "title": "Почетоха паметта на малката Тюркян и жертвите на „Възродителния процес“ в село Могиляне",
+      "url": "https://dariknews.bg/regioni/kyrdzhali/pochetoha-pametta-na-malkata-tiurkian-i-zhertvite-na-vyzroditelniia-proces-v-selo-mogiliane-2475560",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433453/991-ratio-vyzpomenatelen-miting-v-pamet-na-zhertvite-na-vyzroditelen-proces-se.jpg"
+    },
+    {
+      "title": "Почина автомобилният състезател Динко Иванов",
+      "url": "https://dariknews.bg/novini/bylgariia/pochinaavtomobilniiat-systezatel-dinko-ivanov-2475559",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433446/991-ratio-dinko-ivanov.jpg"
+    },
+    {
+      "title": "Оставиха в ареста шофьора, обвинен за катастрофата, при която загинаха бебе и 33-годишен мъж",
+      "url": "https://dariknews.bg/regioni/veliko-tyrnovo/ostaviha-v-aresta-shofiora-obvinen-za-katastrofata-pri-koiato-zaginaha-bebe-i-33-godishen-myzh-2475558",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433139/991-ratio-myzh-i-bebe-zaginaha-pri-katastrofa.jpg"
+    },
+    {
+      "title": "Седем бебета проплакаха на Бъдни вечер и Коледа в две плевенски болници",
+      "url": "https://dariknews.bg/regioni/pleven/sedem-bebeta-proplakaha-na-bydni-vecher-i-koleda-v-dve-plevenski-bolnici-2475557",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/45128/45128988/991-ratio-bebe-koleda.jpg"
+    },
+    {
+      "title": "Ким Чен-ун откри ски курорт, дъщеря му демонстрира умения на пистата (СНИМКИ)",
+      "url": "https://dariknews.bg/novini/sviat/kim-chen-un-otkri-ski-kurort-dyshteria-mu-demonstrira-umeniia-na-pistata-snimki-2475556",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433422/991-ratio-kim-dzhu-e.jpg"
+    },
+    {
+      "title": "Съдът реши: Задържаният за убийството в „Лозенец“ да бъде настанен в психиатрията на затвора в Ловеч",
+      "url": "https://dariknews.bg/regioni/sofiia/sydyt-reshi-zadyrzhaniiat-za-ubijstvoto-v-lozenec-da-byde-nastanen-v-psihiatriiata-na-zatvora-v-lovech-2475555",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Българският кораб „Св. св. Кирил и Методий“ е на крачка от Антарктида: Пристига в Пунта Аренас",
+      "url": "https://dariknews.bg/novini/sviat/bylgarskiiat-korab-sv.-sv.-kiril-i-metodij-e-na-krachka-ot-antarktida-pristiga-v-punta-arenas-2475554",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50329/50329543/991-ratio-korabyt-sveti-sveti-kiril-i-metodij.jpg"
+    },
+    {
+      "title": "Затварят психиатрията в Монтана, в Лом се опасяват, че няма да могат да поемат всички пациенти",
+      "url": "https://dariknews.bg/regioni/montana/zatvariat-psihiatriiata-v-montana-v-lom-se-opasiavat-che-niama-da-mogat-da-poemat-vsichki-pacienti-2475553",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Свлачище край Русе: Общината и директор на спортно училище с различни позиции за предприетите мерки",
+      "url": "https://dariknews.bg/regioni/ruse/svlachishte-kraj-ruse-obshtinata-i-direktor-na-sportno-uchilishte-s-razlichni-pozicii-za-predprietite-merki-2475552",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Зимна стихия в Гърция: Пожарникари спасяваха пътници от блокирани в снега коли",
+      "url": "https://dariknews.bg/novini/sviat/zimna-stihiia-v-gyrciia-pozharnikari-spasiavaha-pytnici-ot-blokirani-v-snega-koli-2475551",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/35357/35357310/991-ratio-sniag-gyrciia.jpg"
+    },
     {
       "title": "Лицето на войната: Снимка на 10-годишно ранено украинче стана кадър на годината на УНИЦЕФ (СНИМКИ)",
       "url": "https://dariknews.bg/novini/sviat/liceto-na-vojnata-snimka-na-10-godishno-raneno-ukrainche-stana-kadyr-na-godinata-na-unicef-snimki-2475550",
@@ -27,7 +97,7 @@
       "url": "https://dariknews.bg/regioni/veliko-tyrnovo/svlachishte-zasegna-pytia-pod-trapezica-vyv-veliko-tyrnovo-2475545",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433333/991-ratio-veliko-tyrnovo.jpg"
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
       "title": "Обилен снеговалеж в австрийските Алпи затвори пътища: Баща и син бяха спасени след лавина",
@@ -72,144 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51431/51431877/991-ratio-regionalna-biblioteka-aprilov-palauzov.jpg"
     },
     {
-      "title": "Най-великите коледни филми на всички времена",
-      "url": "https://dariknews.bg/novini/liubopitno/naj-velikite-koledni-filmi-na-vsichki-vremena-2404489",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50994/50994255/991-ratio-film-koleda-koleden-film.jpg"
-    },
-    {
-      "title": "На втория ден на Коледа отбелязваме Деня на бащата",
-      "url": "https://dariknews.bg/novini/obshtestvo/na-vtoriia-den-na-koleda-otbeliazvame-denia-na-bashtata-2138523",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/dariknews/images/loader.png"
-    },
-    {
-      "title": "Какво ще бъде времето на втория ден на Коледа",
-      "url": "https://dariknews.bg/novini/bylgariia/kakvo-shte-byde-vremeto-na-vtoriia-den-na-koleda-2475540",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433319/991-ratio-planina.jpg"
-    },
-    {
-      "title": "Коледа в Европа: Къде почивните дни са най-много",
-      "url": "https://dariknews.bg/novini/sviat/koleda-v-evropa-kyde-pochivnite-dni-sa-naj-mnogo-2441004",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50985/50985620/991-ratio-koleda.jpg"
-    },
-    {
-      "title": "Крие ли опасност празничната храна",
-      "url": "https://dariknews.bg/novini/obshtestvo/krie-li-opasnost-praznichnata-hrana-2370563",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50664/50664447/991-ratio-koleda.jpg"
-    },
-    {
-      "title": "Кувейт обвини въоръжени групировки от Ирак за атаката с дронове",
-      "url": "https://dariknews.bg/novini/sviat/kuvejt-obvini-vyoryzheni-grupirovki-ot-irak-za-atakata-s-dronove-2475539",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51294/51294923/991-ratio-kuvejt.jpg"
-    },
-    {
-      "title": "Почина журналистката и писателка Калина Канева",
-      "url": "https://dariknews.bg/novini/bylgariia/pochina-zhurnalistkata-i-pisatelka-kalina-kaneva-2475538",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433313/991-ratio-kalina-kaneva.jpg"
-    },
-    {
-      "title": "Затвориха пътя Смолян – Девин заради повторно активизирало се свлачище",
-      "url": "https://dariknews.bg/regioni/Smolyan/zatvoriha-pytia-smolian-devin-zaradi-povtorno-aktiviziralo-se-svlachishte-2475537",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51263/51263554/991-ratio-svlachishte.jpg"
-    },
-    {
-      "title": "Земетресение с магнитуд 4,5 разлюля района на Вранча в Румъния",
-      "url": "https://dariknews.bg/novini/sviat/zemetresenie-s-magnitud-45-razliulia-rajona-na-vrancha-v-rumyniia-2475536",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50980/50980763/991-ratio-zemetresenie.jpg"
-    },
-    {
-      "title": "Коледното обръщение на крал Чарлз: Никога не бива да позволяваме технологиите да засенчват човечността",
-      "url": "https://dariknews.bg/novini/sviat/kolednoto-obryshtenie-na-kral-charlz-nikoga-ne-biva-da-pozvoliavame-tehnologiite-da-zasenchvat-chovechnostta-2475535",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433301/991-ratio-britanskiiat-kral-charlz-treti.jpg"
-    },
-    {
-      "title": "Майкъл Олисе и Едуардо Камавинга отпразнуваха Коледа с мач от НБА в Ню Йорк 26 Дек | 12:03",
-      "url": "https://dsport.bg/maikal-olise-i-eduardo-kamavinga-otpraznuvaha-koleda-s-mach-ot-nba-v-nu-iork~247929.html",
+      "title": "Мален е далеч пред всички при голмайсторите в Серия А през 2026-а 26 Дек | 18:13",
+      "url": "https://dsport.bg/malen-e-dalech-pred-vsichki-pri-golmaistorite-v-seria-a-prez-2026-a~247961.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311698725.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2306230309~1.og.jpg"
     },
     {
-      "title": "Клас-Ян Хунтелар наруши мълчанието: Възстановявам се бавно, но нещата се подобряват 26 Дек | 11:54",
-      "url": "https://dsport.bg/klas-an-huntelar-narushi-malchanieto-vazstanovavam-se-bavno-no-nestata-se-podobravat~247928.html",
+      "title": "Гарначо иска да напусне Астън Вила 26 Дек | 17:54",
+      "url": "https://dsport.bg/garnacho-iska-da-napusne-astan-vila~247960.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-1149332969.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2287318513~1.og.jpg"
     },
     {
-      "title": "Треньорските величия на 2026 година: световен триумф, неочаквани обрати и героични битки 26 Дек | 11:42",
-      "url": "https://dsport.bg/trenorskite-velichia-na-2026-godina-svetoven-triumf-neochakvani-obrati-i-geroichni-bitki~247927.html",
+      "title": "Де Дзерби иска активност от Тотнъм през януари 26 Дек | 17:36",
+      "url": "https://dsport.bg/de-dzerbi-iska-aktivnost-ot-totnam-prez-anuari~247959.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2286810313.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2310834269.og.jpg"
     },
     {
-      "title": "Неймар и баща му диктуват селекцията в Сантос 26 Дек | 11:34",
-      "url": "https://dsport.bg/neimar-i-basta-mu-diktuvat-selekciata-v-santos~247926.html",
+      "title": "Александър Николов бе определен за №2 в света 26 Дек | 17:18",
+      "url": "https://dsport.bg/aleksandar-nikolov-be-opredelen-za-2-v-sveta~247958.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2306579773~1.og.jpg"
+      "image": "https://dsport.bg/media/393/1024484~1.og.jpg"
     },
     {
-      "title": "Новият Томас Мюлер в машината на Барселона и Ханзи Флик 26 Дек | 11:23",
-      "url": "https://dsport.bg/noviat-tomas-muler-v-mashinata-na-barselona-i-hanzi-flik~247925.html",
+      "title": "Пропадна първата контрола на Левски в Турция 26 Дек | 17:01",
+      "url": "https://dsport.bg/propadna-parvata-kontrola-na-levski-v-turcia~247957.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2310741796.og.jpg"
+      "image": "https://dsport.bg/media/393/1031307-2~1.og.jpg"
     },
     {
-      "title": "Симоне Индзаги е фаворит да поеме Наполи от лятото 26 Дек | 11:15",
-      "url": "https://dsport.bg/simone-indzagi-e-favorit-da-poeme-napoli-ot-latoto~247924.html",
+      "title": "Още една раздяла в Локомотив София 26 Дек | 16:45",
+      "url": "https://dsport.bg/oste-edna-razdala-v-lokomotiv-sofia~247956.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2220789446-1.og.jpg"
+      "image": "https://dsport.bg/media/393/1061382~1.og.jpg"
     },
     {
-      "title": "Ендрик продължава да вярва в трансфер в Милан, бразилецът чака развръзка въпреки ветото на Моуриньо 26 Дек | 11:05",
-      "url": "https://dsport.bg/endrik-prodalzava-da-varva-v-transfer-v-milan-brazilecat-chaka-razvrazka-vapreki-vetoto-na-mourino~247923.html",
+      "title": "Комичен автогол на Илия Груев обезвери Лийдс срещу Астън Вила 26 Дек | 16:23",
+      "url": "https://dsport.bg/komichen-avtogol-na-ilia-gruev-obezveri-liids-srestu-astan-vila~247954.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2306264902.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2311776342.og.jpg"
     },
     {
-      "title": "Словенци поискаха 5 милиона за футболист, който е спряган и за Левски 26 Дек | 10:56",
-      "url": "https://dsport.bg/slovenci-poiskaha-5-miliona-za-futbolist-koito-e-spragan-i-za-levski~247922.html",
+      "title": "Барселона на Ханзи Флик изравни клубния рекорд за най-много победи в рамките на една година 26 Дек | 16:11",
+      "url": "https://dsport.bg/barselona-na-hanzi-flik-izravni-klubnia-rekord-za-nai-mnogo-pobedi-v-ramkite-na-edna-godina~247955.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2183570450.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2308888626~1.og.jpg"
     },
     {
-      "title": "Трансформацията на Реал Мадрид 26 Дек | 10:50",
-      "url": "https://dsport.bg/transformaciata-na-real-madrid~247921.html",
+      "title": "Илия Груев се завърна като титуляр за Лийдс, но си вкара кошмарен автогол (ВИДЕО) 26 Дек | 15:55",
+      "url": "https://dsport.bg/ilia-gruev-se-zavarna-kato-titular-za-liids-no-si-vkara-koshmaren-avtogol-video~247953.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2299572648~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2311777364.og.jpg"
     },
     {
-      "title": "Интер подготвя мащабна вълна от нови договори 26 Дек | 10:40",
-      "url": "https://dsport.bg/inter-podgotva-mastabna-valna-ot-novi-dogovori~247920.html",
+      "title": "Роналдиньо в Керетаро: осем гола, исторически финал и овации на „Ацтека“ 26 Дек | 15:55",
+      "url": "https://dsport.bg/ronaldino-v-keretaro-osem-gola-istoricheski-final-i-ovacii-na-acteka~247952.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2198754515-1.og.jpg"
+      "image": "https://dsport.bg/media/393/keretaro_statia_3x2.og.jpg"
     }
   ]
 }
