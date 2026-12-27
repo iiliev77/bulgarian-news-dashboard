@@ -1,6 +1,104 @@
 {
-  "updated": "2026-12-27T02:52:26.351195+00:00",
+  "updated": "2026-12-27T09:31:57.715455+00:00",
   "articles": [
+    {
+      "title": "Първата работа, първата грешка: НОИ съветва младите как да не допуснат грешки с осигуряването",
+      "url": "https://dariknews.bg/novini/bylgariia/pyrvata-rabota-pyrvata-greshka-noi-syvetva-mladite-kak-da-ne-dopusnat-greshki-s-osiguriavaneto-2475580",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51127/51127100/991-ratio-ofis-rabota-sluzhiteli.jpg"
+    },
+    {
+      "title": "Митничари задържаха близо 12 тона недекларирани азиатски храни на „Калотина“",
+      "url": "https://dariknews.bg/novini/mitnichari-zadyrzhaha-blizo-12-tona-nedeklarirani-aziatski-hrani-na-kalotina-2475579",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433543/991-ratio-kalotina.jpg"
+    },
+    {
+      "title": "Радев от Желязната църква в Истанбул: Народ без храм и молитва на майчин език не може да просъществува",
+      "url": "https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51419/51419139/991-ratio-rumen-radev.jpg"
+    },
+    {
+      "title": "Гореща вълна в Боливия отне 13 живота за три дни",
+      "url": "https://dariknews.bg/novini/sviat/goreshta-vylna-v-boliviia-otne-13-zhivota-za-tri-dni-2475577",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51340/51340014/991-ratio-zhega.jpg"
+    },
+    {
+      "title": "Движението в зоната на свлачището по пътя Широка лъка – Стойките остава ограничено",
+      "url": "https://dariknews.bg/novini/dvizhenieto-v-zonata-na-svlachishteto-po-pytia-shiroka-lyka-stojkite-ostava-ogranicheno-2475576",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433038/991-ratio-svlachishte.jpg"
+    },
+    {
+      "title": "Скандално предложение на бившия президент на Република Сръбска: Без брак и дете до 30 години - без държавна работа",
+      "url": "https://dariknews.bg/novini/sviat/skandalno-predlozhenie-na-bivshiia-prezident-na-republika-srybska-bez-brak-i-dete-do-30-godini-bez-dyrzhavna-rabota-2475575",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51234/51234622/991-ratio-ofis-rabota.jpg"
+    },
+    {
+      "title": "В Сърбия се провеждат предсрочни президентски избори",
+      "url": "https://dariknews.bg/novini/sviat/v-syrbiia-se-provezhdat-predsrochni-prezidentski-izbori-2475574",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51401/51401569/991-ratio-syrbiia-izbori.jpg"
+    },
+    {
+      "title": "Израел ликвидира високопоставен командир на „Хизбула“",
+      "url": "https://dariknews.bg/novini/sviat/izrael-likvidira-visokopostaven-komandir-na-hizbula-2475573",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50867/50867519/991-ratio-hizbula.jpg"
+    },
+    {
+      "title": "Мозъците на хората с депресия изглеждат с две години по-стари",
+      "url": "https://dariknews.bg/novini/liubopitno/mozycite-na-horata-s-depresiia-izglezhdat-s-dve-godini-po-stari-2475496",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/47989/47989182/991-ratio-depresiia.jpg"
+    },
+    {
+      "title": "Румен Радев ще присъства на храмовия празник на „Свети Стефан“ в Истанбул",
+      "url": "https://dariknews.bg/novini/bylgariia/rumen-radev-shte-prisystva-na-hramoviia-praznik-na-sveti-stefan-v-istanbul-2475563",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50213/50213229/991-ratio-zheliaznata-cyrkva-sveti-stefan.jpg"
+    },
+    {
+      "title": "Какво да правим с нежеланите коледни подаръци? 8 хитри идеи",
+      "url": "https://dariknews.bg/novini/liubopitno/kakvo-da-pravim-s-nezhelanite-koledni-podaryci-8-hitri-idei-2404227",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50992/50992740/991-ratio-koleda-razocharovanie-podaryci.jpg"
+    },
+    {
+      "title": "Празнуваме Стефановден, честито на имениците!",
+      "url": "https://dariknews.bg/novini/obshtestvo/praznuvame-stefanovden-chestito-na-imenicite-2138532",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Облачно в неделя, максималните температури ще са до 8 градуса",
+      "url": "https://dariknews.bg/novini/bylgariia/oblachno-v-nedelia-maksimalnite-temperaturi-shte-sa-do-8-gradusa-2475572",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/43113/43113841/991-ratio-oblaci-oblachno-nebe.jpg"
+    },
+    {
+      "title": "АПИ предупреждава: Мъгла ще ограничава видимостта по пътищата",
+      "url": "https://dariknews.bg/novini/bylgariia/api-preduprezhdava-mygla-shte-ogranichava-vidimostta-po-pytishtata-2475571",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51432/51432714/991-ratio-kola-mygla.jpg"
+    },
     {
       "title": "Цветето коледна звезда има мрачна и вълнуваща история",
       "url": "https://dariknews.bg/novini/sviat/cveteto-koledna-zvezda-ima-mrachna-i-vylnuvashta-istoriia-2370553",
@@ -44,172 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51425/51425465/991-ratio-pozhar.jpg"
     },
     {
-      "title": "Пешеходец загина при катастрофа на пътя Поповица – Милево",
-      "url": "https://dariknews.bg/regioni/plovdiv/peshehodec-zagina-pri-katastrofa-na-pytia-popovica-milevo-2475565",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50977/50977101/991-ratio-policiia-koli-vecher.jpg"
-    },
-    {
-      "title": "Машина като механичен вирус: Уникалният апарат на първия планетариум у нас",
-      "url": "https://dariknews.bg/regioni/sofiia/mashina-kato-mehanichen-virus-unikalniiat-aparat-na-pyrviia-planetarium-u-nas-2475564",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433483/991-ratio-prilicha-na-gigantski-mehanichen-virus-no-vsyshtnost-e-mashina.jpg"
-    },
-    {
-      "title": "Възстановено е движението в тунел „Витиня“",
-      "url": "https://dariknews.bg/novini/bylgariia/vyzstanoveno-e-dvizhenieto-v-tunel-vitinia-2475562",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51303/51303193/991-ratio-tunel-vitinia.jpg"
-    },
-    {
-      "title": "Движението по пътя Смолян – Девин отново е ограничено заради падащи камъни",
-      "url": "https://dariknews.bg/regioni/Smolyan/dvizhenieto-po-pytia-smolian-devin-otnovo-e-ogranicheno-zaradi-padashti-kamyni-2475561",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50391/50391257/991-ratio-svlachishte-kraj-blagoevgrad.jpg"
-    },
-    {
-      "title": "Почетоха паметта на малката Тюркян и жертвите на „Възродителния процес“ в село Могиляне",
-      "url": "https://dariknews.bg/regioni/kyrdzhali/pochetoha-pametta-na-malkata-tiurkian-i-zhertvite-na-vyzroditelniia-proces-v-selo-mogiliane-2475560",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/dariknews/images/loader.png"
-    },
-    {
-      "title": "Почина автомобилният състезател Динко Иванов",
-      "url": "https://dariknews.bg/novini/bylgariia/pochinaavtomobilniiat-systezatel-dinko-ivanov-2475559",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433446/991-ratio-dinko-ivanov.jpg"
-    },
-    {
-      "title": "Оставиха в ареста шофьора, обвинен за катастрофата, при която загинаха бебе и 33-годишен мъж",
-      "url": "https://dariknews.bg/regioni/veliko-tyrnovo/ostaviha-v-aresta-shofiora-obvinen-za-katastrofata-pri-koiato-zaginaha-bebe-i-33-godishen-myzh-2475558",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433139/991-ratio-myzh-i-bebe-zaginaha-pri-katastrofa.jpg"
-    },
-    {
-      "title": "Седем бебета проплакаха на Бъдни вечер и Коледа в две плевенски болници",
-      "url": "https://dariknews.bg/regioni/pleven/sedem-bebeta-proplakaha-na-bydni-vecher-i-koleda-v-dve-plevenski-bolnici-2475557",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/45128/45128988/991-ratio-bebe-koleda.jpg"
-    },
-    {
-      "title": "Ким Чен-ун откри ски курорт, дъщеря му демонстрира умения на пистата (СНИМКИ)",
-      "url": "https://dariknews.bg/novini/sviat/kim-chen-un-otkri-ski-kurort-dyshteria-mu-demonstrira-umeniia-na-pistata-snimki-2475556",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433422/991-ratio-kim-dzhu-e.jpg"
-    },
-    {
-      "title": "Съдът реши: Задържаният за убийството в „Лозенец“ да бъде настанен в психиатрията на затвора в Ловеч",
-      "url": "https://dariknews.bg/regioni/sofiia/sydyt-reshi-zadyrzhaniiat-za-ubijstvoto-v-lozenec-da-byde-nastanen-v-psihiatriiata-na-zatvora-v-lovech-2475555",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Българският кораб „Св. св. Кирил и Методий“ пристигна в залива на чилийския град Пунта Аренас",
-      "url": "https://dariknews.bg/novini/sviat/bylgarskiiat-korab-sv.-sv.-kiril-i-metodij-pristigna-v-zaliva-na-chilijskiia-grad-punta-arenas-2475554",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50329/50329543/991-ratio-korabyt-sveti-sveti-kiril-i-metodij.jpg"
-    },
-    {
-      "title": "Затварят психиатрията в Монтана, в Лом се опасяват, че няма да могат да поемат всички пациенти",
-      "url": "https://dariknews.bg/regioni/montana/zatvariat-psihiatriiata-v-montana-v-lom-se-opasiavat-che-niama-da-mogat-da-poemat-vsichki-pacienti-2475553",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Свлачище край Русе: Общината и директор на спортно училище с различни позиции за предприетите мерки",
-      "url": "https://dariknews.bg/regioni/ruse/svlachishte-kraj-ruse-obshtinata-i-direktor-na-sportno-uchilishte-s-razlichni-pozicii-za-predprietite-merki-2475552",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Зимна стихия в Гърция: Пожарникари спасяваха пътници от блокирани в снега коли",
-      "url": "https://dariknews.bg/novini/sviat/zimna-stihiia-v-gyrciia-pozharnikari-spasiavaha-pytnici-ot-blokirani-v-snega-koli-2475551",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/35357/35357310/991-ratio-sniag-gyrciia.jpg"
-    },
-    {
-      "title": "Поредната грешка на Донарума не се оказа фатална за Манчестър Сити срещу Нюкасъл 27 Дек | 00:02",
-      "url": "https://dsport.bg/porednata-greshka-na-donaruma-ne-se-okaza-fatalna-za-manchestar-siti-srestu-nukasal~247980.html",
+      "title": "Черноморец взе играч от Славия 27 Дек | 11:24",
+      "url": "https://dsport.bg/chernomorec-vze-igrach-ot-slavia~247990.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311827682.og.jpg"
+      "image": "https://dsport.bg/media/393/neozaglaven-dizain-2026-12-27t112400.253.og.png"
     },
     {
-      "title": "Вашингтон Уизардс изненада Портланд Трейл Блейзърс 26 Дек | 23:42",
-      "url": "https://dsport.bg/vashington-uizards-iznenada-portland-treil-bleizars~247979.html",
+      "title": "Президентът Илияна Йотова ще участва в „Наградите на БОК“ 27 Дек | 11:12",
+      "url": "https://dsport.bg/prezidentat-iliana-iotova-ste-uchastva-v-nagradite-na-bok~247989.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2310829563.og.jpg"
+      "image": "https://dsport.bg/media/393/1066656.og.jpg"
     },
     {
-      "title": "Братя Николови над всички при пореден успех на Лубе 26 Дек | 23:27",
-      "url": "https://dsport.bg/brata-nikolovi-nad-vsichki-pri-poreden-uspeh-na-lube~247978.html",
+      "title": "Нутриционистката на Левски заложи капан на играчите - паднаха в него (ВИДЕО) 27 Дек | 10:46",
+      "url": "https://dsport.bg/nutricionistkata-na-levski-zalozi-kapan-na-igrachite-padnaha-v-nego-video~247988.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/8i4a2804~1.og.jfif"
+      "image": "https://dsport.bg/media/393/neozaglaven-dizain-2026-12-27t104720.812.og.png"
     },
     {
-      "title": "Почетино разкри от какви играчи се нуждае Манчестър Юнайтед 26 Дек | 23:10",
-      "url": "https://dsport.bg/pochetino-razkri-ot-kakvi-igrachi-se-nuzdae-manchestar-unaited~247977.html",
+      "title": "Притеснително: България сред първенствата, разчитащи най-малко на собствени кадри 27 Дек | 10:19",
+      "url": "https://dsport.bg/pritesnitelno-balgaria-sred-parvenstvata-razchitasti-nai-malko-na-sobstveni-kadri~247987.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2306072910-1~1.og.jpg"
+      "image": "https://dsport.bg/media/393/1059093.og.jpg"
     },
     {
-      "title": "Де Дзерби: Омар Мармуш не прави достатъчно, за да играе за Тотнъм 26 Дек | 22:50",
-      "url": "https://dsport.bg/de-dzerbi-omar-marmush-ne-pravi-dostatachno-za-da-igrae-za-totnam~247976.html",
+      "title": "Реал Мадрид преговаря за наем на свой талант, решението е в ръцете на Моуриньо 27 Дек | 09:59",
+      "url": "https://dsport.bg/real-madrid-pregovara-za-naem-na-svoi-talant-reshenieto-e-v-racete-na-mourino~247986.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2308213356.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2309858240.og.jpg"
     },
     {
-      "title": "Играчите в Серия А с изтичащи договори 26 Дек | 22:29",
-      "url": "https://dsport.bg/igrachite-v-seria-a-s-iztichasti-dogovori~247975.html",
+      "title": "Оперираха Индзаги по спешност 27 Дек | 09:43",
+      "url": "https://dsport.bg/operiraha-indzagi-po-speshnost~247985.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2263001317~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2310372066.og.jpg"
     },
     {
-      "title": "Аарън Рамзи може да поеме отбор от Чемпиъншип 26 Дек | 22:08",
-      "url": "https://dsport.bg/aaran-ramzi-moze-da-poeme-otbor-ot-chempianship~247974.html",
+      "title": "Ето'о може да смени ЦСКА с египетски колос 27 Дек | 09:19",
+      "url": "https://dsport.bg/eto-o-moze-da-smeni-cska-s-egipetski-kolos~247984.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2310171022.og.jpg"
+      "image": "https://dsport.bg/media/393/1066766.og.jpg"
     },
     {
-      "title": "Дерби на Мадрид за една от звездите на Лацио 26 Дек | 21:49",
-      "url": "https://dsport.bg/derbi-na-madrid-za-edna-ot-zvezdite-na-lacio~247973.html",
+      "title": "18 месеца и обрат на 180 градуса - английската приказка с турски бос и бивш футболист на ЦСКА 27 Дек | 09:05",
+      "url": "https://dsport.bg/18-meseca-i-obrat-na-180-gradusa-angliiskata-prikazka-s-turski-bos-i-bivsh-futbolist-na-cska~247983.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311258833.og.jpg"
+      "image": "https://dsport.bg/media/393/neozaglaven-dizain-2026-12-27t090544.026.og.png"
     },
     {
-      "title": "Ливърпул не се справи с Хъл на Якирович при спорни обстоятелства 26 Дек | 21:25",
-      "url": "https://dsport.bg/livarpul-ne-se-spravi-s-hal-na-akirovich-pri-sporni-obstoatelstva~247972.html",
+      "title": "Станич: Докато вдигнем глава, Левски вече ни водеше с 10 точки 27 Дек | 08:43",
+      "url": "https://dsport.bg/stanich-dokato-vdignem-glava-levski-veche-ni-vodeshe-s-10-tochki~247982.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311813214.og.jpg"
+      "image": "https://dsport.bg/media/393/1061934.og.jpg"
     },
     {
-      "title": "Байерн Мюнхен иска Рашфорд 26 Дек | 21:08",
-      "url": "https://dsport.bg/baiern-munhen-iska-rashford~247971.html",
+      "title": "Купър Флаг с нова лекция в НБА, Мемфис не остави шансове на Клипърс 27 Дек | 08:15",
+      "url": "https://dsport.bg/kupar-flag-s-nova-lekcia-v-nba-memfis-ne-ostavi-shansove-na-klipars~247981.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2309803276~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2311847495.og.jpg"
     }
   ]
 }
