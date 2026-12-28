@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-28T00:28:13.622034+00:00",
+  "updated": "2026-12-28T07:12:34.036528+00:00",
   "articles": [
+    {
+      "title": "Единайсет души са в неизвестност след рухване на жилищна сграда в Германия",
+      "url": "https://dariknews.bg/novini/sviat/edinajset-dushi-sa-v-neizvestnost-sled-ruhvane-na-zhilishtna-sgrada-v-germaniia-2475601",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50744/50744036/991-ratio-policiia-germaniia.jpg"
+    },
+    {
+      "title": "Дизелът в центъра на перфектната буря на енергийната криза през 2026 г.",
+      "url": "https://dariknews.bg/novini/bylgariia/dizelyt-v-centyra-na-perfektnata-buria-na-energijnata-kriza-prez-2026-g-2474919",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51430/51430435/991-ratio-kriza-dizel-poskypvane.jpg"
+    },
+    {
+      "title": "Петима убити при руски атаки в Киев и други части на Украйна",
+      "url": "https://dariknews.bg/novini/sviat/petima-ubiti-pri-ruski-ataki-v-kiev-i-drugi-chasti-na-ukrajna-2475600",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51422/51422338/991-ratio-kiev.jpg"
+    },
+    {
+      "title": "Годината на големите победи: Как 2026-а промени политическата карта",
+      "url": "https://dariknews.bg/novini/sviat/godinata-na-golemite-pobedi-kak-2026-a-promeni-politicheskata-karta-2474363",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51405/51405382/991-ratio-izbori.jpg"
+    },
+    {
+      "title": "Силните социални връзки пазят сърцето здраво",
+      "url": "https://dariknews.bg/novini/liubopitno/silnite-socialni-vryzki-paziat-syrceto-zdravo-2475498",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50898/50898775/991-ratio-priiateli.jpg"
+    },
+    {
+      "title": "Коледно чудо: Семейство дари линейка на Спешния център в Приморско",
+      "url": "https://dariknews.bg/regioni/burgas/koledno-chudo-semejstvo-dari-linejka-na-speshniia-centyr-v-primorsko-2475594",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51045/51045131/991-ratio-linejka.jpg"
+    },
+    {
+      "title": "Температури до 10° в последния понеделник на декември",
+      "url": "https://dariknews.bg/novini/bylgariia/temperaturi-do-10-v-posledniia-ponedelnik-na-dekemvri-2475597",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51279/51279541/991-ratio-zima-slynce.jpg"
+    },
+    {
+      "title": "Страхът от AI расте: Хората вече се тревожат не само за работата си, но и за бъдещето на човечеството",
+      "url": "https://dariknews.bg/novini/sviat/strahyt-ot-ai-raste-horata-veche-se-trevozhat-ne-samo-za-rabotata-si-no-i-za-bydeshteto-na-chovechestvoto-2475599",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51121/51121657/991-ratio-ii.jpg"
+    },
+    {
+      "title": "Купуваш кола онлайн? Полицията предупреждава: Атрактивната обява може да крие измама",
+      "url": "https://dariknews.bg/regioni/sofiia/kupuvash-kola-onlajn-policiiata-preduprezhdava-atraktivnata-obiava-mozhe-da-krie-izmama-2475287",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51432/51432348/991-ratio-kola-kupuvane-kola.jpg"
+    },
     {
       "title": "Радомир Саичич с убедителна победа на изборите в Сърбия при исторически ниска избирателна активност",
       "url": "https://dariknews.bg/novini/sviat/radomir-saichich-s-ubeditelna-pobeda-na-izborite-v-syrbiia-pri-istoricheski-niska-izbiratelna-aktivnost-2475598",
@@ -79,67 +142,53 @@
       "image": "https://m.netinfo.bg/media/images/50126/50126918/991-ratio-vot-izbori-syrbiia.jpg"
     },
     {
-      "title": "„Вълната на Меркел“ в TikTok: Mладите се редят на опашка за портрета на бившия канцлер (СНИМКА)",
-      "url": "https://dariknews.bg/novini/sviat/vylnata-na-merkel-v-tiktok-mladite-se-rediat-na-opashka-za-portreta-na-bivshiia-kancler-snimka-2475583",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50865/50865287/991-ratio-angela-merkel.jpg"
+      "title": "Дабъл-дабъл на Янис Адетокунбо не спаси Маями Хийт след грандиозен обрат на Шарлът (ВИДЕО) 28 Дек | 08:53",
+      "url": "https://dsport.bg/dabal-dabal-na-anis-adetokunbo-ne-spasi-maami-hiit-sled-grandiozen-obrat-na-sharlat-video~248038.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2310747899.og.jpg"
     },
     {
-      "title": "Малдивите отмениха забраната за празнуване на Коледа и Нова година",
-      "url": "https://dariknews.bg/novini/sviat/maldivite-otmeniha-zabranata-za-praznuvane-na-koleda-i-nova-godina-2475582",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/39157/39157765/991-ratio-plazh-maldivi.jpg"
+      "title": "Трансферен бум в Ла Лига: 80 футболисти са свободни за преговори от 1 януари 28 Дек | 08:42",
+      "url": "https://dsport.bg/transferen-bum-v-la-liga-80-futbolisti-sa-svobodni-za-pregovori-ot-1-anuari~248037.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2204858043-1-1.og.jpg"
     },
     {
-      "title": "Поне още 1000 души се очаква да бъдат назначени в Българската армия",
-      "url": "https://dariknews.bg/novini/bylgariia/pone-oshte-1000-dushi-se-ochakva-da-bydat-naznacheni-v-bylgarskata-armiia-2475581",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50834/50834471/991-ratio-armiia.jpg"
+      "title": "От фиаското с Италия до възраждането на шампионската мечта в Рим 28 Дек | 08:33",
+      "url": "https://dsport.bg/ot-fiaskoto-s-italia-do-vazrazdaneto-na-shampionskata-mechta-v-rim~248036.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2311351887.og.jpg"
     },
     {
-      "title": "Първата работа, първата грешка: НОИ съветва младите как да не допуснат грешки с осигуряването",
-      "url": "https://dariknews.bg/novini/bylgariia/pyrvata-rabota-pyrvata-greshka-noi-syvetva-mladite-kak-da-ne-dopusnat-greshki-s-osiguriavaneto-2475580",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51127/51127100/991-ratio-ofis-rabota-sluzhiteli.jpg"
+      "title": "Големият страх на Реал Мадрид: Ерлинг Холанд да избере Барселона 28 Дек | 08:25",
+      "url": "https://dsport.bg/golemiat-strah-na-real-madrid-erling-holand-da-izbere-barselona~248035.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2311820732.og.jpg"
     },
     {
-      "title": "Митничари задържаха близо 12 тона недекларирани азиатски храни на „Калотина“",
-      "url": "https://dariknews.bg/novini/mitnichari-zadyrzhaha-blizo-12-tona-nedeklarirani-aziatski-hrani-na-kalotina-2475579",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433543/991-ratio-kalotina.jpg"
+      "title": "Трогателен жест: португалски клуб почете бивш бранител на Левски след прекаран инфаркт 28 Дек | 08:17",
+      "url": "https://dsport.bg/trogatelen-zest-portugalski-klub-pochete-bivsh-branitel-na-levski-sled-prekaran-infarkt~248033.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/afonso.og.jpg"
     },
     {
-      "title": "Радев от Желязната църква в Истанбул: Народ без храм и молитва на майчин език не може да просъществува",
-      "url": "https://dariknews.bg/novini/bylgariia/radev-ot-zheliaznata-cyrkva-v-istanbul-narod-bez-hram-i-molitva-na-majchin-ezik-ne-mozhe-da-prosyshtestvuva-2475578",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+      "title": "Килиан Мбапе и Естер Еспосито на луксозна новогодишна почивка на Малдивите 28 Дек | 08:10",
+      "url": "https://dsport.bg/kilian-mbape-i-ester-esposito-na-luksozna-novogodishna-pochivka-na-maldivite~248032.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/mbappe122.og.jpg"
     },
     {
-      "title": "Гореща вълна в Боливия отне 13 живота за три дни",
-      "url": "https://dariknews.bg/novini/sviat/goreshta-vylna-v-boliviia-otne-13-zhivota-za-tri-dni-2475577",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51340/51340014/991-ratio-zhega.jpg"
-    },
-    {
-      "title": "Движението в зоната на свлачището по пътя Широка лъка – Стойките остава ограничено",
-      "url": "https://dariknews.bg/novini/dvizhenieto-v-zonata-na-svlachishteto-po-pytia-shiroka-lyka-stojkite-ostava-ogranicheno-2475576",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433038/991-ratio-svlachishte.jpg"
-    },
-    {
-      "title": "Скандално предложение на бившия президент на Република Сръбска: Без брак и дете до 30 години - без държавна работа",
-      "url": "https://dariknews.bg/novini/sviat/skandalno-predlozhenie-na-bivshiia-prezident-na-republika-srybska-bez-brak-i-dete-do-30-godini-bez-dyrzhavna-rabota-2475575",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51234/51234622/991-ratio-ofis-rabota.jpg"
+      "title": "Гроздето бе кисело за ЦСКА и Левски, а сега е №1 в Гърция 28 Дек | 08:02",
+      "url": "https://dsport.bg/grozdeto-be-kiselo-za-cska-i-levski-a-sega-e-1-v-garcia~248031.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2310430365.og.jpg"
     },
     {
       "title": "Виктория Ангелова: Изпращам може би най-успешната си година 28 Дек | 00:05",
@@ -161,55 +210,6 @@
       "source": "Dsport",
       "section": "sport",
       "image": "https://dsport.bg/media/393/1073304.og.jpg"
-    },
-    {
-      "title": "Йотова към спортистите ни: Вашите постижения караха милиони да стават на крака пред българския трибагреник 27 Дек | 23:23",
-      "url": "https://dsport.bg/iotova-kam-sportistite-ni-vashite-postizenia-karaha-milioni-da-stavat-na-kraka-pred-balgarskia-tribagrenik~248027.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/1073324.og.jpg"
-    },
-    {
-      "title": "Почетино: Само една победа не е достатъчна, имаме още много елементи за подобряване 27 Дек | 23:08",
-      "url": "https://dsport.bg/pochetino-samo-edna-pobeda-ne-e-dostatachna-imame-oste-mnogo-elementi-za-podobravane~248026.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311913259.og.jpg"
-    },
-    {
-      "title": "Първият не успя да победи последния във Висшата лига 27 Дек | 22:53",
-      "url": "https://dsport.bg/arsenal-ne-uspa-da-prechupi-poslednia-v-londonsko-derbi~248025.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311919366.og.jpg"
-    },
-    {
-      "title": "Алиша посрещна Коледа по бански на плажа 27 Дек | 22:36",
-      "url": "https://dsport.bg/alisha-posrestna-koleda-po-banski-na-plaza~248024.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/screenshot-2026-12-27-223135.og.png"
-    },
-    {
-      "title": "Избраха словенец за Съдия на годината 27 Дек | 22:09",
-      "url": "https://dsport.bg/izbraha-slovenec-za-sadia-na-godinata~248023.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2286815925-1-.og.jpg"
-    },
-    {
-      "title": "БОК награди най-успешните спортисти на България за 2026 година 27 Дек | 21:49",
-      "url": "https://dsport.bg/bok-nagradi-nai-uspeshnite-sportisti-na-balgaria-za-2026-godina~248022.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/1073332.og.jpg"
-    },
-    {
-      "title": "Лампард: Индивидуалните качества на Челси бяха решителни 27 Дек | 21:25",
-      "url": "https://dsport.bg/lampard-individualnite-kachestva-na-chelsi-baha-reshitelni~248021.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311909210.og.jpg"
     }
   ]
 }
