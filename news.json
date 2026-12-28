@@ -1,12 +1,131 @@
 {
-  "updated": "2026-12-28T07:12:34.036528+00:00",
+  "updated": "2026-12-28T17:46:33.423218+00:00",
   "articles": [
     {
-      "title": "Единайсет души са в неизвестност след рухване на жилищна сграда в Германия",
-      "url": "https://dariknews.bg/novini/sviat/edinajset-dushi-sa-v-neizvestnost-sled-ruhvane-na-zhilishtna-sgrada-v-germaniia-2475601",
+      "title": "МВнР: България призовава всички страни към максимална сдържаност и деескалация",
+      "url": "https://dariknews.bg/novini/sviat/mvnr-bylgariia-prizovava-vsichki-strani-kym-maksimalna-sdyrzhanost-i-deeskalaciia-2475619",
       "source": "DarikNews",
       "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50744/50744036/991-ratio-policiia-germaniia.jpg"
+      "image": "https://m.netinfo.bg/media/images/50928/50928632/991-ratio-mvnr.jpg"
+    },
+    {
+      "title": "Трагедия в Бургас: Мъж уби баба си и малката си братовчедка и се самоуби",
+      "url": "https://dariknews.bg/regioni/burgas/tragediia-v-burgas-myzh-ubi-baba-si-i-malkata-si-bratovchedka-i-se-samoubi-2475618",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51384/51384650/991-ratio-policejska-lenta.jpg"
+    },
+    {
+      "title": "„Подкрепа за кубинския народ“, „осъждаме комунистическата диктатура в Куба“: Реакции след ударите на САЩ",
+      "url": "https://dariknews.bg/novini/bylgariia/podkrepa-za-kubinskiia-narod-osyzhdame-komunisticheskata-diktatura-v-kuba-reakcii-sled-udarite-na-sasht-2475617",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51215/51215317/991-ratio-sofiia-triygylnika-na-vlastta.jpg"
+    },
+    {
+      "title": "„Мирът не може да бъде наложен със сила“: Президентът с позиция за конфликта между САЩ и Куба",
+      "url": "https://dariknews.bg/novini/bylgariia/miryt-ne-mozhe-da-byde-nalozhen-sys-sila-prezidentyt-s-poziciia-za-konflikta-mezhdu-sasht-i-kuba-2475616",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51421/51421631/991-ratio-iliiana-iotova.jpg"
+    },
+    {
+      "title": "Колко българи са в Куба на фона на напрежението след удара на САЩ? МВнР с важна информация",
+      "url": "https://dariknews.bg/novini/sviat/kolko-bylgari-sa-v-kuba-na-fona-na-naprezhenieto-sled-udara-na-sasht-mvnr-s-vazhna-informaciia-2475615",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Самолет от Бразилия кацна в Москва с предполагаем руски шпионин на борда",
+      "url": "https://dariknews.bg/novini/sviat/samolet-ot-braziliia-kacna-v-moskva-s-predpolagaem-ruski-shpionin-na-borda-2475614",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51278/51278834/991-ratio-samolet.jpg"
+    },
+    {
+      "title": "Свалиха дрон в забранената зона около сръбския военен завод в Барич",
+      "url": "https://dariknews.bg/novini/sviat/svaliha-dron-v-zabranenata-zona-okolo-srybskiia-voenen-zavod-v-barich-2475613",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50968/50968793/991-ratio-ruski-dron.jpg"
+    },
+    {
+      "title": "Седем бебета са родени в държавната болница в Монтана",
+      "url": "https://dariknews.bg/regioni/montana/sedem-bebeta-sa-rodeni-v-dyrzhavnata-bolnica-v-montana-2475612",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51388/51388905/991-ratio-bebe-syrce.jpg"
+    },
+    {
+      "title": "Куба обсъжда ответни действия след американските удари по Хавана",
+      "url": "https://dariknews.bg/novini/sviat/kuba-obsyzhda-otvetni-dejstviia-sled-amerikanskite-udari-po-havana-2475611",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433797/991-ratio-kuba.jpg"
+    },
+    {
+      "title": "МВнР препоръчва на българите да не пътуват до Куба, няма организирани наши групи на острова",
+      "url": "https://dariknews.bg/novini/bylgariia/mvnr-preporychva-na-bylgarite-da-ne-pytuvat-do-kuba-niama-organizirani-nashi-grupi-na-ostrova-2475610",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51016/51016268/991-ratio-samolet-polet.jpg"
+    },
+    {
+      "title": "Светът реагира остро на американския удар по Куба",
+      "url": "https://dariknews.bg/novini/sviat/svetyt-reagira-ostro-na-amerikanskiia-udar-po-kuba-2475609",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Засилен трафик към София след празниците: Полицията призовава да не се пътува в пиковите часове",
+      "url": "https://dariknews.bg/novini/bylgariia/zasilen-trafik-kym-sofiia-sled-praznicite-policiiata-prizovava-da-ne-se-pytuva-v-pikovite-chasove-2475608",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51365/51365503/991-ratio-magistrala-trakiia.jpg"
+    },
+    {
+      "title": "Борисов за горивата: ГЕРБ беше против износа на нафта, правителството на Радев не послуша",
+      "url": "https://dariknews.bg/novini/bylgariia/borisov-za-gorivata-gerb-beshe-protiv-iznosa-na-nafta-pravitelstvoto-na-radev-ne-poslusha-2475607",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51381/51381815/991-ratio-bojko-borisov.jpg"
+    },
+    {
+      "title": "Костадинов: Пълна подкрепа за Куба, поредната жертва на Империята на злото",
+      "url": "https://dariknews.bg/novini/bylgariia/kostadinov-pylna-podkrepa-za-kuba-porednata-zhertva-na-imperiiata-na-zloto-2475606",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51131/51131076/991-ratio-kostadin-kostadinov.jpg"
+    },
+    {
+      "title": "51 змии в чорапи и кутии: Митничари спряха контрабанда край Русе",
+      "url": "https://dariknews.bg/regioni/ruse/51-zmii-v-chorapi-i-kutii-mitnichari-spriaha-kontrabanda-kraj-ruse-2475604",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433753/991-ratio-zmii.jpg"
+    },
+    {
+      "title": "Сергей Лавров: Русия няма да се съгласи на постоянно примирие",
+      "url": "https://dariknews.bg/novini/sviat/sergej-lavrov-rusiia-niama-da-se-syglasi-na-postoianno-primirie-2475603",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/44307/44307115/991-ratio-sergej-lavrov.jpg"
+    },
+    {
+      "title": "САЩ нанесоха удар по Куба, Тръмп предупреди, че търпението му към правителството в Хавана „не е безгранично“",
+      "url": "https://dariknews.bg/novini/sviat/sasht-nanesoha-udar-po-kuba-trymp-predupredi-che-tyrpenieto-mu-kym-pravitelstvoto-v-havana-ne-e-bezgranichno-2475602",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Един загинал и четирима ранени при срутване на сграда след експлозия в Германия",
+      "url": "https://dariknews.bg/novini/sviat/edin-zaginal-i-chetirima-raneni-pri-srutvane-na-sgrada-sled-eksploziia-v-germaniia-2475601",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433800/991-ratio-germaniia-sgrada.jpg"
     },
     {
       "title": "Дизелът в центъра на перфектната буря на енергийната криза през 2026 г.",
@@ -23,193 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51422/51422338/991-ratio-kiev.jpg"
     },
     {
-      "title": "Годината на големите победи: Как 2026-а промени политическата карта",
-      "url": "https://dariknews.bg/novini/sviat/godinata-na-golemite-pobedi-kak-2026-a-promeni-politicheskata-karta-2474363",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51405/51405382/991-ratio-izbori.jpg"
-    },
-    {
-      "title": "Силните социални връзки пазят сърцето здраво",
-      "url": "https://dariknews.bg/novini/liubopitno/silnite-socialni-vryzki-paziat-syrceto-zdravo-2475498",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50898/50898775/991-ratio-priiateli.jpg"
-    },
-    {
-      "title": "Коледно чудо: Семейство дари линейка на Спешния център в Приморско",
-      "url": "https://dariknews.bg/regioni/burgas/koledno-chudo-semejstvo-dari-linejka-na-speshniia-centyr-v-primorsko-2475594",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51045/51045131/991-ratio-linejka.jpg"
-    },
-    {
-      "title": "Температури до 10° в последния понеделник на декември",
-      "url": "https://dariknews.bg/novini/bylgariia/temperaturi-do-10-v-posledniia-ponedelnik-na-dekemvri-2475597",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51279/51279541/991-ratio-zima-slynce.jpg"
-    },
-    {
-      "title": "Страхът от AI расте: Хората вече се тревожат не само за работата си, но и за бъдещето на човечеството",
-      "url": "https://dariknews.bg/novini/sviat/strahyt-ot-ai-raste-horata-veche-se-trevozhat-ne-samo-za-rabotata-si-no-i-za-bydeshteto-na-chovechestvoto-2475599",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51121/51121657/991-ratio-ii.jpg"
-    },
-    {
-      "title": "Купуваш кола онлайн? Полицията предупреждава: Атрактивната обява може да крие измама",
-      "url": "https://dariknews.bg/regioni/sofiia/kupuvash-kola-onlajn-policiiata-preduprezhdava-atraktivnata-obiava-mozhe-da-krie-izmama-2475287",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51432/51432348/991-ratio-kola-kupuvane-kola.jpg"
-    },
-    {
-      "title": "Радомир Саичич с убедителна победа на изборите в Сърбия при исторически ниска избирателна активност",
-      "url": "https://dariknews.bg/novini/sviat/radomir-saichich-s-ubeditelna-pobeda-na-izborite-v-syrbiia-pri-istoricheski-niska-izbiratelna-aktivnost-2475598",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433705/991-ratio-radomir-saichich.jpg"
-    },
-    {
-      "title": "Кои спортисти бяха отличени от БОК като най-успешни през 2026 г.",
-      "url": "https://dariknews.bg/novini/bylgariia/koi-sportisti-biaha-otlicheni-ot-bok-kato-naj-uspeshni-prez-2026-g-2475596",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433700/991-ratio-bok.jpg"
-    },
-    {
-      "title": "Тревожно предупреждение от Диана Русинова: Свлачище може да затвори АМ „Хемус“ (ВИДЕО)",
-      "url": "https://dariknews.bg/novini/bylgariia/trevozhno-preduprezhdenie-ot-diana-rusinova-svlachishte-mozhe-da-zatvori-am-hemus-video-2475595",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51070/51070716/991-ratio-svlachishte.jpg"
-    },
-    {
-      "title": "Тръмп ще издаде указ за забрана на паричните преводи от САЩ към Сомалия",
-      "url": "https://dariknews.bg/novini/sviat/trymp-shte-izdade-ukaz-za-zabrana-na-parichnite-prevodi-ot-sasht-kym-somaliia-2475593",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51396/51396740/991-ratio-donald-trymp.jpg"
-    },
-    {
-      "title": "Зеленски: Украйна за първи път нанесе удар по руски военен обект, използвайки ракети собствено производство",
-      "url": "https://dariknews.bg/novini/sviat/zelenski-ukrajna-za-pyrvi-pyt-nanese-udar-po-ruski-voenen-obekt-izpolzvajki-raketi-sobstveno-proizvodstvo-2475591",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51388/51388042/991-ratio-volodimir-zelenski.jpg"
-    },
-    {
-      "title": "Мъж се опита да ограби полицейска кола, докато униформените са вътре",
-      "url": "https://dariknews.bg/novini/sviat/myzh-se-opita-da-ograbi-policejska-kola-dokato-uniformenite-sa-vytre-2475590",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51164/51164432/991-ratio-gyrciia-policiia.jpg"
-    },
-    {
-      "title": "Намушкан мъж между два ключови булеварда в София, има задържани",
-      "url": "https://dariknews.bg/regioni/sofiia/namushkan-myzh-mezhdu-dva-kliuchovi-bulevarda-v-sofiia-ima-zadyrzhani-2475589",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/dariknews/images/loader.png"
-    },
-    {
-      "title": "Дядо Коледа пристигна със сърф от Черно море в Ахтопол с подаръци и послание за мир",
-      "url": "https://dariknews.bg/regioni/burgas/diado-koleda-pristigna-sys-syrf-ot-cherno-more-v-ahtopol-s-podaryci-i-poslanie-za-mir-2475588",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433628/991-ratio-diado-koleda.jpg"
-    },
-    {
-      "title": "Додик предлага: Който няма брак или деца до 30 години – вън от държавната администрация",
-      "url": "https://dariknews.bg/novini/sviat/dodik-predlaga-kojto-niama-brak-ili-deca-do-30-godini-vyn-ot-dyrzhavnata-administraciia-2475587",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51069/51069989/991-ratio-dodik.jpg"
-    },
-    {
-      "title": "Задържаха заподозрян за пожара в сараевски ресторант, при който загинаха трима души",
-      "url": "https://dariknews.bg/novini/sviat/zadyrzhaha-zapodozrian-za-pozhara-v-saraevski-restorant-pri-kojto-zaginaha-trima-dushi-2475586",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/44908/44908741/991-ratio-bosna-policiia-saraevo.jpg"
-    },
-    {
-      "title": "Скандален случай в Сърбия: Заснеха член на изборна комисия да дъвче листче от паралелен списък (ВИДЕО)",
-      "url": "https://dariknews.bg/novini/sviat/skandalen-sluchaj-v-syrbiia-zasneha-chlen-na-izborna-komisiia-da-dyvche-listche-ot-paralelen-spisyk-video-2475584",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50126/50126918/991-ratio-vot-izbori-syrbiia.jpg"
-    },
-    {
-      "title": "Дабъл-дабъл на Янис Адетокунбо не спаси Маями Хийт след грандиозен обрат на Шарлът (ВИДЕО) 28 Дек | 08:53",
-      "url": "https://dsport.bg/dabal-dabal-na-anis-adetokunbo-ne-spasi-maami-hiit-sled-grandiozen-obrat-na-sharlat-video~248038.html",
+      "title": "Атлетико Мадрид иска да си върне свой юноша 28 Дек | 19:38",
+      "url": "https://dsport.bg/atletiko-madrid-iska-da-si-varne-svoi-unosha~248098.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2310747899.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2309541704.og.jpg"
     },
     {
-      "title": "Трансферен бум в Ла Лига: 80 футболисти са свободни за преговори от 1 януари 28 Дек | 08:42",
-      "url": "https://dsport.bg/transferen-bum-v-la-liga-80-futbolisti-sa-svobodni-za-pregovori-ot-1-anuari~248037.html",
+      "title": "Перлата на Цървена звезда показа гаджето в Рим 28 Дек | 19:21",
+      "url": "https://dsport.bg/perlata-na-carvena-zvezda-pokaza-gadzeto-v-rim~248097.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2204858043-1-1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2286472766.og.jpg"
     },
     {
-      "title": "От фиаското с Италия до възраждането на шампионската мечта в Рим 28 Дек | 08:33",
-      "url": "https://dsport.bg/ot-fiaskoto-s-italia-do-vazrazdaneto-na-shampionskata-mechta-v-rim~248036.html",
+      "title": "Рилецо победи Миньор в Коледно шоу с 225 точки 28 Дек | 19:04",
+      "url": "https://dsport.bg/rileco-pobedi-minol-v-koledno-shou-s-225-tochki~248096.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311351887.og.jpg"
+      "image": "https://dsport.bg/media/393/28.12-5.og.jpg"
     },
     {
-      "title": "Големият страх на Реал Мадрид: Ерлинг Холанд да избере Барселона 28 Дек | 08:25",
-      "url": "https://dsport.bg/golemiat-strah-na-real-madrid-erling-holand-da-izbere-barselona~248035.html",
+      "title": "Барса и Реал Мадрид обраха наградите на Ла Лига в Дубай 28 Дек | 18:48",
+      "url": "https://dsport.bg/barsa-i-real-madrid-obraha-nagradite-na-la-liga-v-dubai~248095.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311820732.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2301982818.og.jpg"
     },
     {
-      "title": "Трогателен жест: португалски клуб почете бивш бранител на Левски след прекаран инфаркт 28 Дек | 08:17",
-      "url": "https://dsport.bg/trogatelen-zest-portugalski-klub-pochete-bivsh-branitel-na-levski-sled-prekaran-infarkt~248033.html",
+      "title": "Избраха Ямал за №1 в Ла Лига 28 Дек | 18:30",
+      "url": "https://dsport.bg/izbraha-amal-za-1-v-la-liga~248094.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/afonso.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2307920254.og.jpg"
     },
     {
-      "title": "Килиан Мбапе и Естер Еспосито на луксозна новогодишна почивка на Малдивите 28 Дек | 08:10",
-      "url": "https://dsport.bg/kilian-mbape-i-ester-esposito-na-luksozna-novogodishna-pochivka-na-maldivite~248032.html",
+      "title": "Хърватка спечели гигантския слалом в Дахщайн-Гозау, Шифрин и Влъхова паднаха 28 Дек | 18:14",
+      "url": "https://dsport.bg/harvatka-specheli-gigantskia-slalom-v-dahstain-gozau-shifrin-i-vlahova-padnaha~248093.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/mbappe122.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2311004284.og.jpg"
     },
     {
-      "title": "Гроздето бе кисело за ЦСКА и Левски, а сега е №1 в Гърция 28 Дек | 08:02",
-      "url": "https://dsport.bg/grozdeto-be-kiselo-za-cska-i-levski-a-sega-e-1-v-garcia~248031.html",
+      "title": "Нургюл Салимова със силно представяне на Световното по ускорен шахмат 28 Дек | 17:55",
+      "url": "https://dsport.bg/nurgul-salimova-sas-silno-predstavane-na-svetovnoto-po-uskoren-shahmat~248092.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2310430365.og.jpg"
+      "image": "https://dsport.bg/media/393/17.8-5-2~1.og.jpg"
     },
     {
-      "title": "Виктория Ангелова: Изпращам може би най-успешната си година 28 Дек | 00:05",
-      "url": "https://dsport.bg/viktoria-angelova-izprastam-moze-bi-nai-uspeshnata-si-godina~248030.html",
+      "title": "Гърци разкараха бивш треньор на ЦСКА и Ботев Пд, сменя го друг, работил на „Армията“ 28 Дек | 17:31",
+      "url": "https://dsport.bg/garci-razkaraha-bivsh-trenor-na-cska-i-botev-pd-smena-go-drug-rabotil-na-armiata~248091.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/1073258.og.jpg"
+      "image": "https://dsport.bg/media/393/28.12-4~1.og.jpg"
     },
     {
-      "title": "Александра Начева: За мен е важно да оставя следа след себе си, не просто медали титли и резултати 27 Дек | 23:50",
-      "url": "https://dsport.bg/aleksandra-nacheva-za-men-e-vazno-da-ostava-sleda-sled-sebe-si-ne-prosto-medali-titli-i-rezultati~248029.html",
+      "title": "От свободен агент до най-големия клуб в България: равносметката за голмайстора на ЦСКА (ВИДЕО) 28 Дек | 17:15",
+      "url": "https://dsport.bg/ot-svoboden-agent-do-nai-golemia-klub-v-balgaria-ravnosmetkata-za-golmaistora-na-cska-video~248090.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/1073274.og.jpg"
+      "image": "https://dsport.bg/media/393/1027798.og.jpg"
     },
     {
-      "title": "Божидар Саръбоюков: Мечтата ми е 9 метра 27 Дек | 23:37",
-      "url": "https://dsport.bg/bozidar-saraboukov-mechtata-mi-e-9-metra~248028.html",
+      "title": "ЦСКА: Изпращаме вълнуваща година с два трофея, пробив в Европа и победи за историята (ВИДЕО) 28 Дек | 17:00",
+      "url": "https://dsport.bg/cska-izprastame-valnuvasta-godina-s-dva-trofea-probiv-v-evropa-i-pobedi-za-istoriata-video~248089.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/1073304.og.jpg"
+      "image": "https://dsport.bg/media/393/1071745~1.og.jpg"
     }
   ]
 }
