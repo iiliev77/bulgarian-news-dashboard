@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-29T16:40:35.690884+00:00",
+  "updated": "2026-12-29T22:25:03.947761+00:00",
   "articles": [
+    {
+      "title": "Българското дипломатическо дружество осъди ударите на САЩ по Куба",
+      "url": "https://dariknews.bg/novini/bylgariia/bylgarskoto-diplomatichesko-druzhestvo-osydi-udarite-na-sasht-po-kuba-2475737",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51323/51323809/991-ratio-kuba.jpg"
+    },
+    {
+      "title": "Тъжна вест от Холивуд: Почина актьорът Бари Кътлър от „Зайнфелд“ и „Дни от нашия живот“",
+      "url": "https://dariknews.bg/novini/sviat/tyzhna-vest-ot-holivud-pochina-aktioryt-bari-kytlyr-ot-zajnfeld-i-dni-ot-nashiia-zhivot-2475736",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51000/51000742/991-ratio-svesht.jpg"
+    },
+    {
+      "title": "Откриха още две жертви под развалините на рухналата сграда в Германия",
+      "url": "https://dariknews.bg/novini/sviat/otkriha-oshte-dve-zhertvi-pod-razvalinite-na-ruhnalata-sgrada-v-germaniia-2475735",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "5-метрови вълни блокираха българския кораб на път за Антарктида",
+      "url": "https://dariknews.bg/novini/bylgariia/5-metrovi-vylni-blokiraha-bylgarskiia-korab-na-pyt-za-antarktida-2475734",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434089/991-ratio-nauchnoizsledovatelskiia-korab.jpg"
+    },
+    {
+      "title": "Важно напомняне: Изтича срокът за смяна на личен лекар",
+      "url": "https://dariknews.bg/novini/bylgariia/vazhno-napomniane-izticha-srokyt-za-smiana-na-lichen-lekar-2475733",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/32834/32834304/991-ratio-lichen-lekar.jpg"
+    },
+    {
+      "title": "Разследване на двойното убийство в Бургас: Търсят връзка с вярвания за прераждане",
+      "url": "https://dariknews.bg/novini/bylgariia/razsledvane-na-dvojnoto-ubijstvo-v-burgas-tyrsiat-vryzka-s-viarvaniia-za-prerazhdane-2475732",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Умишлен взрив в Германия: 56-годишен мъж заподозрян за срутването на сграда",
+      "url": "https://dariknews.bg/novini/sviat/umishlen-vzriv-v-germaniia-56-godishen-myzh-zapodozrian-za-srutvaneto-na-sgrada-2475731",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434086/991-ratio-spasitelni-ekipi-tyrsiat-oceleli-izpod-ruinite-na-ruhnalata-zhilishtna-sgrada.jpg"
+    },
+    {
+      "title": "ООН свиква извънредно заседание след американските удари по Куба",
+      "url": "https://dariknews.bg/novini/sviat/oon-svikva-izvynredno-zasedanie-sled-amerikanskite-udari-po-kuba-2475730",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
     {
       "title": "МВнР предупреждава за засилени проверки и часове на границата с Русия",
       "url": "https://dariknews.bg/novini/sviat/mvnr-preduprezhdava-za-zasileni-proverki-i-chasove-na-granicata-s-rusiia-2475729",
@@ -86,130 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51000/51000745/991-ratio-svesht.jpg"
     },
     {
-      "title": "Авиокомпании спряха полетите до Куба след американските удари",
-      "url": "https://dariknews.bg/novini/sviat/aviokompanii-spriaha-poletite-do-kuba-sled-amerikanskite-udari-2475713",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50691/50691674/991-ratio-samolet.jpg"
-    },
-    {
-      "title": "Българите изпращат 2026 г. с противоречиви чувства, но гледат с повече надежда към 2027 г.",
-      "url": "https://dariknews.bg/novini/obshtestvo/bylgarite-izprashtat-2026-g.-s-protivorechivi-chuvstva-no-gledat-s-poveche-nadezhda-kym-2027-g-2475710",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434044/991-ratio-2027.jpg"
-    },
-    {
-      "title": "Рекорден ръст на приходите от ДДС при внос: Над 4 млрд. евро постъпиха в хазната",
-      "url": "https://dariknews.bg/novini/bylgariia/rekorden-ryst-na-prihodite-ot-dds-pri-vnos-nad-4-mlrd.-evro-postypiha-v-haznata-2475709",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50114/50114951/991-ratio-agenciia-mitnici.jpg"
-    },
-    {
-      "title": "Любовен конфликт подпали две оранжерии: Мъж заплашвал три пъти с убийство свой познат",
-      "url": "https://dariknews.bg/regioni/stara-zagora/liuboven-konflikt-podpali-dve-oranzherii-myzh-zaplashval-tri-pyti-s-ubijstvo-svoj-poznat-2475707",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/44282/44282207/991-ratio-policiia-sinia-lampa-rusiia.jpg"
-    },
-    {
-      "title": "От минус 15 до плюс 20 градуса: Разкриха какви изненади ни готви времето през януари",
-      "url": "https://dariknews.bg/novini/bylgariia/ot-minus-15-do-plius-20-gradusa-razkriha-kakvi-iznenadi-ni-gotvi-vremeto-prez-ianuari-2475706",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434037/991-ratio-sniag-zima.jpg"
-    },
-    {
-      "title": "Ватман и шофьор на камион отиват на съд за смъртта на 94-годишен мъж на трамвайна спирка в София",
-      "url": "https://dariknews.bg/regioni/sofiia/vatman-i-shofior-na-kamion-otivat-na-syd-za-smyrtta-na-94-godishen-myzh-na-tramvajna-spirka-v-sofiia-2475704",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51200/51200871/991-ratio-tramvaj-sofiia.jpg"
-    },
-    {
-      "title": "Новогодишна концертна „Фрактура“ на 1 януари по DIEMA",
-      "url": "https://dariknews.bg/novini/obshtestvo/novogodishna-koncertna-fraktura-na-1-ianuari-po-diema-2475703",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434031/991-ratio-diema.jpg"
-    },
-    {
-      "title": "Специалисти подготвят по-прецизна дигитална възстановка на лицето на цар Самуил",
-      "url": "https://dariknews.bg/novini/bylgariia/specialisti-podgotviat-po-precizna-digitalna-vyzstanovka-na-liceto-na-car-samuil-2475702",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51390/51390987/991-ratio-car-samuil-tlenni-ostanki.jpg"
-    },
-    {
-      "title": "Ханзи Флик раздава автографи близо час след откритата тренировка на Барселона 29 Дек | 18:33",
-      "url": "https://dsport.bg/hanzi-flik-razdava-avtografi-blizo-chas-sled-otkritata-trenirovka-na-barselona~248152.html",
+      "title": "Евертън спъна Манчестър Сити 30 Дек | 00:09",
+      "url": "https://dsport.bg/evertan-spana-manchestar-siti~248178.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2303451337-1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2312173444.og.jpg"
     },
     {
-      "title": "Алесандро Дел Пиеро предложи отборите да играят с по 10 футболисти 29 Дек | 18:19",
-      "url": "https://dsport.bg/alesandro-del-piero-predlozi-otborite-da-igraat-s-po-10-futbolisti~248157.html",
+      "title": "Балкан загуби от испанския Манреса в Еврокъп 29 Дек | 23:49",
+      "url": "https://dsport.bg/balkan-zagubi-ot-ispanskia-manresa-v-evrokap~248177.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2149743230-1.og.jpg"
+      "image": "https://dsport.bg/media/393/balkan~1.og.jpg"
     },
     {
-      "title": "Локомотив София се подсили с нападател 29 Дек | 18:07",
-      "url": "https://dsport.bg/lokomotiv-sofia-se-podsili-s-napadatel~248159.html",
+      "title": "Две греди лишиха Тотнъм от победа срещу Брайтън 29 Дек | 23:35",
+      "url": "https://dsport.bg/dve-gredi-lishiha-totnam-ot-pobeda-srestu-braitan~248176.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/screenshot-2026-12-29-180613.og.png"
+      "image": "https://dsport.bg/media/393/gettyimages-2312169932.og.jpg"
     },
     {
-      "title": "Софийският градски съд спря вписването на новото ръководство на Българската федерация по таекуондо 29 Дек | 17:53",
-      "url": "https://dsport.bg/sofiiskiat-gradski-sad-spra-vpisvaneto-na-novoto-rakovodstvo-na-balgarskata-federacia-po-taekuondo~248155.html",
+      "title": "Лийдс разби Хъл Сити като гост 29 Дек | 23:23",
+      "url": "https://dsport.bg/liids-razbi-hal-siti-kato-gost~248175.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/1072727.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2312164767.og.jpg"
     },
     {
-      "title": "Донарума е казал „да“ на Интер, но трансфер през януари изглежда малко вероятен 29 Дек | 17:36",
-      "url": "https://dsport.bg/donaruma-e-kazal-da-na-inter-no-transfer-prez-anuari-izglezda-malko-veroaten~248149.html",
+      "title": "Рафа Юсте: Януари ще бъде спокоен за Барселона 29 Дек | 23:14",
+      "url": "https://dsport.bg/rafa-uste-anuari-ste-bade-spokoen-za-barselona~248173.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2249037390~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-1330096827~2.og.jpg"
     },
     {
-      "title": "Ламин Ямал отново тренира с Барселона, Жоан Гарсия под въпрос за дербито 29 Дек | 17:18",
-      "url": "https://dsport.bg/lamin-amal-otnovo-trenira-s-barselona-zoan-garsia-pod-vapros-za-derbito~248150.html",
+      "title": "Фиорентина обяви нов директор 29 Дек | 22:51",
+      "url": "https://dsport.bg/fiorentina-obavi-nov-direktor~248172.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2312131859.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-1830911215.og.jpg"
     },
     {
-      "title": "Собственикът на Левски инвестира 475 млн. долара в стратегическа сделка за САЩ 29 Дек | 17:00",
-      "url": "https://dsport.bg/sobstvenikat-na-levski-investira-475-mln-dolara-v-strategicheska-sdelka-za-sast~248154.html",
+      "title": "Бразилия ще изиграе две контроли с европейски тимове през март 29 Дек | 22:29",
+      "url": "https://dsport.bg/brazilia-ste-izigrae-dve-kontroli-s-evropeiski-timove-prez-mart~248170.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/966488~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2305102220.og.jpg"
     },
     {
-      "title": "Микаела Шифрин спечели първа победа за сезона на слалома в Гозау 29 Дек | 16:54",
-      "url": "https://dsport.bg/mikaela-shifrin-specheli-parva-pobeda-za-sezona-na-slaloma-v-gozau~248153.html",
+      "title": "Интер поглежда към Атлетико Мадрид за нов защитник, има и вариант от Париж 29 Дек | 22:03",
+      "url": "https://dsport.bg/inter-poglezda-kam-atletiko-za-nov-zastitnik-ima-i-variant-ot-pariz~248169.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311164077.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2175691482~1.og.jpg"
     },
     {
-      "title": "Наполи и Комо влизат в битка за аржентински национал 29 Дек | 16:40",
-      "url": "https://dsport.bg/napoli-i-komo-vlizat-v-bitka-za-arzentinski-nacional~248148.html",
+      "title": "Победи за Ботев Академик, Локомотив Пд, Спартак Плевен, Ботев 2012 и Берое в Sesame НБЛ 29 Дек | 21:47",
+      "url": "https://dsport.bg/pobedi-za-botev-akademik-lokomotiv-pd-spartak-pleven-botev-2012-i-beroe-v-sesame-nbl~248168.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2291881837~1.og.jpg"
+      "image": "https://dsport.bg/media/393/basket~1.og.jpg"
     },
     {
-      "title": "Бивш треньор на ЦСКА се завърна в Гърция: Не можех да откажа, имаме недовършена работа 29 Дек | 16:23",
-      "url": "https://dsport.bg/bivsh-trenor-na-cska-se-zavarna-v-garcia-ne-mozeh-da-otkaza-imame-nedovarshena-rabota~248147.html",
+      "title": "Наполи уреди ново попълнение от Коринтианс 29 Дек | 21:29",
+      "url": "https://dsport.bg/napoli-uredi-novo-popalnenie-ot-korintians~248166.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/ilic-web.og.png"
+      "image": "https://dsport.bg/media/393/gettyimages-2287392112.og.jpg"
     }
   ]
 }
