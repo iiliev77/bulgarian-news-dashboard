@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-30T17:29:39.782010+00:00",
+  "updated": "2026-12-30T22:53:04.276815+00:00",
   "articles": [
+    {
+      "title": "Историческо споразумение: До 90 минути на ден за 18-годишните в Snapchat",
+      "url": "https://dariknews.bg/novini/sviat/istorichesko-sporazumenie-do-90-minuti-na-den-za-18-godishnite-v-snapchat-2475823",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434309/991-ratio-snapchat.jpg"
+    },
+    {
+      "title": "Трагедия в Индия: Десетки загинаха в снежни бури и лавини",
+      "url": "https://dariknews.bg/novini/sviat/tragediia-v-indiia-desetki-zaginaha-v-snezhni-buri-i-lavini-2475821",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434301/991-ratio-indiia.jpg"
+    },
+    {
+      "title": "Украйна запазва лицензирането на износа на селскостопански стоки за България през 2027 г.",
+      "url": "https://dariknews.bg/novini/sviat/ukrajna-zapazva-licenziraneto-na-iznosa-na-selskostopanski-stoki-za-bylgariia-prez-2027-g-2475819",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434295/991-ratio-zyrno.jpg"
+    },
+    {
+      "title": "The Wall Street Journal: Българският фондов пазар е с най-силен ръст в Европа през 2026 г.",
+      "url": "https://dariknews.bg/novini/biznes/the-wall-street-journal-bylgarskiiat-fondov-pazar-e-s-naj-silen-ryst-v-evropa-prez-2026-g-2475818",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434288/991-ratio-fondova-borsa.jpg"
+    },
+    {
+      "title": "Водоснабдяването в осем села от Нова Загора започва да се възстановява",
+      "url": "https://dariknews.bg/regioni/sliven/vodosnabdiavaneto-v-osem-sela-ot-nova-zagora-zapochva-da-se-vyzstanoviava-2475817",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434282/991-ratio-nova-zagora.jpg"
+    },
+    {
+      "title": "Затварят пътя по язовирната стена в лесопарк „Липник“ заради свличане на земни маси",
+      "url": "https://dariknews.bg/regioni/ruse/zatvariat-pytia-po-iazovirnata-stena-v-lesopark-lipnik-zaradi-svlichane-na-zemni-masi-2475816",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434281/991-ratio-pytiat-po-iazovirnata-stena-v-nikolovo.jpg"
+    },
+    {
+      "title": "Протест в подкрепа на Куба пред американското посолство в София (СНИМКИ)",
+      "url": "https://dariknews.bg/novini/bylgariia/protest-v-podkrepa-na-kuba-pred-amerikanskoto-posolstvo-v-sofiia-snimki-2475815",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434272/991-ratio-protest-v-podkrepa-na-kuba.jpg"
+    },
     {
       "title": "Велислава Петрова отчете седем месеца активна българска дипломация",
       "url": "https://dariknews.bg/novini/bylgariia/velislava-petrova-otchete-sedem-meseca-aktivna-bylgarska-diplomaciia-2475812",
@@ -93,123 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51434/51434208/991-ratio-voennomorskata-korabostroitelnica-na-havana-predi-udarite-na-sasht.jpg"
     },
     {
-      "title": "Катастрофа с турски камион блокира за няколко часа Прохода на Републиката",
-      "url": "https://dariknews.bg/regioni/veliko-tyrnovo/katastrofa-s-turski-kamion-blokira-za-niakolko-chasa-prohoda-na-republikata-2475797",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/48614/48614829/991-ratio-policiia-kat-mvr.jpg"
-    },
-    {
-      "title": "Нова година без питейна вода от чешмите: Козлодуй остава в бедствено положение",
-      "url": "https://dariknews.bg/regioni/vraca/nova-godina-bez-pitejna-voda-ot-cheshmite-kozloduj-ostava-v-bedstveno-polozhenie-2475796",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51165/51165926/991-ratio-voda.jpg"
-    },
-    {
-      "title": "Бившият областен управител Валери Димитров е новият директор на Областното пътно управление в Монтана",
-      "url": "https://dariknews.bg/regioni/montana/bivshiiat-oblasten-upravitel-valeri-dimitrov-e-noviiat-direktor-na-oblastnoto-pytno-upravlenie-v-montana-2475795",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50232/50232731/991-ratio-dokument.jpg"
-    },
-    {
-      "title": "Товарят гуми за Чехия и Италия, но те изчезват: Българин отива на съд за 220 хил. евро",
-      "url": "https://dariknews.bg/regioni/sofiia/tovariat-gumi-za-chehiia-i-italiia-no-te-izchezvat-bylgarin-otiva-na-syd-za-220-hil.-evro-2475794",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/44006/44006204/991-ratio-guma.jpg"
-    },
-    {
-      "title": "Грижат се за редки и застрашени животни: Вдигат заплатите в Софийския зоопарк",
-      "url": "https://dariknews.bg/regioni/sofiia/grizhat-se-za-redki-i-zastrasheni-zhivotni-vdigat-zaplatite-v-sofijskiia-zoopark-2475793",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434201/991-ratio-zoopark-sofiia.jpg"
-    },
-    {
-      "title": "Осем станаха жертвите при срутването на сграда в Леверкузен",
-      "url": "https://dariknews.bg/novini/sviat/osem-stanaha-zhertvite-pri-srutvaneto-na-sgrada-v-leverkuzen-2475791",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434192/991-ratio-germaniia-leverkuzen-ruhnala-sgrada.jpg"
-    },
-    {
-      "title": "Две кооперации, сто мазета и двеста телевизора - ударно начало на новата година за „SOS Разтребители“",
-      "url": "https://dariknews.bg/novini/liubopitno/dve-kooperacii-sto-mazeta-i-dvesta-televizora-udarno-nachalo-na-novata-godina-za-sos-raztrebiteli-2475792",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434200/991-ratio-sos-raztrebiteli.jpg"
-    },
-    {
-      "title": "Треньорът на балканските шампионки: Най-важното е момичетата да не се предават 30 Дек | 19:15",
-      "url": "https://dsport.bg/trenorat-na-balkanskite-shampionki-nai-vaznoto-e-momichetata-da-ne-se-predavat~248214.html",
+      "title": "Ливърпул с паметен обрат в Бирмингам, Вила се разпадна след червен картон 31 Дек | 00:18",
+      "url": "https://dsport.bg/livarpul-s-pameten-obrat-v-birmingam-vila-se-razpadna-sled-cherven-karton~248232.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/30.12-6~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2312317323.og.jpg"
     },
     {
-      "title": "Везенков и Насар са сред топ спортистите на Балканите 30 Дек | 18:56",
-      "url": "https://dsport.bg/vezenkov-i-nasar-sa-sred-top-sportistite-na-balkanite~248213.html",
+      "title": "Челси овърша полето на „трактористите“ и ги прати на дъното 31 Дек | 00:07",
+      "url": "https://dsport.bg/chelsi-ovarsha-poleto-na-traktoristite-i-gi-prati-na-danoto~248231.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/krisontour-14-.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2312315018.og.jpg"
     },
     {
-      "title": "Баскетболният Локо Пловдив стартира инициатива срещу агресията сред младите 30 Дек | 18:40",
-      "url": "https://dsport.bg/basketbolniat-loko-plovdiv-startira-iniciativa-srestu-agresiata-sred-mladite~248212.html",
+      "title": "Арсенал взе поправителното Лондонско дерби с обрат 30 Дек | 23:28",
+      "url": "https://dsport.bg/arsenal-vze-popravitelnoto-londonsko-derbi-s-obrat~248230.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/img_8320.og.png"
+      "image": "https://dsport.bg/media/393/gettyimages-2312304855.og.jpg"
     },
     {
-      "title": "Развален телефон от Алжир: халф идва в България, но не в Левски, а в Ботев Пловдив 30 Дек | 18:22",
-      "url": "https://dsport.bg/razvalen-telefon-ot-alzir-half-idva-v-balgaria-no-ne-v-levski-a-v-botev-plovdiv~248211.html",
+      "title": "Пропуск от дузпа и греда не спряха Манчестър Юнайтед отново да зарадва „Олд Трафорд“ 30 Дек | 23:23",
+      "url": "https://dsport.bg/propusk-ot-duzpa-i-greda-ne-spraha-manchestar-unaited-otnovo-da-zaradva-old-traford~248229.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/30.12-5~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2312309106.og.jpg"
     },
     {
-      "title": "Определиха финалните десетки за Атлет и Атлетка на България за 2026 г. 30 Дек | 18:06",
-      "url": "https://dsport.bg/opredeliha-finalnite-desetki-za-atlet-i-atletka-na-balgaria-za-2026-g~248210.html",
+      "title": "Суарес се договори за нов договор с Интер Маями 30 Дек | 23:10",
+      "url": "https://dsport.bg/suares-se-dogovori-za-nov-dogovor-s-inter-maami~248228.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/30.12-3.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2302461623.og.jpg"
     },
     {
-      "title": "Невиждана до момента битка за короната в Германия 30 Дек | 17:50",
-      "url": "https://dsport.bg/nevizdana-do-momenta-bitka-za-koronata-v-germania~248206.html",
+      "title": "Везенков и Олимпиакос завършиха годината с разгром 30 Дек | 22:48",
+      "url": "https://dsport.bg/vezenkov-i-olimpiakos-zavarshiha-godinata-s-razgrom~248227.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2302968787.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2311464689.og.jpg"
     },
     {
-      "title": "Жорди Кройф се присъединява към Пеп Гуардиола за големия спектакъл на Христо Стоичков 30 Дек | 17:32",
-      "url": "https://dsport.bg/zordi-kroif-se-prisaedinava-kam-pep-guardiola-za-golemia-spektakal-na-hristo-stoichkov~248209.html",
+      "title": "Аарън Рамзи ще спасява „червеношийките“ от изпадане 30 Дек | 22:39",
+      "url": "https://dsport.bg/aaran-ramzi-ste-spasava-chervenoshiikite-ot-izpadane~248226.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/jordi-cruyff_stoitchkova-the-show-2.og.png"
+      "image": "https://dsport.bg/media/393/gettyimages-2310171022~1.og.jpg"
     },
     {
-      "title": "Пуснаха под гаранция сумиста, обвинен за няколко престъпления срещу жена 30 Дек | 17:13",
-      "url": "https://dsport.bg/pusnaha-pod-garancia-sumista-obvinen-za-nakolko-prestaplenia-srestu-zeni~248208.html",
+      "title": "Рома поднови договора на ключов играч 30 Дек | 22:24",
+      "url": "https://dsport.bg/roma-podnovi-dogovora-na-kluchov-igrach~248225.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/30.12-1~2.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2308892847.og.jpg"
     },
     {
-      "title": "ЦСКА стартира допитване сред феновете 30 Дек | 16:52",
-      "url": "https://dsport.bg/cska-startira-dopitvane-sred-fenovete~248205.html",
+      "title": "„Олимпико“ отново ще пустее – този път бойкотът е от две посоки 30 Дек | 22:08",
+      "url": "https://dsport.bg/olimpiko-otnovo-ste-bade-prazen-tozi-pat-boikotat-e-ot-dve-posoki~248224.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/1071660-1~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2309651383.og.jpg"
     },
     {
-      "title": "Секси германка се надява на две поредни победи през новата година 30 Дек | 16:33",
-      "url": "https://dsport.bg/seksi-germanka-se-nadava-na-dve-poredni-pobedi-prez-novata-godina~248204.html",
+      "title": "Норвежците спечелиха коледния старт на стадиона на Шалке 30 Дек | 21:50",
+      "url": "https://dsport.bg/norvezcite-specheliha-kolednia-start-na-stadiona-na-shalke~248223.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/screenshot-2026-12-30-112350.og.png"
+      "image": "https://dsport.bg/media/393/gettyimages-2311449663.og.jpg"
     }
   ]
 }
