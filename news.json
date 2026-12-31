@@ -1,6 +1,132 @@
 {
-  "updated": "2026-12-31T10:45:58.444615+00:00",
+  "updated": "2026-12-31T18:15:03.105755+00:00",
   "articles": [
+    {
+      "title": "Терзиев отчете три години управление: Нови метростанции, булеварди и детски градини",
+      "url": "https://dariknews.bg/novini/bylgariia/terziev-otchete-tri-godini-upravlenie-novi-metrostancii-bulevardi-i-detski-gradini-2475879",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51423/51423917/991-ratio-vasil-terziev.jpg"
+    },
+    {
+      "title": "Дете е сериозно ранено от гръмнала в лицето му пиратка",
+      "url": "https://dariknews.bg/novini/bylgariia/dete-e-seriozno-raneno-ot-grymnala-v-liceto-mu-piratka-2475878",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51078/51078546/991-ratio-piratka-dete-piratki.jpg"
+    },
+    {
+      "title": "Унгария е потресена от убийството на деветгодишно момиче",
+      "url": "https://dariknews.bg/novini/sviat/ungariia-e-potresena-ot-ubijstvoto-na-devetgodishno-momiche-2475877",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/35285/35285785/991-ratio-budapeshta-ungariia.jpg"
+    },
+    {
+      "title": "Започна набирането на доброволци за „Евровизия 2027“",
+      "url": "https://dariknews.bg/novini/bylgariia/zapochna-nabiraneto-na-dobrovolci-za-evroviziia-2027-2475876",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51323/51323937/991-ratio-evroviziia.jpg"
+    },
+    {
+      "title": "Земетресения разлюляха Балканите в последния ден на 2026 г., няколко труса и в България",
+      "url": "https://dariknews.bg/novini/bylgariia/zemetreseniia-razliuliaha-balkanite-v-posledniia-den-na-2026-g.-niakolko-trusa-i-v-bylgariia-2475875",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50891/50891054/991-ratio-zemetresenie.jpg"
+    },
+    {
+      "title": "„Къде е истинският ни дом?“ – патриарх Даниил с новогодишно послание, което ни кара да се замислим",
+      "url": "https://dariknews.bg/novini/bylgariia/kyde-e-istinskiiat-ni-dom-patriarh-daniil-s-novogodishno-poslanie-koeto-ni-kara-da-se-zamislim-2475874",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434468/991-ratio-patriarh-daniil.jpg"
+    },
+    {
+      "title": "„Има удари, след които пак излизаш напред“: Еленът от приказната разходка в Дряново е ранен, апелират хората да пазят дивите животни (ВИДЕО)",
+      "url": "https://dariknews.bg/regioni/gabrovo/ima-udari-sled-koito-pak-izlizash-napred-elenyt-ot-prikaznata-razhodka-v-drianovo-e-ranen-apelirat-horata-da-paziat-divite-zhivotni-video-2475873",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434467/991-ratio-elen.jpg"
+    },
+    {
+      "title": "Отпада ограничението за камиони над 12 тона по основните направления на изход София",
+      "url": "https://dariknews.bg/regioni/sofiia/otpada-ogranichenieto-za-kamioni-nad-12-tona-po-osnovnite-napravleniia-na-izhod-sofiia-2475872",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51093/51093144/991-ratio-shofior-na-kamion.jpg"
+    },
+    {
+      "title": "Земетресение с магнитуд 4,4 разлюля Румъния",
+      "url": "https://dariknews.bg/novini/sviat/zemetresenie-s-magnitud-44-razliulia-rumyniia-2475871",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51120/51120330/991-ratio-zemetresenie.jpg"
+    },
+    {
+      "title": "Две земетресения в района на Симитли",
+      "url": "https://dariknews.bg/regioni/blagoevgrad/dve-zemetreseniia-v-rajona-na-simitli-2475869",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50980/50980778/991-ratio-zemetresenie.jpg"
+    },
+    {
+      "title": "Четирима софиянци задигнаха 24 000 евро от каса в Асеновград, отворили жилището с подправен ключ",
+      "url": "https://dariknews.bg/regioni/plovdiv/chetirima-sofiianci-zadignaha-24-000-evro-ot-kasa-v-asenovgrad-otvorili-zhilishteto-s-podpraven-kliuch-2475868",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51352/51352113/991-ratio-kradec-krazhba.jpg"
+    },
+    {
+      "title": "Въздушна линейка превози до Бургас дете в критично състояние след усложнения от грип",
+      "url": "https://dariknews.bg/regioni/burgas/vyzdushna-linejka-prevozi-do-burgas-dete-v-kritichno-systoianie-sled-uslozhneniia-ot-grip-2475866",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51060/51060972/991-ratio-vyzdushna-linejka.jpg"
+    },
+    {
+      "title": "„Не се страхуваше да изповядва Христос“: Българският патриарх почете паметта на митрополит Гавриил (СНИМКИ)",
+      "url": "https://dariknews.bg/regioni/lovech/ne-se-strahuvashe-da-izpoviadva-hristos-bylgarskiiat-patriarh-pochete-pametta-na-mitropolit-gavriil-snimki-2475867",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/dariknews/images/loader.png"
+    },
+    {
+      "title": "През декември на сметопочистващата фирма във Варна са наложени глоби за близо 130 000 евро",
+      "url": "https://dariknews.bg/regioni/varna/prez-dekemvri-na-smetopochistvashtata-firma-vyv-varna-sa-nalozheni-globi-za-blizo-130-000-evro-2475865",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/47188/47188347/991-ratio-kontejneri-smet.jpg"
+    },
+    {
+      "title": "Ройтерс: Американското разузнаване не е установило Куба да разработва ракети, способни да поразяват САЩ",
+      "url": "https://dariknews.bg/novini/sviat/rojters-amerikanskoto-razuznavane-ne-e-ustanovilo-kuba-da-razrabotva-raketi-sposobni-da-poraziavat-sasht-2475864",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434272/991-ratio-protest-v-podkrepa-na-kuba.jpg"
+    },
+    {
+      "title": "След побоя с метална тръба на кучето Айла в Кърджали: Прокуратурата разследва насилие с особена жестокост",
+      "url": "https://dariknews.bg/regioni/kyrdzhali/sled-poboia-s-metalna-tryba-na-kucheto-ajla-v-kyrdzhali-prokuraturata-razsledva-nasilie-s-osobena-zhestokost-2475863",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51410/51410960/991-ratio-kuche-kuchence-malko-kuche.jpg"
+    },
+    {
+      "title": "МФ: Бюджетният дефицит достигна близо 5 млрд. евро към края на ноември",
+      "url": "https://dariknews.bg/novini/bylgariia/mf-biudzhetniiat-deficit-dostigna-blizo-5-mlrd.-evro-kym-kraia-na-noemvri-2475862",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50786/50786588/991-ratio-ministerstvo-na-finansite.jpg"
+    },
+    {
+      "title": "От олимпийски рекорди до футболни сензации: 10-те момента, които белязаха спорта през 2026 г.",
+      "url": "https://dariknews.bg/novini/sviat/ot-olimpijski-rekordi-do-futbolni-senzacii-10-te-momenta-koito-beliazaha-sporta-prez-2026-g-2475861",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50326/50326681/991-ratio-sport-publika-stadion.jpg"
+    },
     {
       "title": "Над 1000 нови места в детските градини на София през 2026 г. само по Плана за възстановяване и устойчивост",
       "url": "https://dariknews.bg/regioni/sofiia/nad-1000-novi-mesta-v-detskite-gradini-na-sofiia-prez-2026-g.-samo-po-plana-za-vyzstanoviavane-i-ustojchivost-2475858",
@@ -16,200 +142,74 @@
       "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
     },
     {
-      "title": "Светеща звезда, пожарни коли и много настроение: Огнеборците в Пловдив поздравиха за новата година (ВИДЕО)",
-      "url": "https://dariknews.bg/regioni/plovdiv/sveteshta-zvezda-pozharni-koli-i-mnogo-nastroenie-ogneborcite-v-plovdiv-pozdraviha-za-novata-godina-video-2475856",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "1000 вейпа с никотин пристигнаха от Франция, митничарите ги задържаха в София (СНИМКИ)",
-      "url": "https://dariknews.bg/regioni/sofiia/1000-vejpa-s-nikotin-pristignaha-ot-franciia-mitnicharite-gi-zadyrzhaha-v-sofiia-snimki-2475854",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51000/51000469/991-ratio-vejp.jpg"
-    },
-    {
-      "title": "Зрелищна катастрофа в София: Кола събори стълб с камери и се заби в дърво (ВИДЕО)",
-      "url": "https://dariknews.bg/regioni/sofiia/zrelishtna-katastrofa-v-sofiia-kola-sybori-stylb-s-kameri-i-se-zabi-v-dyrvo-video-2475855",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51345/51345599/991-ratio-katastrofa.jpg"
-    },
-    {
-      "title": "Предизвикателство за спасителите: Танкерът „Кайрос“ изисква нови методи за изплаване",
-      "url": "https://dariknews.bg/novini/bylgariia/predizvikatelstvo-za-spasitelite-tankeryt-kajros-iziskva-novi-metodi-za-izplavane-2475853",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51427/51427411/991-ratio-vodolazen-ekip-zapochna-podvodnoto-obsledvane-na-zasednaliia-kraj-sozopol-petrolen.jpg"
-    },
-    {
-      "title": "Външният министър Абас Арагчи: Иран е готов за война",
-      "url": "https://dariknews.bg/novini/sviat/vynshniiat-ministyr-abas-aragchi-iran-e-gotov-za-vojna-2475852",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51178/51178258/991-ratio-iranskiiat-vynshen-ministyr-abas-aragchi.jpg"
-    },
-    {
-      "title": "Задържан е 39-годишен мъж след кражба в масажно студио в Поморие",
-      "url": "https://dariknews.bg/regioni/burgas/zadyrzhan-e-39-godishen-myzh-sled-krazhba-v-masazhno-studio-v-pomorie-2475851",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51352/51352113/991-ratio-kradec-krazhba.jpg"
-    },
-    {
-      "title": "Витанов: Ще има още задържани за схемата с онколекарствата, включително извън Пловдив",
-      "url": "https://dariknews.bg/novini/bylgariia/vitanov-shte-ima-oshte-zadyrzhani-za-shemata-s-onkolekarstvata-vkliuchitelno-izvyn-plovdiv-2475849",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Кокаин, амфетамин и коноп за над 25 000 евро: Изправят пред съда жена за наркоразпространение в София",
-      "url": "https://dariknews.bg/regioni/sofiia/kokain-amfetamin-i-konop-za-nad-25-000-evro-izpraviat-pred-syda-zhena-za-narkorazprostranenie-v-sofiia-2475850",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51309/51309147/991-ratio-dilyrka-zhena-narkotici.jpg"
-    },
-    {
-      "title": "Задържаха севернокорейски гражданин, заподозрян в криптоизмами за 1,2 милиарда долара",
-      "url": "https://dariknews.bg/novini/sviat/zadyrzhaha-severnokorejski-grazhdanin-zapodozrian-v-kriptoizmami-za-12-miliarda-dolara-2475848",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/32770/32770678/991-ratio-maskiran.jpg"
-    },
-    {
-      "title": "Почина Сидни Кимел - милиардерът, който превърна скромното си начало в модна империя",
-      "url": "https://dariknews.bg/novini/sviat/pochina-sidni-kimel-miliarderyt-kojto-prevyrna-skromnoto-si-nachalo-v-modna-imperiia-2475847",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434378/991-ratio-sidni-kimel.jpg"
-    },
-    {
-      "title": "През последните две нощи 13 кораба са се натъкнали на морски мини в района на Ормузкия проток",
-      "url": "https://dariknews.bg/novini/sviat/prez-poslednite-dve-noshti-13-koraba-sa-se-natyknali-na-morski-mini-v-rajona-na-ormuzkiia-protok-2475846",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51411/51411552/991-ratio-tankeri-v-ormuzkiia-protok-blizo-do-bregovete-na-iranskiia-pristanishten.jpg"
-    },
-    {
-      "title": "Тръмп наложи мито от 15 % върху вноса на рафинирана мед от 1 януари",
-      "url": "https://dariknews.bg/novini/sviat/trymp-nalozhi-mito-ot-15-vyrhu-vnosa-na-rafinirana-med-ot-1-ianuari-2475845",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51433/51433859/991-ratio-trymp.jpg"
-    },
-    {
-      "title": "Обратното броене започна: Островните държави в Тихия океан първи посрещат 2027 г.",
-      "url": "https://dariknews.bg/novini/sviat/obratnoto-broene-zapochna-ostrovnite-dyrzhavi-v-tihiia-okean-pyrvi-posreshtat-2027-g-2475844",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Пожар в апартамент в Габрово взе жертва",
-      "url": "https://dariknews.bg/regioni/gabrovo/pozhar-v-apartament-v-gabrovo-vze-zhertva-2475843",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50948/50948408/991-ratio-pozhar-ogyn-pozharna-pozharnikari.jpg"
-    },
-    {
-      "title": "Любовта няма порода: Шарено магаре и черна овца станаха неразделни приятели в зоопарка в Стара Загора (ВИДЕО)",
-      "url": "https://dariknews.bg/regioni/stara-zagora/liubovta-niama-poroda-shareno-magare-i-cherna-ovca-stanaha-nerazdelni-priiateli-v-zooparka-v-stara-zagora-video-2475842",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Земетресение разлюля района на Смолян в последния ден на 2026 г.",
-      "url": "https://dariknews.bg/regioni/Smolyan/zemetresenie-razliulia-rajona-na-smolian-v-posledniia-den-na-2026-g-2475841",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51120/51120330/991-ratio-zemetresenie.jpg"
-    },
-    {
-      "title": "България има своя световен шампион по грим (ВИДЕО)",
-      "url": "https://dariknews.bg/novini/bylgariia/bylgariia-ima-svoia-svetoven-shampion-po-grim-video-2475840",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Нова година в Бургас: PAPI HANS и VALL ще вдигат градуса на настроението, ще има и баница с късмети",
-      "url": "https://dariknews.bg/regioni/burgas/nova-godina-v-burgas-papi-hans-i-vall-shte-vdigat-gradusa-na-nastroenieto-shte-ima-i-banica-s-kysmeti-2475839",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Холанд може да се превърне в голямата трансферна сага на 2027 година 31 Дек | 12:38",
-      "url": "https://dsport.bg/holand-moze-da-se-prevarne-v-golamata-transferna-saga-na-2027-godina~248247.html",
+      "title": "Тотнъм поглежда към испански национал за подсилване на атаката 31 Дек | 19:35",
+      "url": "https://dsport.bg/totnam-poglezda-kam-ispanski-nacional-za-podsilvane-na-atakata~248269.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2309803632~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2220978383-1.og.jpg"
     },
     {
-      "title": "Андрей Кръстев впечатли Италия: златото, което пази вратата на Сампдория 31 Дек | 12:19",
-      "url": "https://dsport.bg/andrei-krastev-vpechatli-italia-zlatoto-koeto-pazi-vratata-na-sampdoria~248248.html",
+      "title": "Бивш голмайстор на Ла Лига се завръща в Испания 31 Дек | 19:15",
+      "url": "https://dsport.bg/bivsh-golmaistor-na-la-liga-se-zavrasta-v-ispania~248273.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2302398825-1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2187907137-1.og.jpg"
     },
     {
-      "title": "Елизара Янева ще играе с австралийка в първия кръг на квалификациите в Бризбън 31 Дек | 12:05",
-      "url": "https://dsport.bg/elizara-aneva-ste-igrae-s-avstraliika-v-parvia-krag-na-kvalifikaciite-v-brizban~248242.html",
+      "title": "Ботев Пловдив готви двойна изненада пет минути след настъпването на Новата година 31 Дек | 18:56",
+      "url": "https://dsport.bg/botev-plovdiv-gotvi-dvoina-iznenada-pet-minuti-sled-nastapvaneto-na-novata-godina~248275.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/20.11-3-2-2.og.jpg"
+      "image": "https://dsport.bg/media/393/screenshot_2-25.l-2-1.og.jpg"
     },
     {
-      "title": "Джокович ще подобри рекорд на Федерер само с излизането си на корта в Мелбърн 31 Дек | 11:52",
-      "url": "https://dsport.bg/dzokovich-ste-podobri-rekord-na-federer-samo-s-izlizaneto-si-na-korta-v-melbarn~248239.html",
+      "title": "Интер е на финалната права за новия договор на Чалханоглу 31 Дек | 18:44",
+      "url": "https://dsport.bg/inter-e-na-finalnata-prava-za-novia-dogovor-na-chalhanoglu~248272.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2292774291-1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2204712564-1~1.og.jpg"
     },
     {
-      "title": "Какво не знаете за Роналдиньо? Играйте в новогодишния куиз днес от 17:00 31 Дек | 11:50",
-      "url": "https://dsport.bg/kakvo-ne-znaete-za-ronaldino-igraite-v-novogodishnia-kuiz-dnes-ot-17-00~248241.html",
+      "title": "Барселона ще решава в последния момент за Жоан Гарсия 31 Дек | 18:29",
+      "url": "https://dsport.bg/barselona-ste-reshava-v-poslednia-moment-za-zoan-garsia~248271.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/site.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2267251676~1.og.jpg"
     },
     {
-      "title": "„Мач за Мач“ големият финал: Водещ напусна студиото със скандал 31 Дек | 11:38",
-      "url": "https://dsport.bg/mach-za-mach-golemiat-final-vodest-napusna-studioto-sas-skandal~248244.html",
+      "title": "Миралем Пянич: Ювентус трябва да си върне своето ДНК 31 Дек | 18:15",
+      "url": "https://dsport.bg/miralem-panich-uventus-trabva-da-si-varne-svoeto-dnk~248270.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/957156871_1931600474927256_5318752826082687526_n.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-1225252965~1.og.jpg"
     },
     {
-      "title": "Везенков пренаписа историята на Евролигата с рекордно отличие 31 Дек | 11:25",
-      "url": "https://dsport.bg/vezenkov-prenapisa-istoriata-na-evroligata-s-rekordno-otlichie~248243.html",
+      "title": "Бивш английски национал си пожела изпадане на Манчестър Юнайтед и нов кошмар за Арсенал 31 Дек | 18:00",
+      "url": "https://dsport.bg/bivsh-angliiski-nacional-si-pozela-izpadane-na-manchestar-unaited-i-nov-koshmar-za-arsenal~248274.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2305526318-1-2.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2308889739~1.og.jpg"
     },
     {
-      "title": "Тотнъм готви оферта за близо 100 милиона евро за звезда на Интер 31 Дек | 11:15",
-      "url": "https://dsport.bg/totnam-gotvi-oferta-za-blizo-100-miliona-evro-za-zvezda-na-inter~248237.html",
+      "title": "Рома ускори преговорите за Алехандро Гарначо 31 Дек | 17:46",
+      "url": "https://dsport.bg/roma-uskori-pregovorite-za-alehandro-garnacho~248268.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2299547308~2.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2276545788~1.og.jpg"
     },
     {
-      "title": "Осем клуба, една усмивка и безброй вълшебства: Роналдиньо – футбол без сценарий 31 Дек | 10:58",
-      "url": "https://dsport.bg/osem-kluba-edna-usmivka-i-bezbroi-valshebstva-ronaldino-futbol-bez-scenarii~248240.html",
+      "title": "Даниел Фарке подписа нов договор с Лийдс 31 Дек | 17:28",
+      "url": "https://dsport.bg/daniel-farke-podpisa-nov-dogovor-s-liids~248267.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/download-11-.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2312172024.og.jpg"
     },
     {
-      "title": "Почетино разкри трансферните планове на Манчестър Юнайтед 31 Дек | 10:15",
-      "url": "https://dsport.bg/pochetino-razkri-transfernite-planove-na-manchestar-unaited~248236.html",
+      "title": "Ханзи Флик направи малък новогодишен подарък на футболистите на Барселона 31 Дек | 17:10",
+      "url": "https://dsport.bg/hanzi-flik-napravi-malak-novogodishen-podarak-na-futbolistite-na-barselona~248265.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2308955070-1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2288904514~1.og.jpg"
     }
   ]
 }
