@@ -1,6 +1,27 @@
 {
-  "updated": "2027-01-01T20:13:17.650295+00:00",
+  "updated": "2027-01-02T01:12:52.016645+00:00",
   "articles": [
+    {
+      "title": "Студено начало на 2027 г. в София: 271 абонатни станции без парно, нова авария в „Младост“",
+      "url": "https://dariknews.bg/regioni/sofiia/studeno-nachalo-na-2027-g.-v-sofiia-271-abonatni-stancii-bez-parno-nova-avariia-v-mladost-2475927",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51203/51203051/991-ratio-parno.jpg"
+    },
+    {
+      "title": "„Не е даденост, постигнахме го с адски усилия“: Сакскобургготски за 20 г. членство на България в ЕС",
+      "url": "https://dariknews.bg/novini/bylgariia/ne-e-dadenost-postignahme-go-s-adski-usiliia-sakskoburggotski-za-20-g.-chlenstvo-na-bylgariia-v-es-2475926",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
+    },
+    {
+      "title": "Общо 259 мисии за спешна медицинска помощ по въздуха са изпълнени през 2026 година",
+      "url": "https://dariknews.bg/novini/bylgariia/obshto-259-misii-za-speshna-medicinska-pomosht-po-vyzduha-sa-izpylneni-prez-2026-godina-2475925",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51330/51330356/991-ratio-medicinski-helikopter.jpg"
+    },
     {
       "title": "12-годишно момче е с травми на лицето и застрашено зрение след инцидент с пиратка",
       "url": "https://dariknews.bg/regioni/ruse/12-godishno-momche-e-s-travmi-na-liceto-i-zastrasheno-zrenie-sled-incident-s-piratka-2475922",
@@ -121,25 +142,46 @@
       "image": "https://m.netinfo.bg/media/images/51434/51434565/991-ratio-montana.jpg"
     },
     {
-      "title": "Литва поема шестмесечното председателство на Съвета на ЕС",
-      "url": "https://dariknews.bg/novini/sviat/litva-poema-shestmesechnoto-predsedatelstvo-na-syveta-na-es-2475902",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434557/991-ratio-litovsko-predsedatelstvo-na-syveta-na-es.jpg"
+      "title": "Лийдс се разправи с Евертън за едно полувреме и нахлу в Топ 4 01 Яну | 23:54",
+      "url": "https://dsport.bg/liids-se-razpravi-s-evertan-za-edno-poluvreme-i-nahlu-v-top-4~248318.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2312525250.og.jpg"
     },
     {
-      "title": "Първото бебе на България за 2027 г. е бургазлийче",
-      "url": "https://dariknews.bg/novini/bylgariia/pyrvoto-bebe-na-bylgariia-za-2027-g.-e-burgazlijche-2475901",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434555/991-ratio-bebe.jpg"
+      "title": "Клаебо и Далквист спечелиха първите стартове от Тур дьо ски 01 Яну | 23:35",
+      "url": "https://dsport.bg/klaebo-i-dalkvist-specheliha-parvite-startove-ot-tur-do-ski~248317.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2267857801.og.jpg"
     },
     {
-      "title": "Стабилизираха състоянието на детето, превозено с въздушна линейка заради усложнения от COVID",
-      "url": "https://dariknews.bg/regioni/burgas/stabiliziraha-systoianieto-na-deteto-prevozeno-s-vyzdushna-linejka-zaradi-uslozhneniia-ot-covid-2475900",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434553/991-ratio-burgaskata-detska-bolnica-sveta-anastasiia.jpg"
+      "title": "Ван Дайк остава в лазарета на Ливърпул 01 Яну | 23:16",
+      "url": "https://dsport.bg/van-daik-ostava-v-lazareta-na-livarpul~248316.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2308432142.og.jpg"
+    },
+    {
+      "title": "Бивша номер 1 в тениса с най-хубавия новогодишен подарък 01 Яну | 22:56",
+      "url": "https://dsport.bg/bivsha-nomer-1-v-tenisa-s-nai-hubavia-novogodishen-podarak~248315.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2232751113.og.jpg"
+    },
+    {
+      "title": "„Тигрите“ на Якирович издирват нападател 01 Яну | 22:37",
+      "url": "https://dsport.bg/tigrite-na-akirovich-izdirvat-napadatel~248314.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-2312165142.og.jpg"
+    },
+    {
+      "title": "Зографски извън Топ 30 в Гармиш-Партенкирхен 01 Яну | 22:19",
+      "url": "https://dsport.bg/zografski-izvan-top-30-v-garmish-partenkirhen~248305.html",
+      "source": "Dsport",
+      "section": "sport",
+      "image": "https://dsport.bg/media/393/gettyimages-1470774729-2-1-1-1-1-1-1-1.og.jpg"
     },
     {
       "title": "Първата ракета на България при жените започна годината с победа 01 Яну | 21:58",
@@ -168,48 +210,6 @@
       "source": "Dsport",
       "section": "sport",
       "image": "https://dsport.bg/media/393/gettyimages-2311899584.og.jpg"
-    },
-    {
-      "title": "Ламин Ямал се завръща 01 Яну | 20:35",
-      "url": "https://dsport.bg/lamin-amal-se-zavrasta~248311.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2306338275-1.og.jpg"
-    },
-    {
-      "title": "Левски започва годината с открита тренировка 01 Яну | 20:19",
-      "url": "https://dsport.bg/levski-zapochva-godinata-s-otkrita-trenirovka~248310.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/25.10-2-2.og.jpg"
-    },
-    {
-      "title": "Рупанов: 2026 година не ми донесе резултатите, към които се стремях, но ми помогна да израсна като човек 01 Яну | 20:00",
-      "url": "https://dsport.bg/rupanov-2026-godina-ne-mi-donese-rezultatite-kam-koito-se-stremah-no-mi-pomogna-da-izrasna-kato-chovek~248309.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/732287773_18607381873055518_1715801688377227833_n~1.og.jpg"
-    },
-    {
-      "title": "Трагедия разтърси Южна Африка: почина млад нападател 01 Яну | 19:44",
-      "url": "https://dsport.bg/tragedia-raztarsi-uzna-afrika-pochina-mlad-napadatel~248307.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2220638220.og.jpg"
-    },
-    {
-      "title": "Валери Божинов препоръчал Жоел Цварц на Парма 01 Яну | 19:21",
-      "url": "https://dsport.bg/valeri-bozinov-preporachal-zoel-cvarc-na-parma~248306.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/338200-1.l-1-1~1.og.webp"
-    },
-    {
-      "title": "Тъжната съдба на легенда на Малмьо: Плъх го ухапа в съня му и кракът му беше ампутиран 01 Яну | 19:02",
-      "url": "https://dsport.bg/taznata-sadba-na-legenda-na-malmo-plah-go-uhapa-v-sana-mu-i-krakat-mu-beshe-amputiran~248295.html",
-      "source": "Dsport",
-      "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2248226639.og.jpg"
     }
   ]
 }
