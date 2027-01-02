@@ -1,6 +1,125 @@
 {
-  "updated": "2027-01-02T01:12:52.016645+00:00",
+  "updated": "2027-01-02T07:45:04.661570+00:00",
   "articles": [
+    {
+      "title": "Турция отчете близо 38 000 земетресения за година – по един трус на всеки 15 минути",
+      "url": "https://dariknews.bg/novini/sviat/turciia-otchete-blizo-38-000-zemetreseniia-za-godina-po-edin-trus-na-vseki-15-minuti-2475934",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50980/50980778/991-ratio-zemetresenie.jpg"
+    },
+    {
+      "title": "Официално: От днес генерал Красимир Кънев е началник на отбраната",
+      "url": "https://dariknews.bg/novini/bylgariia/oficialno-ot-dnes-general-krasimir-kynev-e-nachalnik-na-otbranata-2475933",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434640/991-ratio-krasimir-kynev.jpg"
+    },
+    {
+      "title": "Тръмп обяви, че САЩ са опитали да ликвидират върховния лидер на Иран",
+      "url": "https://dariknews.bg/novini/sviat/trymp-obiavi-che-sasht-sa-opitali-da-likvidirat-vyrhovniia-lider-na-iran-2475931",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51412/51412079/991-ratio-donald-trymp.jpg"
+    },
+    {
+      "title": "Четири станаха жертвите на жестоката катастрофа в Свети Влас",
+      "url": "https://dariknews.bg/novini/bylgariia/chetiri-stanaha-zhertvite-na-zhestokata-katastrofa-v-sveti-vlas-2475932",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434635/991-ratio-sveti-vlas-katastrofa.jpg"
+    },
+    {
+      "title": "5 коледни филма, от които още не ни е втръснало (ВИДЕО)",
+      "url": "https://dariknews.bg/novini/liubopitno/5-koledni-filma-ot-koito-oshte-ne-ni-e-vtrysnalo-video-2475668",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51433/51433935/991-ratio-koledni-filmi.jpg"
+    },
+    {
+      "title": "България ще участва в среща за сигурността в Черно море в Истанбул",
+      "url": "https://dariknews.bg/novini/sviat/bylgariia-shte-uchastva-v-sreshta-za-sigurnostta-v-cherno-more-v-istanbul-2475905",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434582/991-ratio-mcm-black-sea.jpg"
+    },
+    {
+      "title": "Най-високо ниво на риск: МВнР с предупреждение към българите в Израел, Иран и страните от Залива",
+      "url": "https://dariknews.bg/novini/bylgariia/naj-visoko-nivo-na-risk-mvnr-s-preduprezhdenie-kym-bylgarite-v-izrael-iran-i-stranite-ot-zaliva-2475930",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51434/51434629/991-ratio-iran-opasnost.jpg"
+    },
+    {
+      "title": "Учени откриха нов подход към трудно зарастващите рани при диабет",
+      "url": "https://dariknews.bg/novini/liubopitno/ucheni-otkriha-nov-podhod-kym-trudno-zarastvashtite-rani-pri-diabet-2475642",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/49408/49408220/991-ratio-diabet.jpg"
+    },
+    {
+      "title": "Следващата ви възможност за почивка е чак през март? Не и ако сте рационални",
+      "url": "https://dariknews.bg/novini/bylgariia/sledvashtata-vi-vyzmozhnost-za-pochivka-e-chak-prez-mart-ne-i-ako-ste-racionalni-2475453",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51432/51432917/991-ratio-kalendar.jpg"
+    },
+    {
+      "title": "САЩ и Израел удариха Иран, Техеран заплаши да ги постави на колене и отвърна с атаки в целия Близък изток",
+      "url": "https://dariknews.bg/novini/sviat/sasht-i-izrael-udariha-iran-teheran-zaplashi-da-gi-postavi-na-kolene-i-otvyrna-s-ataki-v-celiia-blizyk-iztok-2475929",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/dariknews/images/loader.png"
+    },
+    {
+      "title": "Как да се върнем към ритъм след празничните дни",
+      "url": "https://dariknews.bg/novini/liubopitno/kak-da-se-vyrnem-kym-ritym-sled-praznichnite-dni-2440895",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51240/51240664/991-ratio-rabota-koleda.jpg"
+    },
+    {
+      "title": "„Момиче от центъра на града“ е най-харесваният моден образ през 2026-та",
+      "url": "https://dariknews.bg/novini/liubopitno/momiche-ot-centyra-na-grada-e-naj-haresvaniiat-moden-obraz-prez-2026-ta-2475920",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50901/50901439/991-ratio-moda.jpg"
+    },
+    {
+      "title": "„Затъмнението на века“ превръща Луксор в най-добрата туристическа дестинация в Египет през 2027",
+      "url": "https://dariknews.bg/novini/liubopitno/zatymnenieto-na-veka-prevryshta-luksor-v-naj-dobrata-turisticheska-destinaciia-v-egipet-prez-2027-2475916",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/35293/35293377/991-ratio-dejr-al-medina-luksor.jpg"
+    },
+    {
+      "title": "Любов, пари и съдбоносни решения: Какво вещаят звездите за всяка зодия през 2027 г.?",
+      "url": "https://dariknews.bg/novini/liubopitno/liubov-pari-i-sydbonosni-resheniia-kakvo-veshtaiat-zvezdite-za-vsiaka-zodiia-prez-2027-g-2475919",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/50617/50617468/991-ratio-zodii-zodiakalni-znaci-horoskop.jpg"
+    },
+    {
+      "title": "„Желязната лейди“ на Куба: Коя е бригаден генерал Ания Гийермина Ластрес Морера",
+      "url": "https://dariknews.bg/novini/sviat/zheliaznata-lejdi-na-kuba-koia-e-brigaden-general-aniia-gijermina-lastres-morera-2475928",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/49723/49723615/991-ratio-voenna-kaska.jpg"
+    },
+    {
+      "title": "Почитаме паметта на Свети Силвестър, вижте кой празнува имен ден",
+      "url": "https://dariknews.bg/novini/bylgariia/pochitame-pametta-na-sveti-silvestyr-vizhte-koj-praznuva-imen-den-2405360",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/35354/35354560/991-ratio-sveti-silvestyr.jpg"
+    },
+    {
+      "title": "Пролет посред зима: Температурите скачат до 16 градуса в събота преди ново застудяване",
+      "url": "https://dariknews.bg/novini/bylgariia/prolet-posred-zima-temperaturite-skachat-do-16-gradusa-v-sybota-predi-novo-zastudiavane-2475924",
+      "source": "DarikNews",
+      "section": "news",
+      "image": "https://m.netinfo.bg/media/images/51297/51297718/991-ratio-oblaci-i-slynce.jpg"
+    },
     {
       "title": "Студено начало на 2027 г. в София: 271 абонатни станции без парно, нова авария в „Младост“",
       "url": "https://dariknews.bg/regioni/sofiia/studeno-nachalo-na-2027-g.-v-sofiia-271-abonatni-stancii-bez-parno-nova-avariia-v-mladost-2475927",
@@ -23,193 +142,74 @@
       "image": "https://m.netinfo.bg/media/images/51330/51330356/991-ratio-medicinski-helikopter.jpg"
     },
     {
-      "title": "12-годишно момче е с травми на лицето и застрашено зрение след инцидент с пиратка",
-      "url": "https://dariknews.bg/regioni/ruse/12-godishno-momche-e-s-travmi-na-liceto-i-zastrasheno-zrenie-sled-incident-s-piratka-2475922",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51268/51268729/991-ratio-kamera-bolnica.jpg"
-    },
-    {
-      "title": "„Когато спечелих, беше България, когато не успях - бях само аз“: DARA с откровена изповед след „Евровизия“",
-      "url": "https://dariknews.bg/novini/bylgariia/kogato-spechelih-beshe-bylgariia-kogato-ne-uspiah-biah-samo-az-dara-s-otkrovena-izpoved-sled-evroviziia-2475923",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://a.abv.bg/www/delivery/lg.php?bannerid=179289&campaignid=5578&zoneid=63"
-    },
-    {
-      "title": "Седем души пострадаха при взрив на камион в Ню Йорк",
-      "url": "https://dariknews.bg/novini/sviat/sedem-dushi-postradaha-pri-vzriv-na-kamion-v-niu-iork-2475921",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51115/51115178/991-ratio-granata-vzriv.jpg"
-    },
-    {
-      "title": "Хърватия въвежда доживотен затвор за най-тежките престъпления",
-      "url": "https://dariknews.bg/novini/sviat/hyrvatiia-vyvezhda-dozhivoten-zatvor-za-naj-tezhkite-prestypleniia-2475917",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51121/51121658/991-ratio-zatvor.jpg"
-    },
-    {
-      "title": "Наркотици за над 230 000 евро в куфари: Задържаха трима сирийци край Капитан Андреево",
-      "url": "https://dariknews.bg/regioni/haskovo/narkotici-za-nad-230-000-evro-v-kufari-zadyrzhaha-trima-sirijci-kraj-kapitan-andreevo-2475918",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51383/51383178/991-ratio-marihuana-kanabis.jpg"
-    },
-    {
-      "title": "Влиза в сила забраната на ЕС за внос на руски втечнен природен газ",
-      "url": "https://dariknews.bg/novini/sviat/vliza-v-sila-zabranata-na-es-za-vnos-na-ruski-vtechnen-priroden-gaz-2475915",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/29513/29513472/640-420-novaia-gazeta-sofiia-sreshta-problemi-s-proekta-za-gazov-hyb.jpg"
-    },
-    {
-      "title": "Шарка по овцете и козите в село Джинот налага мерки в Ямболско, Сливенско и Бургаско",
-      "url": "https://dariknews.bg/regioni/yambol/sharka-po-ovcete-i-kozite-v-selo-dzhinot-nalaga-merki-v-iambolsko-slivensko-i-burgasko-2475914",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51317/51317743/991-ratio-ovce.jpg"
-    },
-    {
-      "title": "Традиционно кукерско шествие събра стотици бабугери в Банско в първия ден на новата година",
-      "url": "https://dariknews.bg/regioni/blagoevgrad/tradicionno-kukersko-shestvie-sybra-stotici-babugeri-v-bansko-v-pyrviia-den-na-novata-godina-2475913",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434602/991-ratio-tradicionno-kukersko-shestvie-sybra-stotici-babugeri-v-bansko-v-pyrviia.jpg"
-    },
-    {
-      "title": "КЕВР реши: Газът поскъпва с 3,4% от януари, токът и парното остават без промяна",
-      "url": "https://dariknews.bg/novini/bylgariia/kevr-reshi-gazyt-poskypva-s-34-ot-ianuari-tokyt-i-parnoto-ostavat-bez-promiana-2475912",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50854/50854155/991-ratio-gaz.jpg"
-    },
-    {
-      "title": "„Честита Нова година! Честито поскъпване!“: Борисов с остра реакция за цените на пропан-бутана",
-      "url": "https://dariknews.bg/novini/bylgariia/chestita-nova-godina-chestito-poskypvane-borisov-s-ostra-reakciia-za-cenite-na-propan-butana-2475911",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51426/51426695/991-ratio-bojko-borisov.jpg"
-    },
-    {
-      "title": "Германия обсъжда забрана на фойерверките след две жертви в новогодишната нощ",
-      "url": "https://dariknews.bg/novini/sviat/germaniia-obsyzhda-zabrana-na-fojerverkite-sled-dve-zhertvi-v-novogodishnata-nosht-2475910",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50993/50993482/991-ratio-fojerverki.jpg"
-    },
-    {
-      "title": "Нови правила в ЕС от 1 януари: По-лесен достъп до държавна помощ за бизнеса",
-      "url": "https://dariknews.bg/novini/sviat/novi-pravila-v-es-ot-1-ianuari-po-lesen-dostyp-do-dyrzhavna-pomosht-za-biznesa-2475909",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/50962/50962148/991-ratio-es.jpg"
-    },
-    {
-      "title": "Новогодишен кошмар в Русе: Мъж почти изгуби зрението си след инцидент с пиротехника",
-      "url": "https://dariknews.bg/novini/bylgariia/novogodishen-koshmar-v-ruse-myzh-pochti-izgubi-zrenieto-si-sled-incident-s-pirotehnika-2475908",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51078/51078546/991-ratio-piratka-dete-piratki.jpg"
-    },
-    {
-      "title": "20 г. в ЕС: Как България и Румъния превърнаха политиката на сближаване в общ стратегически фронт",
-      "url": "https://dariknews.bg/novini/sviat/20-g.-v-es-kak-bylgariia-i-rumyniia-prevyrnaha-politikata-na-sblizhavane-v-obsht-strategicheski-front-2475907",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434588/991-ratio-radev.jpg"
-    },
-    {
-      "title": "България и Румъния отбелязват 20 години в ЕС с обща равносметка",
-      "url": "https://dariknews.bg/novini/sviat/bylgariia-i-rumyniia-otbeliazvat-20-godini-v-es-s-obshta-ravnosmetka-2475906",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434583/991-ratio-velislava-petrova.jpg"
-    },
-    {
-      "title": "Трима българи са били нападнати в нощен клуб в Белград",
-      "url": "https://dariknews.bg/novini/sviat/trima-bylgari-sa-bili-napadnati-v-noshten-klub-v-belgrad-2475904",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434578/991-ratio-noshten-klub.jpg"
-    },
-    {
-      "title": "Млада жена е простреляна в новогодишната нощ в монтанско село",
-      "url": "https://dariknews.bg/regioni/montana/mlada-zhena-e-prostreliana-v-novogodishnata-nosht-v-montansko-selo-2475903",
-      "source": "DarikNews",
-      "section": "news",
-      "image": "https://m.netinfo.bg/media/images/51434/51434565/991-ratio-montana.jpg"
-    },
-    {
-      "title": "Лийдс се разправи с Евертън за едно полувреме и нахлу в Топ 4 01 Яну | 23:54",
-      "url": "https://dsport.bg/liids-se-razpravi-s-evertan-za-edno-poluvreme-i-nahlu-v-top-4~248318.html",
+      "title": "Черната хроника на Мамелъди Съндаунс: пет трагедии, разтърсили африканския гранд 02 Яну | 09:15",
+      "url": "https://dsport.bg/chernata-hronika-na-mameladi-sandauns-pet-tragedii-raztarsili-afrikanskia-grand~248329.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2312525250.og.jpg"
+      "image": "https://dsport.bg/media/393/824sunnus.og.jpg"
     },
     {
-      "title": "Клаебо и Далквист спечелиха първите стартове от Тур дьо ски 01 Яну | 23:35",
-      "url": "https://dsport.bg/klaebo-i-dalkvist-specheliha-parvite-startove-ot-tur-do-ski~248317.html",
+      "title": "Елизара Янева допусна поражение във втория кръг на квалификациите в Бризбейн 02 Яну | 09:06",
+      "url": "https://dsport.bg/elizara-aneva-dopusna-porazenie-vav-vtoria-krag-na-kvalifikaciite-v-brizbein~248328.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2267857801.og.jpg"
+      "image": "https://dsport.bg/media/393/20.11-3-2-1~1.og.jpg"
     },
     {
-      "title": "Ван Дайк остава в лазарета на Ливърпул 01 Яну | 23:16",
-      "url": "https://dsport.bg/van-daik-ostava-v-lazareta-na-livarpul~248316.html",
+      "title": "Неудържим Сан Антонио и тексаски триумф за Далас в НБА, нов трипъл-дабъл на ЛеБрон Джеймс (ВИДЕО) 02 Яну | 08:58",
+      "url": "https://dsport.bg/neudarzim-san-antonio-i-teksaski-triumf-za-dalas-v-nba-nov-tripal-dabal-na-lebron-dzeims-video~248327.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2308432142.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2311921780.og.jpg"
     },
     {
-      "title": "Бивша номер 1 в тениса с най-хубавия новогодишен подарък 01 Яну | 22:56",
-      "url": "https://dsport.bg/bivsha-nomer-1-v-tenisa-s-nai-hubavia-novogodishen-podarak~248315.html",
+      "title": "Ексклузивни първи кадри на Цварц от Италия (ВИДЕО) 02 Яну | 08:50",
+      "url": "https://dsport.bg/ekskluzivni-parvi-kadri-na-cvarc-ot-italia-video~248325.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2232751113.og.jpg"
+      "image": "https://dsport.bg/media/393/19.06-6~1.og.jpg"
     },
     {
-      "title": "„Тигрите“ на Якирович издирват нападател 01 Яну | 22:37",
-      "url": "https://dsport.bg/tigrite-na-akirovich-izdirvat-napadatel~248314.html",
+      "title": "Байерн Мюнхен влезе в директни преговори с Ливърпул за Нгумоа 02 Яну | 08:41",
+      "url": "https://dsport.bg/baiern-munhen-vleze-v-direktni-pregovori-s-livarpul-za-ngumoa~248324.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2312165142.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2312373682.og.jpg"
     },
     {
-      "title": "Зографски извън Топ 30 в Гармиш-Партенкирхен 01 Яну | 22:19",
-      "url": "https://dsport.bg/zografski-izvan-top-30-v-garmish-partenkirhen~248305.html",
+      "title": "Милан стартира преговори за Амад Диало след провала с Ендрик 02 Яну | 08:33",
+      "url": "https://dsport.bg/milan-startira-pregovori-za-amad-dialo-sled-provala-s-endrik~248323.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-1470774729-2-1-1-1-1-1-1-1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2307910106.og.jpg"
     },
     {
-      "title": "Първата ракета на България при жените започна годината с победа 01 Яну | 21:58",
-      "url": "https://dsport.bg/parvata-raketa-na-balgaria-pri-zenite-zapochna-godinata-s-pobeda~248301.html",
+      "title": "Кенан Йълдъз отряза Арсенал: турският талант настоява единствено за трансфер в ПСЖ 02 Яну | 08:27",
+      "url": "https://dsport.bg/kenan-ialdaz-otraza-arsenal-turskiat-talant-nastoava-edinstveno-za-transfer-v-psz~248322.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/01.01-6.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2265292687.og.jpg"
     },
     {
-      "title": "В Лийдс още не са решили за Илия Груев 01 Яну | 21:35",
-      "url": "https://dsport.bg/v-liids-oste-ne-sa-reshili-za-ilia-gruev~248313.html",
+      "title": "Новата футболна вълна: изгряващите звезди, които ще превземат заглавията през 2027 година 02 Яну | 08:17",
+      "url": "https://dsport.bg/novata-futbolna-valna-izgravastite-zvezdi-koito-ste-prevzemat-zaglaviata-prez-2027-godina~248321.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311776342~1.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2311076618.og.jpg"
     },
     {
-      "title": "Кои германски клубове платиха най-големи глоби през 2026-а година? 01 Яну | 21:13",
-      "url": "https://dsport.bg/koi-germanski-klubove-platiha-nai-golemi-globi-prez-2026-a-godina~248298.html",
+      "title": "Локомотив София продължава с трансферните удари 02 Яну | 08:09",
+      "url": "https://dsport.bg/lokomotiv-sofia-prodalzava-s-transfernite-udari~248320.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2309408328.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2286822491.og.jpg"
     },
     {
-      "title": "Султан вгорчи началото на годината за Кристиано Роналдо 01 Яну | 20:55",
-      "url": "https://dsport.bg/sultan-vgorchi-nachaloto-na-godinata-za-kristiano-ronaldo~248312.html",
+      "title": "Григор Димитров стартира сезона с победа в Бризбейн 02 Яну | 08:01",
+      "url": "https://dsport.bg/grigor-dimitrov-startira-sezona-s-pobeda-v-brizbein~248319.html",
       "source": "Dsport",
       "section": "sport",
-      "image": "https://dsport.bg/media/393/gettyimages-2311899584.og.jpg"
+      "image": "https://dsport.bg/media/393/gettyimages-2292430918-1-1~1.og.jpg"
     }
   ]
 }
